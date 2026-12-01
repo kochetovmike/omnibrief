@@ -346,7 +346,7 @@
   "first_seen": "2026-11-27T19:05:16.404608Z",
   "kev": true,
   "last_material_change": "2026-11-27T19:05:16.404608Z",
-  "last_seen": "2026-11-30T23:05:19.275016Z",
+  "last_seen": "2026-12-01T00:05:30.027153Z",
   "patched": [],
   "severity": null
  },
@@ -580,7 +580,7 @@
   "first_seen": "2026-11-30T20:05:14.883423Z",
   "kev": true,
   "last_material_change": "2026-11-30T20:05:14.883423Z",
-  "last_seen": "2026-11-30T23:05:19.275016Z",
+  "last_seen": "2026-12-01T00:05:30.027153Z",
   "patched": [],
   "severity": null
  },
@@ -598,7 +598,7 @@
   "first_seen": "2026-11-30T21:05:36.761069Z",
   "kev": false,
   "last_material_change": "2026-11-30T21:05:36.761069Z",
-  "last_seen": "2026-11-30T23:05:19.275016Z",
+  "last_seen": "2026-12-01T00:05:30.027153Z",
   "patched": [],
   "severity": "high"
  },
@@ -688,7 +688,7 @@
   "first_seen": "2026-11-27T19:05:16.404608Z",
   "kev": true,
   "last_material_change": "2026-11-27T19:05:16.404608Z",
-  "last_seen": "2026-11-30T23:05:19.275016Z",
+  "last_seen": "2026-12-01T00:05:30.027153Z",
   "patched": [],
   "severity": null
  },
@@ -2105,7 +2105,7 @@
   "first_seen": "2026-11-30T18:05:24.528288Z",
   "kev": false,
   "last_material_change": "2026-11-30T18:05:24.528288Z",
-  "last_seen": "2026-11-30T23:05:19.275016Z",
+  "last_seen": "2026-12-01T00:05:30.027153Z",
   "patched": [
    "go:github.com/tinyauthapp/tinyauth@1.0.1-0.20260825140756-847d8325c70b"
   ],
@@ -2181,7 +2181,7 @@
   "first_seen": "2026-11-30T20:05:14.883423Z",
   "kev": true,
   "last_material_change": "2026-11-30T20:05:14.883423Z",
-  "last_seen": "2026-11-30T23:05:19.275016Z",
+  "last_seen": "2026-12-01T00:05:30.027153Z",
   "patched": [],
   "severity": null
  },
