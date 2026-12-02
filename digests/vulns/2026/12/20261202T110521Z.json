@@ -1,0 +1,213 @@
+{
+ "topic": "vulns",
+ "run_id": "20261202T110521Z",
+ "created_utc": "2026-12-02T11:05:21.142822Z",
+ "title": "Vulnerability digest — 02 Dec 2026, 12:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2026-119231**, pikocode 3D Print Pricing Calculator FREE, The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file path validation in the ppc3d_handle_file_upload function in all versions up to, and including, 1.4.8.9. [https://nvd.nist.gov/vuln/detail/CVE-2026-119231](https://nvd.nist.gov/vuln/detail/CVE-2026-119231), [https://plugins.trac.wordpress.org/browser/3d-print-pricing-calculator/tags/1.4.8.9/3d-print-pricing-calculator.php#L102](https://plugins.trac.wordpress.org/browser/3d-print-pricing-calculator/tags/1.4.8.9/3d-print-pricing-calculator.php#L102), [https://plugins.trac.wordpress.org/browser/3d-print-pricing-calculator/tags/1.4.8.9/3d-print-pricing-calculator.php#L214](https://plugins.trac.wordpress.org/browser/3d-print-pricing-calculator/tags/1.4.8.9/3d-print-pricing-calculator.php#L214)\n- **CVE-2026-133401**, bitpressadmin Bit integrations – Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation, The Bit integrations – Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation plugin for WordPress is vulnerable to generic SQL Injection via the '_wpcf7' parameter in all versions up to, and including, 2.11.1 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. [https://nvd.nist.gov/vuln/detail/CVE-2026-133401](https://nvd.nist.gov/vuln/detail/CVE-2026-133401), [https://plugins.trac.wordpress.org/browser/bit-integrations/tags/2.11.1/backend/Actions/Registration/RegistrationController.php#L80](https://plugins.trac.wordpress.org/browser/bit-integrations/tags/2.11.1/backend/Actions/Registration/RegistrationController.php#L80), [https://plugins.trac.wordpress.org/browser/bit-integrations/tags/2.11.1/backend/Core/Database/Model.php#L347](https://plugins.trac.wordpress.org/browser/bit-integrations/tags/2.11.1/backend/Core/Database/Model.php#L347)\n- **CVE-2026-137274**, wcproducttable Product Table & List Builder for WooCommerce, The Product Table & List Builder for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 5.7.8 via the 'wcpt_data[columns][laptop][*][cell][template][*][elements][*][type]' parameter parameter. [https://nvd.nist.gov/vuln/detail/CVE-2026-137274](https://nvd.nist.gov/vuln/detail/CVE-2026-137274), [https://plugins.trac.wordpress.org/browser/wc-product-table-lite/](https://plugins.trac.wordpress.org/browser/wc-product-table-lite/), [https://plugins.trac.wordpress.org/browser/wc-product-table-lite/tags/5.7.8/main.php#L1299](https://plugins.trac.wordpress.org/browser/wc-product-table-lite/tags/5.7.8/main.php#L1299)\n- **CVE-2026-121793**, iscpcolissimo Colissimo shipping methods for WooCommerce, The Colissimo shipping methods for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'lpc_pickUpInfo[adresse1]' parameter in all versions up to, and including, 3.2.0 due to insufficient input sanitization and output escaping. [https://nvd.nist.gov/vuln/detail/CVE-2026-121793](https://nvd.nist.gov/vuln/detail/CVE-2026-121793), [https://plugins.trac.wordpress.org/browser/colissimo-shipping-methods-for-woocommerce/tags/3.2.0/src/Classes/Order/Table.php#L191](https://plugins.trac.wordpress.org/browser/colissimo-shipping-methods-for-woocommerce/tags/3.2.0/src/Classes/Order/Table.php#L191), [https://plugins.trac.wordpress.org/browser/colissimo-shipping-methods-for-woocommerce/tags/3.2.0/src/Classes/Order/Table.php#L212](https://plugins.trac.wordpress.org/browser/colissimo-shipping-methods-for-woocommerce/tags/3.2.0/src/Classes/Order/Table.php#L212)\n- **CVE-2026-136599**, cubewp1211 CubeWP Framework, The CubeWP Framework plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'mt_keywords[]' parameter in all versions up to, and including, 1.1.33 due to insufficient input sanitization and output escaping. [https://nvd.nist.gov/vuln/detail/CVE-2026-136599](https://nvd.nist.gov/vuln/detail/CVE-2026-136599), [https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/assets/frontend/js/keyword-suggestions.js#L472](https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/assets/frontend/js/keyword-suggestions.js#L472), [https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/classes/class-cubewp-keyword-suggestions.php#L259](https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/classes/class-cubewp-keyword-suggestions.php#L259)\n- **CVE-2026-136900**, fernandot EU Withdrawal and Legal Guarantee Compliance, The EU Withdrawal and Legal Guarantee Compliance plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ayudawp_euw_details' parameter in all versions up to, and including, 2.4.2 due to insufficient input sanitization and output escaping. [https://nvd.nist.gov/vuln/detail/CVE-2026-136900](https://nvd.nist.gov/vuln/detail/CVE-2026-136900), [https://plugins.trac.wordpress.org/browser/eu-withdrawal-compliance/tags/2.4.0/includes/admin/metaboxes.php#L133](https://plugins.trac.wordpress.org/browser/eu-withdrawal-compliance/tags/2.4.0/includes/admin/metaboxes.php#L133), [https://plugins.trac.wordpress.org/browser/eu-withdrawal-compliance/tags/2.4.0/includes/functions-handler.php#L201](https://plugins.trac.wordpress.org/browser/eu-withdrawal-compliance/tags/2.4.0/includes/functions-handler.php#L201)\n- **CVE-2026-136901**, rajeshsingh520 PiWeb Cancel order / Refund request for WooCommerce, The PiWeb Cancel order / Refund request for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_cancel_reason' parameter in all versions up to, and including, 1.3.4.43 due to insufficient input sanitization and output escaping. [https://nvd.nist.gov/vuln/detail/CVE-2026-136901](https://nvd.nist.gov/vuln/detail/CVE-2026-136901), [https://downloads.wordpress.org/plugin/cancel-order-request-woocommerce.1.3.4.44.zip](https://downloads.wordpress.org/plugin/cancel-order-request-woocommerce.1.3.4.44.zip), [https://plugins.trac.wordpress.org/browser/cancel-order-request-woocommerce/tags/1.3.4.43/public/cancel-request.php#L133](https://plugins.trac.wordpress.org/browser/cancel-order-request-woocommerce/tags/1.3.4.43/public/cancel-request.php#L133)\n- **CVE-2026-137042**, nalut EU Withdrawal Button for WooCommerce, The EU Withdrawal Button for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'customer_name' parameter in all versions up to, and including, 2.2.0 due to insufficient input sanitization and output escaping. [https://nvd.nist.gov/vuln/detail/CVE-2026-137042](https://nvd.nist.gov/vuln/detail/CVE-2026-137042), [https://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L200](https://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L200), [https://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L201](https://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L201)\n- **CVE-2026-137141**, crmperks Database for Contact Form 7, WPforms, Elementor forms, The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-name (any CF7 text field)' parameter in all versions up to, and including, 1.5.6 due to insufficient input sanitization and output escaping. [https://nvd.nist.gov/vuln/detail/CVE-2026-137141](https://nvd.nist.gov/vuln/detail/CVE-2026-137141), [https://plugins.svn.wordpress.org/contact-form-entries](https://plugins.svn.wordpress.org/contact-form-entries), [https://plugins.trac.wordpress.org/browser/contact-form-entries/tags/1.5.6/contact-form-entries.php#L2886](https://plugins.trac.wordpress.org/browser/contact-form-entries/tags/1.5.6/contact-form-entries.php#L2886)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-119231</strong>, pikocode 3D Print Pricing Calculator FREE, The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file path validation in the ppc3d_handle_file_upload function in all versions up to, and including, 1.4.8.9. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-119231\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/3d-print-pricing-calculator/tags/1.4.8.9/3d-print-pricing-calculator.php#L102\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/3d-print-pricing-calculator/tags/1.4.8.9/3d-print-pricing-calculator.php#L214\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-133401</strong>, bitpressadmin Bit integrations – Form Integration, Webhook, Spreadsheets, CRM, LMS &amp; Email Automation, The Bit integrations – Form Integration, Webhook, Spreadsheets, CRM, LMS &amp; Email Automation plugin for WordPress is vulnerable to generic SQL Injection via the '_wpcf7' parameter in all versions up to, and including, 2.11.1 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133401\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/bit-integrations/tags/2.11.1/backend/Actions/Registration/RegistrationController.php#L80\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/bit-integrations/tags/2.11.1/backend/Core/Database/Model.php#L347\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-137274</strong>, wcproducttable Product Table &amp; List Builder for WooCommerce, The Product Table &amp; List Builder for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 5.7.8 via the 'wcpt_data[columns][laptop][<em>][cell][template][</em>][elements][*][type]' parameter parameter. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-137274\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wc-product-table-lite/\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wc-product-table-lite/tags/5.7.8/main.php#L1299\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-121793</strong>, iscpcolissimo Colissimo shipping methods for WooCommerce, The Colissimo shipping methods for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'lpc_pickUpInfo[adresse1]' parameter in all versions up to, and including, 3.2.0 due to insufficient input sanitization and output escaping. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-121793\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/colissimo-shipping-methods-for-woocommerce/tags/3.2.0/src/Classes/Order/Table.php#L191\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/colissimo-shipping-methods-for-woocommerce/tags/3.2.0/src/Classes/Order/Table.php#L212\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136599</strong>, cubewp1211 CubeWP Framework, The CubeWP Framework plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'mt_keywords[]' parameter in all versions up to, and including, 1.1.33 due to insufficient input sanitization and output escaping. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136599\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/assets/frontend/js/keyword-suggestions.js#L472\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/classes/class-cubewp-keyword-suggestions.php#L259\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136900</strong>, fernandot EU Withdrawal and Legal Guarantee Compliance, The EU Withdrawal and Legal Guarantee Compliance plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ayudawp_euw_details' parameter in all versions up to, and including, 2.4.2 due to insufficient input sanitization and output escaping. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136900\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/eu-withdrawal-compliance/tags/2.4.0/includes/admin/metaboxes.php#L133\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/eu-withdrawal-compliance/tags/2.4.0/includes/functions-handler.php#L201\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136901</strong>, rajeshsingh520 PiWeb Cancel order / Refund request for WooCommerce, The PiWeb Cancel order / Refund request for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_cancel_reason' parameter in all versions up to, and including, 1.3.4.43 due to insufficient input sanitization and output escaping. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136901\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://downloads.wordpress.org/plugin/cancel-order-request-woocommerce.1.3.4.44.zip\" rel=\"noopener noreferrer nofollow\">downloads.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/cancel-order-request-woocommerce/tags/1.3.4.43/public/cancel-request.php#L133\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-137042</strong>, nalut EU Withdrawal Button for WooCommerce, The EU Withdrawal Button for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'customer_name' parameter in all versions up to, and including, 2.2.0 due to insufficient input sanitization and output escaping. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-137042\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L200\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L201\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-137141</strong>, crmperks Database for Contact Form 7, WPforms, Elementor forms, The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-name (any CF7 text field)' parameter in all versions up to, and including, 1.5.6 due to insufficient input sanitization and output escaping. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-137141\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.svn.wordpress.org/contact-form-entries\" rel=\"noopener noreferrer nofollow\">plugins.svn.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/contact-form-entries/tags/1.5.6/contact-form-entries.php#L2886\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-119231",
+   "aliases": [],
+   "title": "The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file pat…",
+   "product": "pikocode 3D Print Pricing Calculator FREE",
+   "severity": "critical",
+   "cvss": 9.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-119231",
+    "https://plugins.trac.wordpress.org/browser/3d-print-pricing-calculator/tags/1.4.8.9/3d-print-pricing-calculator.php#L102",
+    "https://plugins.trac.wordpress.org/browser/3d-print-pricing-calculator/tags/1.4.8.9/3d-print-pricing-calculator.php#L214"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T10:17:12.220000Z",
+   "kev_date_added": null,
+   "match_text": "The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file path validation in the ppc3d_handle_file_upload function in all versions up to, and including, 1.4.8.9. This makes it possible for unauthenticated attackers to delete arbitrary files in the wp_upload_dir on the server. The required nonce is emitted to unauthenticated front-end visitors via wp_localize_script, making it trivially obtainable; deletion is constrained to the current wp_upload_dir() year/month path by sanitize_file_name(), but an attacker need only know or guess the basename of a file present in that directory.\npikocode 3D Print Pricing Calculator FREE",
+   "core_text": "pikocode 3D Print Pricing Calculator FREE"
+  },
+  {
+   "id": "CVE-2026-133401",
+   "aliases": [],
+   "title": "The Bit integrations – Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation plugin for WordPress is vuln…",
+   "product": "bitpressadmin Bit integrations – Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133401",
+    "https://plugins.trac.wordpress.org/browser/bit-integrations/tags/2.11.1/backend/Actions/Registration/RegistrationController.php#L80",
+    "https://plugins.trac.wordpress.org/browser/bit-integrations/tags/2.11.1/backend/Core/Database/Model.php#L347"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T10:17:14.003000Z",
+   "kev_date_added": null,
+   "match_text": "The Bit integrations – Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation plugin for WordPress is vulnerable to generic SQL Injection via the '_wpcf7' parameter in all versions up to, and including, 2.11.1 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. Exploitation requires Contact Form 7 version 5.1.8 or 5.1.9 — the only versions that preserve nested underscore-prefixed fields such as _wpcf7[operator] through get_posted_data() — and at least one active Bit Integrations CF7 workflow must be configured on the target site.\nbitpressadmin Bit integrations – Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation",
+   "core_text": "bitpressadmin Bit integrations – Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation"
+  },
+  {
+   "id": "CVE-2026-137274",
+   "aliases": [],
+   "title": "The Product Table & List Builder for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versi…",
+   "product": "wcproducttable Product Table & List Builder for WooCommerce",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137274",
+    "https://plugins.trac.wordpress.org/browser/wc-product-table-lite/",
+    "https://plugins.trac.wordpress.org/browser/wc-product-table-lite/tags/5.7.8/main.php#L1299"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T10:17:16.590000Z",
+   "kev_date_added": null,
+   "match_text": "The Product Table & List Builder for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 5.7.8 via the 'wcpt_data[columns][laptop][*][cell][template][*][elements][*][type]' parameter parameter. This makes it possible for authenticated attackers, with custom-level access and above, to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included. The traversal payload is stored persistently via the wcpt_save_table_settings AJAX action and triggered whenever any visitor loads a page containing the [product_table] shortcode, meaning code execution does not require the attacker to make a second authenticated request.\nwcproducttable Product Table & List Builder for WooCommerce",
+   "core_text": "wcproducttable Product Table & List Builder for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-121793",
+   "aliases": [],
+   "title": "The Colissimo shipping methods for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the…",
+   "product": "iscpcolissimo Colissimo shipping methods for WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-121793",
+    "https://plugins.trac.wordpress.org/browser/colissimo-shipping-methods-for-woocommerce/tags/3.2.0/src/Classes/Order/Table.php#L191",
+    "https://plugins.trac.wordpress.org/browser/colissimo-shipping-methods-for-woocommerce/tags/3.2.0/src/Classes/Order/Table.php#L212"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T10:17:12.740000Z",
+   "kev_date_added": null,
+   "match_text": "The Colissimo shipping methods for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'lpc_pickUpInfo[adresse1]' parameter in all versions up to, and including, 3.2.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The nonce required to reach the nopriv pickup_selection AJAX endpoint is publicly emitted on the checkout page via wp_localize_script, making it harvestable by any unauthenticated visitor; full exploitation additionally requires that WooCommerce guest checkout is enabled and at least one Colissimo relay shipping rate is available.\niscpcolissimo Colissimo shipping methods for WooCommerce",
+   "core_text": "iscpcolissimo Colissimo shipping methods for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-136599",
+   "aliases": [],
+   "title": "The CubeWP Framework plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'mt_keywords[]'…",
+   "product": "cubewp1211 CubeWP Framework",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136599",
+    "https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/assets/frontend/js/keyword-suggestions.js#L472",
+    "https://plugins.trac.wordpress.org/browser/cubewp-framework/tags/1.1.32/cube/classes/class-cubewp-keyword-suggestions.php#L259"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T10:17:15.007000Z",
+   "kev_date_added": null,
+   "match_text": "The CubeWP Framework plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'mt_keywords[]' parameter in all versions up to, and including, 1.1.33 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This is exploitable by Subscriber-level users because the cubewp_frontend_role_caps() filter incorrectly grants edit_posts during XML-RPC requests, allowing a Subscriber to create a draft via metaWeblog.newPost with a crafted mt_keywords[] tag name that survives sanitize_text_field storage intact and is subsequently served to unauthenticated visitors through the public nopriv AJAX endpoints.\ncubewp1211 CubeWP Framework",
+   "core_text": "cubewp1211 CubeWP Framework"
+  },
+  {
+   "id": "CVE-2026-136900",
+   "aliases": [],
+   "title": "The EU Withdrawal and Legal Guarantee Compliance plugin for WordPress is vulnerable to Stored Cross-Site Scripting via t…",
+   "product": "fernandot EU Withdrawal and Legal Guarantee Compliance",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136900",
+    "https://plugins.trac.wordpress.org/browser/eu-withdrawal-compliance/tags/2.4.0/includes/admin/metaboxes.php#L133",
+    "https://plugins.trac.wordpress.org/browser/eu-withdrawal-compliance/tags/2.4.0/includes/functions-handler.php#L201"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T10:17:15.360000Z",
+   "kev_date_added": null,
+   "match_text": "The EU Withdrawal and Legal Guarantee Compliance plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ayudawp_euw_details' parameter in all versions up to, and including, 2.4.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. An unauthenticated attacker need only place a guest Cash-on-Delivery order, scrape the two nonces rendered on the public withdrawal form page, and submit the two-step withdrawal form to persist the payload.\nfernandot EU Withdrawal and Legal Guarantee Compliance",
+   "core_text": "fernandot EU Withdrawal and Legal Guarantee Compliance"
+  },
+  {
+   "id": "CVE-2026-136901",
+   "aliases": [],
+   "title": "The PiWeb Cancel order / Refund request for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scriptin…",
+   "product": "rajeshsingh520 PiWeb Cancel order / Refund request for WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136901",
+    "https://downloads.wordpress.org/plugin/cancel-order-request-woocommerce.1.3.4.44.zip",
+    "https://plugins.trac.wordpress.org/browser/cancel-order-request-woocommerce/tags/1.3.4.43/public/cancel-request.php#L133"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T10:17:15.530000Z",
+   "kev_date_added": null,
+   "match_text": "The PiWeb Cancel order / Refund request for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_cancel_reason' parameter in all versions up to, and including, 1.3.4.43 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Although WooCommerce applies wp_kses_post() on display, it permits tags such as div and textarea with id and class attributes; core's tags-box.js, loaded on the admin order-edit screen, reads those element ids and concatenates them into HTML passed to jQuery, creating a parser-differential path that bypasses the display-time sanitizer. Exploitation additionally requires that the site administrator has enabled cancellation requests on at least one order status in the plugin's settings.\nrajeshsingh520 PiWeb Cancel order / Refund request for WooCommerce",
+   "core_text": "rajeshsingh520 PiWeb Cancel order / Refund request for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-137042",
+   "aliases": [],
+   "title": "The EU Withdrawal Button for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'cust…",
+   "product": "nalut EU Withdrawal Button for WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137042",
+    "https://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L200",
+    "https://plugins.trac.wordpress.org/browser/eu-withdrawal-button-for-woocommerce/tags/2.2.0/includes/class-ra-euwb-withdrawal.php#L201"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T10:17:15.900000Z",
+   "kev_date_added": null,
+   "match_text": "The EU Withdrawal Button for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'customer_name' parameter in all versions up to, and including, 2.2.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The order-validation gate — requiring a matching order number, billing email, active withdrawal window, and no prior withdrawal — can be fully satisfied by an unauthenticated attacker who places their own guest order, requiring no victim prerequisite or prior administrative action.\nnalut EU Withdrawal Button for WooCommerce",
+   "core_text": "nalut EU Withdrawal Button for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-137141",
+   "aliases": [],
+   "title": "The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Stored Cross-Site Script…",
+   "product": "crmperks Database for Contact Form 7, WPforms, Elementor forms",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137141",
+    "https://plugins.svn.wordpress.org/contact-form-entries",
+    "https://plugins.trac.wordpress.org/browser/contact-form-entries/tags/1.5.6/contact-form-entries.php#L2886"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T10:17:16.257000Z",
+   "kev_date_added": null,
+   "match_text": "The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-name (any CF7 text field)' parameter in all versions up to, and including, 1.5.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful execution requires ThickBox to be enqueued on admin pages, as occurs when Elementor or Image Optimization by Elementor is active, since the reconstructed viewport-covering anchor element relies on ThickBox's delegated click handler to inject the payload from the decoded title attribute as raw HTML into the administrator's DOM.\ncrmperks Database for Contact Form 7, WPforms, Elementor forms",
+   "core_text": "crmperks Database for Contact Form 7, WPforms, Elementor forms"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
