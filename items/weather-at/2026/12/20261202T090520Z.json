@@ -1,0 +1,60 @@
+[
+ {
+  "topic": "weather-at",
+  "key": "geosphere:w20c202612020v12",
+  "source_ids": [
+   "geosphere_warnings"
+  ],
+  "title": "Orange cold warning — Burgenland, Niederösterreich, Wien",
+  "url": "https://warnungen.geosphere.at/",
+  "published": "2026-12-01T23:00:00Z",
+  "updated": null,
+  "summary": null,
+  "severity": "medium",
+  "geo": null,
+  "fields": {
+   "warn_type": "cold",
+   "level": 2,
+   "level_name": "orange",
+   "start": "2026-12-01T23:00:00Z",
+   "end": "2026-12-02T22:59:00Z",
+   "laender": [
+    "Burgenland",
+    "Niederösterreich",
+    "Wien"
+   ],
+   "municipalities": 346
+  },
+  "material_hash": "1ae270b2ca22bb4b386dbb6b22aae35624b1f2b54ee26e68cf2b83c03db11843",
+  "status": "new"
+ },
+ {
+  "topic": "weather-at",
+  "key": "geosphere:w20c202612020v22",
+  "source_ids": [
+   "geosphere_warnings"
+  ],
+  "title": "Orange cold warning — Burgenland, Niederösterreich, Wien",
+  "url": "https://warnungen.geosphere.at/",
+  "published": "2026-12-02T23:00:00Z",
+  "updated": null,
+  "summary": null,
+  "severity": "medium",
+  "geo": null,
+  "fields": {
+   "warn_type": "cold",
+   "level": 2,
+   "level_name": "orange",
+   "start": "2026-12-02T23:00:00Z",
+   "end": "2026-12-03T22:59:00Z",
+   "laender": [
+    "Burgenland",
+    "Niederösterreich",
+    "Wien"
+   ],
+   "municipalities": 228
+  },
+  "material_hash": "3a67814fc28bc4737f8096f11ddc3c37f6bec38ecc03fa9827e7a4f21e2c3a12",
+  "status": "new"
+ }
+]

@@ -1,0 +1,213 @@
+{
+ "topic": "vulns",
+ "run_id": "20261202T090520Z",
+ "created_utc": "2026-12-02T09:05:20.976103Z",
+ "title": "Vulnerability digest — 02 Dec 2026, 10:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2026-59411**, Spring Spring Boot, When a Servlet-based web application that uses Actuator is deployed to Cloud Foundry, Spring Boot's default web security is disabled. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-59411](https://nvd.nist.gov/vuln/detail/CVE-2026-59411), [https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N&version=3.1](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N&version=3.1), [https://spring.io/security/cve-2026-59411](https://spring.io/security/cve-2026-59411)\n- **CVE-2026-59414**, Spring Spring Boot, Request matchers created by EndpointRequest and PathRequest may not correctly handle paths with trailing slashes, potentially leaving paths unintentionally unsecured. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-59414](https://nvd.nist.gov/vuln/detail/CVE-2026-59414), [https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N&version=3.1](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N&version=3.1), [https://spring.io/security/cve-2026-59414](https://spring.io/security/cve-2026-59414)\n- **CVE-2026-59378**, Spring Spring Boot, Spring Boot applications with Actuator can be vulnerable to an authentication bypass when a resource requiring authentication is mapped under the same path as the health endpoint. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-59378](https://nvd.nist.gov/vuln/detail/CVE-2026-59378), [https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N&version=3.1](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N&version=3.1), [https://spring.io/security/cve-2026-59378](https://spring.io/security/cve-2026-59378)\n- **CVE-2026-59374**, Spring Spring Framework, Spring Framework applications using the DataBinder allowedFields or disallowedFields mechanism may experience a data binding rules bypass when targeting indexed data types. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-59374](https://nvd.nist.gov/vuln/detail/CVE-2026-59374), [https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N&version=3.1](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N&version=3.1), [https://spring.io/security/cve-2026-59374](https://spring.io/security/cve-2026-59374)\n- **CVE-2026-59425**, Spring Spring Cloud Gateway, Unauthenticated attackers can send repeated requests to routes using the JsonToGrpc filter to cause a denial of service due to unclosed Netty-backed gRPC channels. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-59425](https://nvd.nist.gov/vuln/detail/CVE-2026-59425), [https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H&version=3.1](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H&version=3.1), [https://spring.io/security/cve-2026-59425](https://spring.io/security/cve-2026-59425)\n- **CVE-2026-59426**, Spring Spring Cloud Gateway, A shared cache key in the LocalResponseCache filter can cause a response cached for one route to be incorrectly returned to a caller matching a different route. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-59426](https://nvd.nist.gov/vuln/detail/CVE-2026-59426), [https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1), [https://spring.io/security/cve-2026-59426](https://spring.io/security/cve-2026-59426)\n- **CVE-2026-59427**, Spring Spring Cloud Gateway, The LocalResponseCache filter improperly evaluates combined Cache-Control header values, leading to the caching and exposure of protected upstream content to unauthenticated users. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-59427](https://nvd.nist.gov/vuln/detail/CVE-2026-59427), [https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1), [https://spring.io/security/cve-2026-59427](https://spring.io/security/cve-2026-59427)\n- **CVE-2026-59433**, Spring Spring Cloud Netflix, Credentials embedded in peer service URLs can be exposed within the HTML of the Eureka Server dashboard to anyone able to view it. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-59433](https://nvd.nist.gov/vuln/detail/CVE-2026-59433), [https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1), [https://spring.io/security/cve-2026-59433](https://spring.io/security/cve-2026-59433)\n- **CVE-2026-59435**, Spring Spring Cloud Config, Spring Cloud Config Server includes backend repository URIs containing userinfo credentials in clear text within property source names returned in configuration requests. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-59435](https://nvd.nist.gov/vuln/detail/CVE-2026-59435), [https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1](https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1), [https://spring.io/security/cve-2026-59435](https://spring.io/security/cve-2026-59435)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-59411</strong>, Spring Spring Boot, When a Servlet-based web application that uses Actuator is deployed to Cloud Foundry, Spring Boot's default web security is disabled. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-59411\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N&amp;version=3.1\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://spring.io/security/cve-2026-59411\" rel=\"noopener noreferrer nofollow\">spring.io</a></li>\n<li><strong>CVE-2026-59414</strong>, Spring Spring Boot, Request matchers created by EndpointRequest and PathRequest may not correctly handle paths with trailing slashes, potentially leaving paths unintentionally unsecured. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-59414\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N&amp;version=3.1\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://spring.io/security/cve-2026-59414\" rel=\"noopener noreferrer nofollow\">spring.io</a></li>\n<li><strong>CVE-2026-59378</strong>, Spring Spring Boot, Spring Boot applications with Actuator can be vulnerable to an authentication bypass when a resource requiring authentication is mapped under the same path as the health endpoint. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-59378\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N&amp;version=3.1\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://spring.io/security/cve-2026-59378\" rel=\"noopener noreferrer nofollow\">spring.io</a></li>\n<li><strong>CVE-2026-59374</strong>, Spring Spring Framework, Spring Framework applications using the DataBinder allowedFields or disallowedFields mechanism may experience a data binding rules bypass when targeting indexed data types. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-59374\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N&amp;version=3.1\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://spring.io/security/cve-2026-59374\" rel=\"noopener noreferrer nofollow\">spring.io</a></li>\n<li><strong>CVE-2026-59425</strong>, Spring Spring Cloud Gateway, Unauthenticated attackers can send repeated requests to routes using the JsonToGrpc filter to cause a denial of service due to unclosed Netty-backed gRPC channels. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-59425\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H&amp;version=3.1\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://spring.io/security/cve-2026-59425\" rel=\"noopener noreferrer nofollow\">spring.io</a></li>\n<li><strong>CVE-2026-59426</strong>, Spring Spring Cloud Gateway, A shared cache key in the LocalResponseCache filter can cause a response cached for one route to be incorrectly returned to a caller matching a different route. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-59426\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&amp;version=3.1\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://spring.io/security/cve-2026-59426\" rel=\"noopener noreferrer nofollow\">spring.io</a></li>\n<li><strong>CVE-2026-59427</strong>, Spring Spring Cloud Gateway, The LocalResponseCache filter improperly evaluates combined Cache-Control header values, leading to the caching and exposure of protected upstream content to unauthenticated users. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-59427\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&amp;version=3.1\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://spring.io/security/cve-2026-59427\" rel=\"noopener noreferrer nofollow\">spring.io</a></li>\n<li><strong>CVE-2026-59433</strong>, Spring Spring Cloud Netflix, Credentials embedded in peer service URLs can be exposed within the HTML of the Eureka Server dashboard to anyone able to view it. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-59433\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&amp;version=3.1\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://spring.io/security/cve-2026-59433\" rel=\"noopener noreferrer nofollow\">spring.io</a></li>\n<li><strong>CVE-2026-59435</strong>, Spring Spring Cloud Config, Spring Cloud Config Server includes backend repository URIs containing userinfo credentials in clear text within property source names returned in configuration requests. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-59435\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&amp;version=3.1\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://spring.io/security/cve-2026-59435\" rel=\"noopener noreferrer nofollow\">spring.io</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-59411",
+   "aliases": [],
+   "title": "When a Servlet-based web application that uses Actuator is deployed to Cloud Foundry, Spring Boot's default web security…",
+   "product": "Spring Spring Boot",
+   "severity": "critical",
+   "cvss": 9.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-59411",
+    "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N&version=3.1",
+    "https://spring.io/security/cve-2026-59411"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T08:17:45.067000Z",
+   "kev_date_added": null,
+   "match_text": "When a Servlet-based web application that uses Actuator is deployed to Cloud Foundry, Spring Boot's default web security is disabled.\nReactive web applications or Servlet-based applications with custom security configuration are not affected.\nSpring Spring Boot",
+   "core_text": "Spring Spring Boot"
+  },
+  {
+   "id": "CVE-2026-59414",
+   "aliases": [],
+   "title": "Request matchers created by EndpointRequest and PathRequest may not correctly handle paths with trailing slashes.\nThis m…",
+   "product": "Spring Spring Boot",
+   "severity": "critical",
+   "cvss": 9.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-59414",
+    "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N&version=3.1",
+    "https://spring.io/security/cve-2026-59414"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T08:17:45.420000Z",
+   "kev_date_added": null,
+   "match_text": "Request matchers created by EndpointRequest and PathRequest may not correctly handle paths with trailing slashes.\nThis may prevent security matching rules from having the intended effect and leave a path unintentionally unsecured.\nSpring Spring Boot",
+   "core_text": "Spring Spring Boot"
+  },
+  {
+   "id": "CVE-2026-59378",
+   "aliases": [],
+   "title": "Spring Boot applications with Actuator can be vulnerable to an \"Authentication Bypass\" vulnerability when an application…",
+   "product": "Spring Spring Boot",
+   "severity": "high",
+   "cvss": 8.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-59378",
+    "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N&version=3.1",
+    "https://spring.io/security/cve-2026-59378"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T08:17:42.270000Z",
+   "kev_date_added": null,
+   "match_text": "Spring Boot applications with Actuator can be vulnerable to an \"Authentication Bypass\" vulnerability when an application\nresource that requires authentication is mapped under the same path used by the health endpoint.\n\n More precisely, an application can be vulnerable when all the following are true:\n\n \n the application is a Jersey-based web application ( spring-boot-starter-jersey ), rather than Spring MVC or WebFlux \n the application has the Actuator dependency on the classpath \n the application has the Spring Security dependency on the classpath, relying on the default security configuration \n the health endpoint is exposed on a path also used by an application-provided resource, either through an additional \n \n health path (for example management.endpoint.health.probes.add-additional-paths=true , or a health group's additional-path ),\nor through management.endpoints.web.base-path=/ \n\n \n the application contributes a JAX-RS resource at that same path which requires authentication \n \n Note that mapping application endpoints under infrastructure endpoints like Actuator's is not recommended by the Spring\nteam, and doing so is likely to interfere with other configurations and cause behavior problems. While the severity for\nthis advisory is high, we expect this setup to rarely occur in production.\n\n This CVE is related to CVE-2026-22731 and CVE-2026-22733, which addressed similar issues.\nSpring Spring Boot",
+   "core_text": "Spring Spring Boot"
+  },
+  {
+   "id": "CVE-2026-59374",
+   "aliases": [],
+   "title": "Spring Framework applications that use DataBinder 's allowedFields / disallowedFields \nmechanism to restrict which prope…",
+   "product": "Spring Spring Framework",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-59374",
+    "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N&version=3.1",
+    "https://spring.io/security/cve-2026-59374"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T08:17:41.927000Z",
+   "kev_date_added": null,
+   "match_text": "Spring Framework applications that use DataBinder 's allowedFields / disallowedFields \nmechanism to restrict which properties may be set through data binding may be vulnerable to\na data binding rules bypass when targeting indexed data types.\n\n Specifically, an application is vulnerable when all the following conditions are met:\n\n \n The application uses Spring's data binding infrastructure to bind user-supplied request parameters onto a target object. \n The application configures an exact disallowedFields pattern (or a restrictive\n allowedFields pattern) to exclude one or more nested, map-keyed, or list-indexed properties\nfrom binding. \n The application does not configure any wildcard disallowedFields pattern, or no stricter allowedFields pattern. \n \n When all conditions are met, an attacker can submit malicious form fields that will write\ndata on fields that are explicitly excluded from data binding by the application configuration.\nSpring Spring Framework",
+   "core_text": "Spring Spring Framework"
+  },
+  {
+   "id": "CVE-2026-59425",
+   "aliases": [],
+   "title": "Spring Cloud Gateway's JsonToGrpc filter creates a new Netty-backed gRPC ManagedChannel for every HTTP request that matc…",
+   "product": "Spring Spring Cloud Gateway",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-59425",
+    "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H&version=3.1",
+    "https://spring.io/security/cve-2026-59425"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T08:17:46.003000Z",
+   "kev_date_added": null,
+   "match_text": "Spring Cloud Gateway's JsonToGrpc filter creates a new Netty-backed gRPC ManagedChannel for every HTTP request that matches a route using the filter. The channel is never shut down or reused, so its socket and channel resources remain open after the request completes.\n\n An unauthenticated attacker who can reach a route that uses the JsonToGrpc filter can send repeated requests and cause the gateway to retain open sockets and channel resources, resulting in a denial of service. Applications are affected only if they expose a route configured with the JsonToGrpc filter.\nSpring Spring Cloud Gateway",
+   "core_text": "Spring Spring Cloud Gateway"
+  },
+  {
+   "id": "CVE-2026-59426",
+   "aliases": [],
+   "title": "Spring Cloud Gateway's global LocalResponseCache filter uses a single cache shared by every route that does not configur…",
+   "product": "Spring Spring Cloud Gateway",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-59426",
+    "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1",
+    "https://spring.io/security/cve-2026-59426"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T08:17:46.123000Z",
+   "kev_date_added": null,
+   "match_text": "Spring Cloud Gateway's global LocalResponseCache filter uses a single cache shared by every route that does not configure the route-level LocalResponseCache filter. The cache key is built from the request URI, the Authorization header, the request cookies, and any request headers named in the response's Vary header. The route that handled the request is not part of the key.\n\n When routes match the same request URI but are selected by different predicates (for example RemoteAddr , Host , Header , Cookie , Query , or custom predicates) and forward to different upstreams, a response cached for one route can be returned to a caller that matches only another route. For example, a response cached for a restricted route can be served to a caller that matches only a public route, without that request reaching either upstream. An unauthenticated attacker can exploit this to read responses that were meant for a different audience.\n\n Applications are affected only if the global LocalResponseCache is enabled and at least two routes that use it match the same request URI but are separated by predicates that do not influence the cache key. Routes that configure the route-level LocalResponseCache filter use their own per-route cache and are not affected.\nSpring Spring Cloud Gateway",
+   "core_text": "Spring Spring Cloud Gateway"
+  },
+  {
+   "id": "CVE-2026-59427",
+   "aliases": [],
+   "title": "Spring Cloud Gateway's LocalResponseCache decides whether an upstream response may be stored by comparing each complete …",
+   "product": "Spring Spring Cloud Gateway",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-59427",
+    "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1",
+    "https://spring.io/security/cve-2026-59427"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T08:17:46.243000Z",
+   "kev_date_added": null,
+   "match_text": "Spring Cloud Gateway's LocalResponseCache decides whether an upstream response may be stored by comparing each complete Cache-Control header value with the strings private and no-store , instead of parsing the comma-separated directives. A protected upstream response with a combined value, such as private, no-store or the Spring Security default no-cache, no-store, max-age=0, must-revalidate , is therefore stored in the route cache even though the upstream prohibited it. A later request can then be served that cached response without reaching the upstream, so an unauthenticated attacker can read content that was meant for an authenticated user.\n\n Applications are affected only if LocalResponseCache is enabled on a route that forwards to an upstream that returns user-specific or otherwise private responses with a Cache-Control header containing more than one directive, and the upstream does not distinguish callers with a Vary header.\nSpring Spring Cloud Gateway",
+   "core_text": "Spring Spring Cloud Gateway"
+  },
+  {
+   "id": "CVE-2026-59433",
+   "aliases": [],
+   "title": "The Eureka Server dashboard in Spring Cloud Netflix renders the URLs of peer replicas in its HTML.\nCredentials embedded …",
+   "product": "Spring Spring Cloud Netflix",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-59433",
+    "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1",
+    "https://spring.io/security/cve-2026-59433"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T08:17:47.017000Z",
+   "kev_date_added": null,
+   "match_text": "The Eureka Server dashboard in Spring Cloud Netflix renders the URLs of peer replicas in its HTML.\nCredentials embedded in peer service URLs can be exposed in the dashboard to anyone who can view it.\n\n Applications are affected when they run Eureka Server with the dashboard enabled (the default), have peer Eureka nodes configured with credentials embedded in their service URLs, and the dashboard is accessible without authentication.\nSpring Spring Cloud Netflix",
+   "core_text": "Spring Spring Cloud Netflix"
+  },
+  {
+   "id": "CVE-2026-59435",
+   "aliases": [],
+   "title": "Spring Cloud Config Server includes the full URI of its backend repository in the name of every property source it retur…",
+   "product": "Spring Spring Cloud Config",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-59435",
+    "https://nvd.nist.gov/vuln-metrics/cvss/v3-calculator?vector=AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N&version=3.1",
+    "https://spring.io/security/cve-2026-59435"
+   ],
+   "summarised": true,
+   "published": "2026-12-02T08:17:47.257000Z",
+   "kev_date_added": null,
+   "match_text": "Spring Cloud Config Server includes the full URI of its backend repository in the name of every property source it returns. When the Git or SVN repository URI contains credentials in its userinfo section, those credentials are returned in clear text in the response body of every successful configuration request.\nSpring Spring Cloud Config",
+   "core_text": "Spring Spring Cloud Config"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
