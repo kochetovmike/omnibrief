@@ -6,10 +6,10 @@
   "status": "ok"
  },
  "earthquakes": {
-  "error": null,
-  "last_attempt": "2026-12-02T02:05:25.421979+00:00",
+  "error": "all sources failed",
+  "last_attempt": "2026-12-02T03:05:20.102372+00:00",
   "last_success": "2026-12-02T02:05:25.421979+00:00",
-  "status": "ok"
+  "status": "failed"
  },
  "safety-gate": {
   "error": null,
@@ -19,8 +19,8 @@
  },
  "space-weather": {
   "error": null,
-  "last_attempt": "2026-12-02T02:05:25.421979+00:00",
-  "last_success": "2026-12-02T02:05:25.421979+00:00",
+  "last_attempt": "2026-12-02T03:05:20.102372+00:00",
+  "last_success": "2026-12-02T03:05:20.102372+00:00",
   "status": "ok"
  },
  "tenders": {
@@ -31,14 +31,14 @@
  },
  "vulns": {
   "error": null,
-  "last_attempt": "2026-12-02T02:05:25.421979+00:00",
-  "last_success": "2026-12-02T02:05:25.421979+00:00",
+  "last_attempt": "2026-12-02T03:05:20.102372+00:00",
+  "last_success": "2026-12-02T03:05:20.102372+00:00",
   "status": "ok"
  },
  "weather-at": {
   "error": null,
-  "last_attempt": "2026-12-02T02:05:25.421979+00:00",
-  "last_success": "2026-12-02T02:05:25.421979+00:00",
+  "last_attempt": "2026-12-02T03:05:20.102372+00:00",
+  "last_success": "2026-12-02T03:05:20.102372+00:00",
   "status": "ok"
  }
 }
