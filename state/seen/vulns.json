@@ -2586,7 +2586,7 @@
   "first_seen": "2026-12-03T20:05:20.157361Z",
   "kev": false,
   "last_material_change": "2026-12-03T20:05:20.157361Z",
-  "last_seen": "2026-12-03T22:05:13.616562Z",
+  "last_seen": "2026-12-03T23:05:22.746173Z",
   "patched": [],
   "severity": "high"
  },
@@ -2620,6 +2620,15 @@
   "kev": false,
   "last_material_change": "2026-12-01T16:05:21.172920Z",
   "last_seen": "2026-12-01T21:05:24.589137Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-141347": {
+  "aliases": [],
+  "first_seen": "2026-12-03T23:05:22.746173Z",
+  "kev": false,
+  "last_material_change": "2026-12-03T23:05:22.746173Z",
+  "last_seen": "2026-12-03T23:05:22.746173Z",
   "patched": [],
   "severity": "high"
  },
@@ -3462,7 +3471,7 @@
   "first_seen": "2026-12-03T19:05:19.568363Z",
   "kev": true,
   "last_material_change": "2026-12-03T19:05:19.568363Z",
-  "last_seen": "2026-12-03T22:05:13.616562Z",
+  "last_seen": "2026-12-03T23:05:22.746173Z",
   "patched": [],
   "severity": "high"
  },
