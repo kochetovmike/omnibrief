@@ -2708,6 +2708,15 @@
   ],
   "severity": "high"
  },
+ "CVE-2026-143961": {
+  "aliases": [],
+  "first_seen": "2026-12-03T15:05:17.470734Z",
+  "kev": false,
+  "last_material_change": "2026-12-03T15:05:17.470734Z",
+  "last_seen": "2026-12-03T15:05:17.470734Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-19793": {
   "aliases": [],
   "first_seen": "2026-11-22T01:55:21.077131Z",
