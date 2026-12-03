@@ -814,7 +814,7 @@
   "first_seen": "2026-12-03T08:05:16.257147Z",
   "kev": false,
   "last_material_change": "2026-12-03T08:05:16.257147Z",
-  "last_seen": "2026-12-03T08:05:16.257147Z",
+  "last_seen": "2026-12-03T09:05:33.205739Z",
   "patched": [],
   "severity": "high"
  },
@@ -1084,7 +1084,7 @@
   "first_seen": "2026-12-03T08:05:16.257147Z",
   "kev": false,
   "last_material_change": "2026-12-03T08:05:16.257147Z",
-  "last_seen": "2026-12-03T08:05:16.257147Z",
+  "last_seen": "2026-12-03T09:05:33.205739Z",
   "patched": [],
   "severity": "high"
  },
@@ -1219,7 +1219,7 @@
   "first_seen": "2026-12-03T07:05:19.347081Z",
   "kev": false,
   "last_material_change": "2026-12-03T07:05:19.347081Z",
-  "last_seen": "2026-12-03T08:05:16.257147Z",
+  "last_seen": "2026-12-03T09:05:33.205739Z",
   "patched": [],
   "severity": "high"
  },
@@ -2508,7 +2508,7 @@
   "first_seen": "2026-12-03T08:05:16.257147Z",
   "kev": false,
   "last_material_change": "2026-12-03T08:05:16.257147Z",
-  "last_seen": "2026-12-03T08:05:16.257147Z",
+  "last_seen": "2026-12-03T09:05:33.205739Z",
   "patched": [],
   "severity": "high"
  },
@@ -2626,7 +2626,7 @@
   "first_seen": "2026-12-03T08:05:16.257147Z",
   "kev": false,
   "last_material_change": "2026-12-03T08:05:16.257147Z",
-  "last_seen": "2026-12-03T08:05:16.257147Z",
+  "last_seen": "2026-12-03T09:05:33.205739Z",
   "patched": [],
   "severity": "critical"
  },
@@ -3434,6 +3434,24 @@
   "kev": false,
   "last_material_change": "2026-11-26T17:05:14.478845Z",
   "last_seen": "2026-11-26T22:05:18.782244Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-88253": {
+  "aliases": [],
+  "first_seen": "2026-12-03T09:05:33.205739Z",
+  "kev": false,
+  "last_material_change": "2026-12-03T09:05:33.205739Z",
+  "last_seen": "2026-12-03T09:05:33.205739Z",
+  "patched": [],
+  "severity": "critical"
+ },
+ "CVE-2026-88768": {
+  "aliases": [],
+  "first_seen": "2026-12-03T09:05:33.205739Z",
+  "kev": false,
+  "last_material_change": "2026-12-03T09:05:33.205739Z",
+  "last_seen": "2026-12-03T09:05:33.205739Z",
   "patched": [],
   "severity": "high"
  },
