@@ -2521,7 +2521,7 @@
   "first_seen": "2026-12-02T22:05:19.498650Z",
   "kev": false,
   "last_material_change": "2026-12-02T22:05:19.498650Z",
-  "last_seen": "2026-12-03T02:05:15.006628Z",
+  "last_seen": "2026-12-03T03:05:27.922532Z",
   "patched": [],
   "severity": "high"
  },
@@ -2657,7 +2657,7 @@
   "first_seen": "2026-12-02T22:05:19.498650Z",
   "kev": false,
   "last_material_change": "2026-12-02T22:05:19.498650Z",
-  "last_seen": "2026-12-03T02:05:15.006628Z",
+  "last_seen": "2026-12-03T03:05:27.922532Z",
   "patched": [
    "swift:github.com/vapor/jwt-kit@5.8.0"
   ],
