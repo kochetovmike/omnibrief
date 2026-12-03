@@ -1196,6 +1196,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-133950": {
+  "aliases": [],
+  "first_seen": "2026-12-03T07:05:19.347081Z",
+  "kev": false,
+  "last_material_change": "2026-12-03T07:05:19.347081Z",
+  "last_seen": "2026-12-03T07:05:19.347081Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-133951": {
   "aliases": [],
   "first_seen": "2026-11-26T16:05:15.942624Z",
