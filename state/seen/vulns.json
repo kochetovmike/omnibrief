@@ -2528,7 +2528,7 @@
   "first_seen": "2026-11-30T18:05:24.528288Z",
   "kev": false,
   "last_material_change": "2026-11-30T18:05:24.528288Z",
-  "last_seen": "2026-12-03T18:05:21.790720Z",
+  "last_seen": "2026-12-03T19:05:19.568363Z",
   "patched": [
    "go:github.com/tinyauthapp/tinyauth@1.0.1-0.20260825140756-847d8325c70b"
   ],
@@ -2713,7 +2713,7 @@
   "first_seen": "2026-12-03T15:05:17.470734Z",
   "kev": false,
   "last_material_change": "2026-12-03T15:05:17.470734Z",
-  "last_seen": "2026-12-03T18:05:21.790720Z",
+  "last_seen": "2026-12-03T19:05:19.568363Z",
   "patched": [],
   "severity": "high"
  },
@@ -3443,6 +3443,15 @@
   "kev": false,
   "last_material_change": "2026-11-26T17:05:14.478845Z",
   "last_seen": "2026-11-26T22:05:18.782244Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-87887": {
+  "aliases": [],
+  "first_seen": "2026-12-03T19:05:19.568363Z",
+  "kev": true,
+  "last_material_change": "2026-12-03T19:05:19.568363Z",
+  "last_seen": "2026-12-03T19:05:19.568363Z",
   "patched": [],
   "severity": "high"
  },
