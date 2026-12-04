@@ -2784,6 +2784,17 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-144962": {
+  "aliases": [
+   "GHSA-xwxf-xc5j-p7hx"
+  ],
+  "first_seen": "2026-12-04T16:05:20.053000Z",
+  "kev": false,
+  "last_material_change": "2026-12-04T16:05:20.053000Z",
+  "last_seen": "2026-12-04T16:05:20.053000Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-19793": {
   "aliases": [],
   "first_seen": "2026-11-22T01:55:21.077131Z",
@@ -3518,7 +3529,7 @@
   "first_seen": "2026-12-03T19:05:19.568363Z",
   "kev": true,
   "last_material_change": "2026-12-03T19:05:19.568363Z",
-  "last_seen": "2026-12-04T15:05:22.273582Z",
+  "last_seen": "2026-12-04T16:05:20.053000Z",
   "patched": [],
   "severity": "high"
  },
