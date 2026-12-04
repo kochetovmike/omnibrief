@@ -1,0 +1,44 @@
+{
+ "due": {
+  "arxiv-ai": "skipped: done for this period",
+  "earthquakes": "skipped: not yet",
+  "safety-gate": "skipped: done for this period",
+  "space-weather": "skipped: not yet",
+  "tenders": "due: cadence",
+  "vulns": "skipped: not yet",
+  "weather-at": "skipped: not yet"
+ },
+ "finished_utc": "2026-12-04T08:49:07.530761+00:00",
+ "llm_calls": 1,
+ "run_id": "20261204T084855Z",
+ "sinks": {
+  "artifact": "ok",
+  "jsonl_git": "ok"
+ },
+ "started_utc": "2026-12-04T08:48:55.717999+00:00",
+ "static": {
+  "arxiv-ai": "ok",
+  "earthquakes": "ok",
+  "safety-gate": "ok",
+  "space-weather": "ok",
+  "tenders": "ok",
+  "vulns": "ok",
+  "weather-at": "ok"
+ },
+ "status": "ok",
+ "topics": {
+  "tenders": {
+   "counts": {
+    "emitted": 60,
+    "fetched": 270,
+    "new_or_updated": 60
+   },
+   "error": null,
+   "llm": "ok",
+   "sources": {
+    "ted": "ok"
+   },
+   "status": "ok"
+  }
+ }
+}

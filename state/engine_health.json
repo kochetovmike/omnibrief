@@ -13,7 +13,7 @@
    "type": "telegram"
   },
   "tg_security": {
-   "last_attempt_utc": "2026-12-04T07:05:49.889330+00:00",
+   "last_attempt_utc": "2026-12-04T08:05:44.173432+00:00",
    "reason": null,
    "status": "ok",
    "type": "telegram"
@@ -25,15 +25,15 @@
    "type": "telegram"
   }
  },
- "last_run_utc": "2026-12-04T08:05:14.712869+00:00",
- "last_success_utc": "2026-12-04T08:05:14.712869+00:00",
+ "last_run_utc": "2026-12-04T08:48:55.717999+00:00",
+ "last_success_utc": "2026-12-04T08:48:55.717999+00:00",
  "llm": {
-  "calls_today": 3,
+  "calls_today": 4,
   "per_day": 40,
   "per_run": 6,
-  "this_run": 0
+  "this_run": 1
  },
- "run_id": "20261204T080514Z",
+ "run_id": "20261204T084855Z",
  "sinks": {
   "artifact": "ok",
   "jsonl_git": "ok"
@@ -49,7 +49,7 @@
    "status": "ok"
   },
   "earthquakes": {
-   "due": "due: cadence",
+   "due": "skipped: not yet",
    "error": null,
    "last_attempt": "2026-12-04T08:05:14.712869+00:00",
    "last_success": "2026-12-04T08:05:14.712869+00:00",
@@ -65,7 +65,7 @@
    "status": "ok"
   },
   "space-weather": {
-   "due": "due: cadence",
+   "due": "skipped: not yet",
    "error": null,
    "last_attempt": "2026-12-04T08:05:14.712869+00:00",
    "last_success": "2026-12-04T08:05:14.712869+00:00",
@@ -73,15 +73,15 @@
    "status": "ok"
   },
   "tenders": {
-   "due": "skipped: before 09:30",
+   "due": "due: cadence",
    "error": null,
-   "last_attempt": "2026-12-03T09:05:33.205739+00:00",
-   "last_success": "2026-12-03T09:05:33.205739+00:00",
+   "last_attempt": "2026-12-04T08:48:55.717999+00:00",
+   "last_success": "2026-12-04T08:48:55.717999+00:00",
    "static": "ok",
    "status": "ok"
   },
   "vulns": {
-   "due": "due: cadence",
+   "due": "skipped: not yet",
    "error": null,
    "last_attempt": "2026-12-04T08:05:14.712869+00:00",
    "last_success": "2026-12-04T08:05:14.712869+00:00",
@@ -89,7 +89,7 @@
    "status": "ok"
   },
   "weather-at": {
-   "due": "due: cadence",
+   "due": "skipped: not yet",
    "error": null,
    "last_attempt": "2026-12-04T08:05:14.712869+00:00",
    "last_success": "2026-12-04T08:05:14.712869+00:00",
