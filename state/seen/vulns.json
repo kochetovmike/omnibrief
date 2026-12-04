@@ -278,6 +278,15 @@
   "patched": [],
   "severity": "critical"
  },
+ "CVE-2026-118743": {
+  "aliases": [],
+  "first_seen": "2026-12-04T01:05:18.314509Z",
+  "kev": false,
+  "last_material_change": "2026-12-04T01:05:18.314509Z",
+  "last_seen": "2026-12-04T01:05:18.314509Z",
+  "patched": [],
+  "severity": "critical"
+ },
  "CVE-2026-119061": {
   "aliases": [],
   "first_seen": "2026-11-22T01:55:21.077131Z",
@@ -1096,6 +1105,15 @@
   "last_seen": "2026-11-27T23:05:14.815920Z",
   "patched": [],
   "severity": null
+ },
+ "CVE-2026-133300": {
+  "aliases": [],
+  "first_seen": "2026-12-04T01:05:18.314509Z",
+  "kev": false,
+  "last_material_change": "2026-12-04T01:05:18.314509Z",
+  "last_seen": "2026-12-04T01:05:18.314509Z",
+  "patched": [],
+  "severity": "critical"
  },
  "CVE-2026-133303": {
   "aliases": [],
@@ -2586,7 +2604,7 @@
   "first_seen": "2026-12-03T20:05:20.157361Z",
   "kev": false,
   "last_material_change": "2026-12-03T20:05:20.157361Z",
-  "last_seen": "2026-12-04T00:05:26.983906Z",
+  "last_seen": "2026-12-04T01:05:18.314509Z",
   "patched": [],
   "severity": "high"
  },
@@ -2600,6 +2618,15 @@
   "last_seen": "2026-11-30T01:00:16.224392Z",
   "patched": [],
   "severity": "high"
+ },
+ "CVE-2026-139934": {
+  "aliases": [],
+  "first_seen": "2026-12-04T01:05:18.314509Z",
+  "kev": false,
+  "last_material_change": "2026-12-04T01:05:18.314509Z",
+  "last_seen": "2026-12-04T01:05:18.314509Z",
+  "patched": [],
+  "severity": "critical"
  },
  "CVE-2026-140250": {
   "aliases": [
@@ -2628,7 +2655,7 @@
   "first_seen": "2026-12-03T23:05:22.746173Z",
   "kev": false,
   "last_material_change": "2026-12-03T23:05:22.746173Z",
-  "last_seen": "2026-12-04T00:05:26.983906Z",
+  "last_seen": "2026-12-04T01:05:18.314509Z",
   "patched": [],
   "severity": "high"
  },
@@ -2734,6 +2761,17 @@
   "kev": false,
   "last_material_change": "2026-12-03T15:05:17.470734Z",
   "last_seen": "2026-12-03T20:05:20.157361Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-144468": {
+  "aliases": [
+   "GHSA-mcrf-v94r-p6fc"
+  ],
+  "first_seen": "2026-12-04T01:05:18.314509Z",
+  "kev": false,
+  "last_material_change": "2026-12-04T01:05:18.314509Z",
+  "last_seen": "2026-12-04T01:05:18.314509Z",
   "patched": [],
   "severity": "high"
  },
@@ -3471,7 +3509,7 @@
   "first_seen": "2026-12-03T19:05:19.568363Z",
   "kev": true,
   "last_material_change": "2026-12-03T19:05:19.568363Z",
-  "last_seen": "2026-12-04T00:05:26.983906Z",
+  "last_seen": "2026-12-04T01:05:18.314509Z",
   "patched": [],
   "severity": "high"
  },
