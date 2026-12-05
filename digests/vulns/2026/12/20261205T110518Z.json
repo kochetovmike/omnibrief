@@ -1,0 +1,257 @@
+{
+ "topic": "vulns",
+ "run_id": "20261205T110518Z",
+ "created_utc": "2026-12-05T11:05:18.268612Z",
+ "title": "Vulnerability digest — 05 Dec 2026, 12:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2026-142640**, fireplugins FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment, allows Privilege Escalation via Administrator Account Takeover due to unsafe shortcode handling.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-142640)\n  - [Plugin Browser Plugin.php](https://plugins.trac.wordpress.org/browser/firebox/tags/3.1.17/Inc/Core/Plugin.php#L269)\n  - [Plugin Browser Shortcodes.php](https://plugins.trac.wordpress.org/browser/firebox/tags/3.1.17/Inc/Core/Shortcodes/Shortcodes.php#L176)\n- **CVE-2026-142685**, catchthemes Essential Widgets, is vulnerable to Privilege Escalation via Administrator Account Takeover through an unvalidated shortcode attribute passed to `wp_tag_cloud()`.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-142685)\n  - [Plugin Browser index.php L120](https://plugins.trac.wordpress.org/browser/essential-widgets/tags/3.2.1/includes/ew-block/blocks/ew-tags/index.php#L120)\n  - [Plugin Browser index.php L121](https://plugins.trac.wordpress.org/browser/essential-widgets/tags/3.2.1/includes/ew-block/blocks/ew-tags/index.php#L121)\n- **CVE-2026-118203**, netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!, suffers from Sensitive Information Exposure via the 'format' parameter, enabling unauthenticated attackers to extract user meta and personal details.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-118203)\n  - [Plugin Browser em-calendar.php](https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.8/classes/em-calendar.php#L18)\n  - [Plugin Browser em-event.php](https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.8/classes/em-event.php#L3310)\n- **CVE-2026-136895**, prasunsen Arigato Autoresponder and Newsletter, is vulnerable to blind SQL Injection via WPForms integration parameters due to insufficient escaping and lack of query preparation.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-136895)\n  - [SVN Tag 2.7.2.9](https://plugins.svn.wordpress.org/bft-autoresponder/tags/2.7.2.9)\n  - [Plugin Browser bft-lib.php](https://plugins.trac.wordpress.org/browser/bft-autoresponder/tags/2.7.2.8/bft-lib.php#L258)\n- **CVE-2026-129331**, wplegalpages WPLP Cookie Consent – Cookie Banner, Cookie Notice, Cookie Scanner & Script Blocker for GDPR, CCPA & Google Consent Mode v2, contains a Stored Cross-Site Scripting vulnerability via the 'form_data[wpl_datarequest_name]' parameter.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-129331)\n  - [Plugin Browser Admin Class L1587](https://plugins.trac.wordpress.org/browser/gdpr-cookie-consent/tags/4.5.0/admin/class-gdpr-cookie-consent-admin.php#L1587)\n  - [Plugin Browser Admin Class L1597](https://plugins.trac.wordpress.org/browser/gdpr-cookie-consent/tags/4.5.0/admin/class-gdpr-cookie-consent-admin.php#L1597)\n- **CVE-2026-133402**, netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!, is vulnerable to Stored Cross-Site Scripting via contact placeholders due to missing context-aware escaping.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-133402)\n  - [Plugin Browser em-event.php L3566](https://plugins.trac.wordpress.org/browser/events-manager/tags/7.5/classes/em-event.php#L3566)\n  - [Plugin Browser em-event.php L3582](https://plugins.trac.wordpress.org/browser/events-manager/tags/7.5/classes/em-event.php#L3582)\n- **CVE-2026-137040**, movingcart 우커머스 포트원 플러그인 (국내 모든 PG를 한 번에), allows Stored Cross-Site Scripting via the 'reason' parameter due to insufficient input sanitization and output escaping.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-137040)\n  - [Plugin Browser portone-functions.php L748](https://plugins.trac.wordpress.org/browser/iamport-for-woocommerce/trunk/includes/portone-functions.php#L748)\n  - [Plugin Browser portone-functions.php L762](https://plugins.trac.wordpress.org/browser/iamport-for-woocommerce/trunk/includes/portone-functions.php#L762)\n- **CVE-2026-137047**, holithemes Click to Chat – HoliThemes, is vulnerable to Stored Cross-Site Scripting via the 'position' parameter in legacy interface settings.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-137047)\n  - [Plugin Browser class-ccw-shortcode.php L233](https://plugins.trac.wordpress.org/browser/click-to-chat-for-whatsapp/tags/4.47/prev/inc/class-ccw-shortcode.php#L233)\n  - [Plugin Browser class-ccw-shortcode.php L249](https://plugins.trac.wordpress.org/browser/click-to-chat-for-whatsapp/tags/4.47/prev/inc/class-ccw-shortcode.php#L249)\n- **CVE-2026-137146**, elextensions ELEX WooCommerce Request a Quote, suffers from Stored Cross-Site Scripting via the 'order_comments' parameter.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-137146)\n  - [Plugin Browser QuoteListModel.php](https://plugins.trac.wordpress.org/browser/elex-request-a-quote/tags/2.4.2/src/Quotelist/Models/QuoteListModel.php#L963)\n  - [Plugin Browser QuoteListController.php](https://plugins.trac.wordpress.org/browser/elex-request-a-quote/tags/2.4.2/src/Quotelist/QuoteListController.php#L215)\n- **CVE-2026-142509**, inspirelabs InPost PL, contains a Stored Cross-Site Scripting vulnerability via parcel locker ID parameters.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-142509)\n  - [Plugin Browser Repository Root](https://plugins.trac.wordpress.org/browser/inpost-for-woocommerce/)\n  - [Plugin Browser EasyPack.php](https://plugins.trac.wordpress.org/browser/inpost-for-woocommerce/tags/2.0.1/src/InspireLabs/WoocommerceInpost/EasyPack.php#L1069)\n- **CVE-2026-97018**, netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!, is vulnerable to Stored Cross-Site Scripting via the 'booking_id' parameter when guest bookings are enabled.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-97018)\n  - [Plugin Browser em-booking.php L167](https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.5/classes/em-booking.php#L167)\n  - [Plugin Browser em-booking.php L30](https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.5/classes/em-booking.php#L30)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-142640</strong>, fireplugins FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin &amp; Cart Abandonment, allows Privilege Escalation via Administrator Account Takeover due to unsafe shortcode handling.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142640\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/firebox/tags/3.1.17/Inc/Core/Plugin.php#L269\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/firebox/tags/3.1.17/Inc/Core/Shortcodes/Shortcodes.php#L176\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-142685</strong>, catchthemes Essential Widgets, is vulnerable to Privilege Escalation via Administrator Account Takeover through an unvalidated shortcode attribute passed to <code>wp_tag_cloud()</code>.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142685\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/essential-widgets/tags/3.2.1/includes/ew-block/blocks/ew-tags/index.php#L120\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/essential-widgets/tags/3.2.1/includes/ew-block/blocks/ew-tags/index.php#L121\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-118203</strong>, netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!, suffers from Sensitive Information Exposure via the 'format' parameter, enabling unauthenticated attackers to extract user meta and personal details.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-118203\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.8/classes/em-calendar.php#L18\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.8/classes/em-event.php#L3310\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136895</strong>, prasunsen Arigato Autoresponder and Newsletter, is vulnerable to blind SQL Injection via WPForms integration parameters due to insufficient escaping and lack of query preparation.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136895\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.svn.wordpress.org/bft-autoresponder/tags/2.7.2.9\" rel=\"noopener noreferrer nofollow\">plugins.svn.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/bft-autoresponder/tags/2.7.2.8/bft-lib.php#L258\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-129331</strong>, wplegalpages WPLP Cookie Consent – Cookie Banner, Cookie Notice, Cookie Scanner &amp; Script Blocker for GDPR, CCPA &amp; Google Consent Mode v2, contains a Stored Cross-Site Scripting vulnerability via the 'form_data[wpl_datarequest_name]' parameter.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-129331\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/gdpr-cookie-consent/tags/4.5.0/admin/class-gdpr-cookie-consent-admin.php#L1587\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/gdpr-cookie-consent/tags/4.5.0/admin/class-gdpr-cookie-consent-admin.php#L1597\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-133402</strong>, netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!, is vulnerable to Stored Cross-Site Scripting via contact placeholders due to missing context-aware escaping.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133402\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/events-manager/tags/7.5/classes/em-event.php#L3566\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/events-manager/tags/7.5/classes/em-event.php#L3582\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-137040</strong>, movingcart 우커머스 포트원 플러그인 (국내 모든 PG를 한 번에), allows Stored Cross-Site Scripting via the 'reason' parameter due to insufficient input sanitization and output escaping.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-137040\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/iamport-for-woocommerce/trunk/includes/portone-functions.php#L748\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/iamport-for-woocommerce/trunk/includes/portone-functions.php#L762\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-137047</strong>, holithemes Click to Chat – HoliThemes, is vulnerable to Stored Cross-Site Scripting via the 'position' parameter in legacy interface settings.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-137047\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/click-to-chat-for-whatsapp/tags/4.47/prev/inc/class-ccw-shortcode.php#L233\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/click-to-chat-for-whatsapp/tags/4.47/prev/inc/class-ccw-shortcode.php#L249\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-137146</strong>, elextensions ELEX WooCommerce Request a Quote, suffers from Stored Cross-Site Scripting via the 'order_comments' parameter.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-137146\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/elex-request-a-quote/tags/2.4.2/src/Quotelist/Models/QuoteListModel.php#L963\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/elex-request-a-quote/tags/2.4.2/src/Quotelist/QuoteListController.php#L215\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-142509</strong>, inspirelabs InPost PL, contains a Stored Cross-Site Scripting vulnerability via parcel locker ID parameters.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142509\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/inpost-for-woocommerce/\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/inpost-for-woocommerce/tags/2.0.1/src/InspireLabs/WoocommerceInpost/EasyPack.php#L1069\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-97018</strong>, netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!, is vulnerable to Stored Cross-Site Scripting via the 'booking_id' parameter when guest bookings are enabled.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-97018\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.5/classes/em-booking.php#L167\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.5/classes/em-booking.php#L30\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-142640",
+   "aliases": [],
+   "title": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulne…",
+   "product": "fireplugins FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142640",
+    "https://plugins.trac.wordpress.org/browser/firebox/tags/3.1.17/Inc/Core/Plugin.php#L269",
+    "https://plugins.trac.wordpress.org/browser/firebox/tags/3.1.17/Inc/Core/Shortcodes/Shortcodes.php#L176"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:34.797000Z",
+   "kev_date_added": null,
+   "match_text": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute — which strips HTML tags but preserves bare WordPress function names — before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. E",
+   "core_text": "fireplugins FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment"
+  },
+  {
+   "id": "CVE-2026-142685",
+   "aliases": [],
+   "title": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in a…",
+   "product": "catchthemes Essential Widgets",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142685",
+    "https://plugins.trac.wordpress.org/browser/essential-widgets/tags/3.2.1/includes/ew-block/blocks/ew-tags/index.php#L120",
+    "https://plugins.trac.wordpress.org/browser/essential-widgets/tags/3.2.1/includes/ew-block/blocks/ew-tags/index.php#L121"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:34.993000Z",
+   "kev_date_added": null,
+   "match_text": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `topic_count_scale_callback` shortcode attribute directly into the argument array passed to `wp_tag_cloud()` without any `function_exists()`, `is_callable()`, or allowlist check — a validation step that is present in the widget's own `update()` method in `class-ew-tags.php` but was omitted from the shortcode handler. WordPress core's `wp_generate_tag_cloud()` then executes `call_user_func($args['topic_count_scale_callback'], $tag->count)`, invoking any named PHP function with a taxonomy term's post count as the first integer argument. This makes it possible for unauthenticated attackers to supply `topic_count_scale_callback=wp_set_auth_cookie` and arrange for a taxonomy term whose count matches a target user's ID — such as user ID 1 for the default administrator — causing WordPress to mint and set valid authentication cookies for that account, granting the attacker full administrative access. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.\ncatchthemes Essential Widgets",
+   "core_text": "catchthemes Essential Widgets"
+  },
+  {
+   "id": "CVE-2026-118203",
+   "aliases": [],
+   "title": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Sensitive…",
+   "product": "netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-118203",
+    "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.8/classes/em-calendar.php#L18",
+    "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.8/classes/em-event.php#L3310"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:28.747000Z",
+   "kev_date_added": null,
+   "match_text": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 7.4.10 via the 'format' parameter. This makes it possible for unauthenticated attackers to extract the event owner's full name, WordPress username, email address, phone number, numeric user ID, and arbitrary user meta values — including third-party plugin secrets such as 2FA/TOTP secrets, per-user API keys, and WooCommerce billing data — via the #_CONTACTMETA{key} placeholder and fixed contact placeholders. Any published event on the site is sufficient to trigger disclosure; a single unauthenticated GET request with a crafted format parameter returns the targeted data in the HTTP response.\nnetweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!",
+   "core_text": "netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!"
+  },
+  {
+   "id": "CVE-2026-136895",
+   "aliases": [],
+   "title": "The Arigato Autoresponder and Newsletter plugin for WordPress is vulnerable to blind SQL Injection via the 'wpforms[fiel…",
+   "product": "prasunsen Arigato Autoresponder and Newsletter",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136895",
+    "https://plugins.svn.wordpress.org/bft-autoresponder/tags/2.7.2.9",
+    "https://plugins.trac.wordpress.org/browser/bft-autoresponder/tags/2.7.2.8/bft-lib.php#L258"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:31.027000Z",
+   "kev_date_added": null,
+   "match_text": "The Arigato Autoresponder and Newsletter plugin for WordPress is vulnerable to blind SQL Injection via the 'wpforms[fields][<name_field_id>][first] / [last]' parameter in all versions up to, and including, 2.7.2.8 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. Exploitation requires that the WPForms integration is configured and active within the plugin, and that the attacker has previously submitted a benign subscription through a published form containing a name field in order to pre-create the target login record and reach the vulnerable LIKE query branch.\nprasunsen Arigato Autoresponder and Newsletter",
+   "core_text": "prasunsen Arigato Autoresponder and Newsletter"
+  },
+  {
+   "id": "CVE-2026-129331",
+   "aliases": [],
+   "title": "The WPLP Cookie Consent – Cookie Banner & Consent Management for GDPR, CCPA & Google Consent Mode plugin for WordPress i…",
+   "product": "wplegalpages WPLP Cookie Consent – Cookie Banner, Cookie Notice, Cookie Scanner & Script Blocker for GDPR, CCPA & Google Consent Mode v2",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-129331",
+    "https://plugins.trac.wordpress.org/browser/gdpr-cookie-consent/tags/4.5.0/admin/class-gdpr-cookie-consent-admin.php#L1587",
+    "https://plugins.trac.wordpress.org/browser/gdpr-cookie-consent/tags/4.5.0/admin/class-gdpr-cookie-consent-admin.php#L1597"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:29.143000Z",
+   "kev_date_added": null,
+   "match_text": "The WPLP Cookie Consent – Cookie Banner & Consent Management for GDPR, CCPA & Google Consent Mode plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'form_data[wpl_datarequest_name]' parameter in all versions up to, and including, 4.5.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected payload is stored via an unauthenticated AJAX endpoint whose required nonces are both publicly emitted on the plugin's Data Subject Access Request shortcode page, and the script executes in the browser session of any administrator who opens the Compliance Records → Data Requests screen.\nwplegalpages WPLP Cookie Consent – Cookie Banner, Cookie Notice, Cookie Scanner & Script Blocker for GDPR, CCPA & Google Consent Mode v2",
+   "core_text": "wplegalpages WPLP Cookie Consent – Cookie Banner, Cookie Notice, Cookie Scanner & Script Blocker for GDPR, CCPA & Google Consent Mode v2"
+  },
+  {
+   "id": "CVE-2026-133402",
+   "aliases": [],
+   "title": "The Events Manager plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '#_CONTACTNAME', '#_CONTACT…",
+   "product": "netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133402",
+    "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.5/classes/em-event.php#L3566",
+    "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.5/classes/em-event.php#L3582"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:29.533000Z",
+   "kev_date_added": null,
+   "match_text": "The Events Manager plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '#_CONTACTNAME', '#_CONTACTPHONE' and '#_CONTACTMETA' contact placeholders in versions up to, and including, 7.7.1 This is due to the EM_Event::output() placeholder renderer in classes/em-event.php substituting the event owner's display_name, dbem_phone user meta, and non-protected user meta directly into admin-authored event templates via str_replace() with no context-aware escaping (no esc_attr()/esc_html()). This makes it possible for authenticated attackers, with contributor-level access and above (any role granted the default 'edit_events' capability) who own an approved event, to inject arbitrary web scripts in pages that will execute whenever a user accesses an event-listing page where an administrator has placed one of these placeholders inside an HTML attribute context. Exploitation by unauthenticated attackers requires that dbem_events_anonymous_submissions is enabled AND dbem_events_anonymous_user is configured. On a default installation, where that is not configured, the vulnerability requires attackers with custom-level access and above.\nnetweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!",
+   "core_text": "netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!"
+  },
+  {
+   "id": "CVE-2026-137040",
+   "aliases": [],
+   "title": "The 우커머스 포트원 플러그인 (국내 모든 PG를 한 번에) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'reason' pa…",
+   "product": "movingcart 우커머스 포트원 플러그인 (국내 모든 PG를 한 번에)",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137040",
+    "https://plugins.trac.wordpress.org/browser/iamport-for-woocommerce/trunk/includes/portone-functions.php#L748",
+    "https://plugins.trac.wordpress.org/browser/iamport-for-woocommerce/trunk/includes/portone-functions.php#L762"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:31.410000Z",
+   "kev_date_added": null,
+   "match_text": "The 우커머스 포트원 플러그인 (국내 모든 PG를 한 번에) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'reason' parameter in all versions up to, and including, 3.5.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The only access gate is an order-key equality check that any guest buyer trivially satisfies using the key from their own order-received URL, requiring no account, nonce, or capability.\nmovingcart 우커머스 포트원 플러그인 (국내 모든 PG를 한 번에)",
+   "core_text": "movingcart 우커머스 포트원 플러그인 (국내 모든 PG를 한 번에)"
+  },
+  {
+   "id": "CVE-2026-137047",
+   "aliases": [],
+   "title": "The Click to Chat – HoliThemes plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'position' para…",
+   "product": "holithemes Click to Chat – HoliThemes",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137047",
+    "https://plugins.trac.wordpress.org/browser/click-to-chat-for-whatsapp/tags/4.47/prev/inc/class-ccw-shortcode.php#L233",
+    "https://plugins.trac.wordpress.org/browser/click-to-chat-for-whatsapp/tags/4.47/prev/inc/class-ccw-shortcode.php#L249"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:31.790000Z",
+   "kev_date_added": null,
+   "match_text": "The Click to Chat – HoliThemes plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'position' parameter in all versions up to, and including, 4.47 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This vulnerability only affects sites using the legacy interface, which is active when ccw_options['number'] is set and ht_ctc_switch['interface'] is not 'yes'; sites running exclusively the new interface are not affected. Exploitation by unauthenticated attackers requires that legacy Click to Chat interface retained (HT_CTC_IS_NEW='no'), AND a published post contains a core Comments block INSIDE its post_content so core do_blocks->do_shortcode expands shortcodes in rendered comment text, AND the guest comment is auto-published (comment_moderation=0 and either comment_previously_approved=0 or a prior approved comment from the same identity). On a default installation, where that is not configured, the vulnerability requires attackers with contributor-level access and above.\nholithemes Click to Chat – HoliThemes",
+   "core_text": "holithemes Click to Chat – HoliThemes"
+  },
+  {
+   "id": "CVE-2026-137146",
+   "aliases": [],
+   "title": "The ELEX WooCommerce Request a Quote plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_co…",
+   "product": "elextensions ELEX WooCommerce Request a Quote",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137146",
+    "https://plugins.trac.wordpress.org/browser/elex-request-a-quote/tags/2.4.2/src/Quotelist/Models/QuoteListModel.php#L963",
+    "https://plugins.trac.wordpress.org/browser/elex-request-a-quote/tags/2.4.2/src/Quotelist/QuoteListController.php#L215"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:31.980000Z",
+   "kev_date_added": null,
+   "match_text": "The ELEX WooCommerce Request a Quote plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_comments' parameter in all versions up to, and including, 2.4.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The publicly emitted nonce is the only gate on the unauthenticated AJAX handler, meaning any visitor can obtain a valid nonce from any front-end page and immediately submit a malicious payload without any account or prior interaction beyond adding a product to a quote.\nelextensions ELEX WooCommerce Request a Quote",
+   "core_text": "elextensions ELEX WooCommerce Request a Quote"
+  },
+  {
+   "id": "CVE-2026-142509",
+   "aliases": [],
+   "title": "The InPost PL plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'extensions.inpost.inpost-parcel…",
+   "product": "inspirelabs InPost PL",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142509",
+    "https://plugins.trac.wordpress.org/browser/inpost-for-woocommerce/",
+    "https://plugins.trac.wordpress.org/browser/inpost-for-woocommerce/tags/2.0.1/src/InspireLabs/WoocommerceInpost/EasyPack.php#L1069"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:34.590000Z",
+   "kev_date_added": null,
+   "match_text": "The InPost PL plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'extensions.inpost.inpost-parcel-locker-id (Store API) / parcel_machine_id (classic)' parameter in all versions up to, and including, 2.0.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The nopriv AJAX endpoint is accessible to unauthenticated attackers because the required nonce (easypack_nonce) is emitted into page HTML for every guest via wp_localize_script, and the only remaining gate — an order key check — is trivially satisfied by an attacker operating on their own guest order. Exploitation by unauthenticated attackers requires that the classic (non-blocks) WooCommerce checkout is the active checkout surface. On a default installation, where that is not configured, the vulnerability requires attackers with subscriber-level access and above.\ninspirelabs InPost PL",
+   "core_text": "inspirelabs InPost PL"
+  },
+  {
+   "id": "CVE-2026-97018",
+   "aliases": [],
+   "title": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cr…",
+   "product": "netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-97018",
+    "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.5/classes/em-booking.php#L167",
+    "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.4.5/classes/em-booking.php#L30"
+   ],
+   "summarised": true,
+   "published": "2026-12-05T10:17:36.863000Z",
+   "kev_date_added": null,
+   "match_text": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'booking_id' parameter in all versions up to, and including, 7.4.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This is exploitable by unauthenticated attackers only when the \"Allow guest bookings\" option (dbem_bookings_anonymous) is enabled, which is the default state on installation.\nnetweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!",
+   "core_text": "netweblogic Events Manager – Calendar, Bookings, Tickets, Appointments and more!"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
