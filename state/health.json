@@ -1,8 +1,8 @@
 {
  "degraded_sources": [],
  "included": 0,
- "last_run_utc": "2026-12-06T20:05:17.030567+00:00",
- "last_success_utc": "2026-12-06T20:05:17.030567+00:00",
+ "last_run_utc": "2026-12-06T21:05:17.910556+00:00",
+ "last_success_utc": "2026-12-06T21:05:17.910556+00:00",
  "llm": {
   "vulns": "skipped"
  },
