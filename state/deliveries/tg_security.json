@@ -1,6 +1,6 @@
 {
  "held": 0,
- "last_attempt_utc": "2026-12-07T06:05:59.895356+00:00",
+ "last_attempt_utc": "2026-12-07T07:05:47.178996+00:00",
  "migrated_from": "telegram.json",
  "posted_last_run": 0,
  "reason": null,
@@ -279,6 +279,10 @@
   },
   "vulns:brief:2026-12-06T07:00:00+00:00": {
    "at_utc": "2026-12-06T19:05:58.174197+00:00",
+   "skipped": "empty"
+  },
+  "vulns:brief:2026-12-06T19:00:00+00:00": {
+   "at_utc": "2026-12-07T07:05:47.178996+00:00",
    "skipped": "empty"
   }
  },
