@@ -152,6 +152,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-109872": {
+  "aliases": [],
+  "first_seen": "2026-12-07T19:05:23.371884Z",
+  "kev": false,
+  "last_material_change": "2026-12-07T19:05:23.371884Z",
+  "last_seen": "2026-12-07T19:05:23.371884Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-110702": {
   "aliases": [],
   "first_seen": "2026-11-26T14:05:21.224157Z",
@@ -2958,6 +2967,15 @@
   "last_seen": "2026-12-04T23:05:18.459577Z",
   "patched": [],
   "severity": "high"
+ },
+ "CVE-2026-145693": {
+  "aliases": [],
+  "first_seen": "2026-12-07T19:05:23.371884Z",
+  "kev": true,
+  "last_material_change": "2026-12-07T19:05:23.371884Z",
+  "last_seen": "2026-12-07T19:05:23.371884Z",
+  "patched": [],
+  "severity": null
  },
  "CVE-2026-19793": {
   "aliases": [],
