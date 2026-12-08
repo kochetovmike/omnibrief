@@ -2984,7 +2984,7 @@
   "first_seen": "2026-12-07T19:05:23.371884Z",
   "kev": true,
   "last_material_change": "2026-12-07T19:05:23.371884Z",
-  "last_seen": "2026-12-08T06:05:14.990423Z",
+  "last_seen": "2026-12-08T07:05:15.195336Z",
   "patched": [],
   "severity": null
  },
@@ -3768,6 +3768,15 @@
   "kev": false,
   "last_material_change": "2026-11-20T17:29:51.365702Z",
   "last_seen": "2026-11-20T23:12:02.571581Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-8322": {
+  "aliases": [],
+  "first_seen": "2026-12-08T07:05:15.195336Z",
+  "kev": false,
+  "last_material_change": "2026-12-08T07:05:15.195336Z",
+  "last_seen": "2026-12-08T07:05:15.195336Z",
   "patched": [],
   "severity": "high"
  },
