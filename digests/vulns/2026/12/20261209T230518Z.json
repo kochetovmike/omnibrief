@@ -1,0 +1,318 @@
+{
+ "topic": "vulns",
+ "run_id": "20261209T230518Z",
+ "created_utc": "2026-12-09T23:05:18.415628Z",
+ "title": "Vulnerability digest — 10 Dec 2026, 00:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2026-142383**, Fortinet FortiWeb, A path traversal vulnerability may allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. [https://nvd.nist.gov/vuln/detail/CVE-2026-142383](https://nvd.nist.gov/vuln/detail/CVE-2026-142383), [https://fortiguard.fortinet.com/psirt/#7607](https://fortiguard.fortinet.com/psirt/#7607)\n- **CVE-2026-147577**, Fortinet FortiAnalyzer, Fortinet FortiAnalyzer Cloud, Fortinet FortiManager, Fortinet FortiManager Cloud, An improper authentication vulnerability may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. [https://nvd.nist.gov/vuln/detail/CVE-2026-147577](https://nvd.nist.gov/vuln/detail/CVE-2026-147577), [https://fortiguard.fortinet.com/psirt/#9222](https://fortiguard.fortinet.com/psirt/#9222)\n- **CVE-2026-149137**, Fortinet FortiAnalyzer, Fortinet FortiAnalyzer Cloud, Fortinet FortiManager, Fortinet FortiManager Cloud, A path traversal vulnerability may allow an unauthorized user or attacker to access restricted directories. [https://nvd.nist.gov/vuln/detail/CVE-2026-149137](https://nvd.nist.gov/vuln/detail/CVE-2026-149137), [https://fortiguard.fortinet.com/psirt/#8637](https://fortiguard.fortinet.com/psirt/#8637)\n- **CVE-2026-149136**, Fortinet FortiAnalyzer, Fortinet FortiManager, An improper authentication vulnerability may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests. [https://nvd.nist.gov/vuln/detail/CVE-2026-149136](https://nvd.nist.gov/vuln/detail/CVE-2026-149136), [https://fortiguard.fortinet.com/psirt/#7577](https://fortiguard.fortinet.com/psirt/#7577)\n- **CVE-2026-149138**, Fortinet FortiAuthenticator, A weak password recovery mechanism for forgotten passwords may allow an unauthenticated attacker to gain unauthorized access to user accounts. [https://nvd.nist.gov/vuln/detail/CVE-2026-149138](https://nvd.nist.gov/vuln/detail/CVE-2026-149138), [https://fortiguard.fortinet.com/psirt/#8531](https://fortiguard.fortinet.com/psirt/#8531)\n- **CVE-2026-142388**, Fortinet FortiSIEM, An OS Command Injection vulnerability may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests. [https://nvd.nist.gov/vuln/detail/CVE-2026-142388](https://nvd.nist.gov/vuln/detail/CVE-2026-142388), [https://fortiguard.fortinet.com/psirt/#7176](https://fortiguard.fortinet.com/psirt/#7176)\n- **CVE-2026-109113**, GitLab GitLab, Incorrect authorization checks could have allowed an authenticated user to run code in merge request pipelines with access to secrets and runners reserved for protected branches. [https://nvd.nist.gov/vuln/detail/CVE-2026-109113](https://nvd.nist.gov/vuln/detail/CVE-2026-109113), [https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/](https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/), [https://gitlab.com/gitlab-org/gitlab/-/work_items/633359](https://gitlab.com/gitlab-org/gitlab/-/work_items/633359)\n- **CVE-2026-142386**, Fortinet FortiSIEM, An improper access control vulnerability may allow an authenticated user to disclose information via crafted requests. [https://nvd.nist.gov/vuln/detail/CVE-2026-142386](https://nvd.nist.gov/vuln/detail/CVE-2026-142386), [https://fortiguard.fortinet.com/psirt/#6920](https://fortiguard.fortinet.com/psirt/#6920)\n- **CVE-2026-129310**, npm:@enclave-vm/core, A V8 defect on Node.js 24 can cause the host process to crash with a segmentation fault when scripts are run repeatedly in fresh contexts. Fix: upgrade to version 2.19.0. [https://nvd.nist.gov/vuln/detail/CVE-2026-129310](https://nvd.nist.gov/vuln/detail/CVE-2026-129310), [https://github.com/agentfront/enclave/security/advisories/GHSA-j3v4-xfqw-7r96](https://github.com/agentfront/enclave/security/advisories/GHSA-j3v4-xfqw-7r96), [https://github.com/agentfront/enclave/pull/110](https://github.com/agentfront/enclave/pull/110)\n- **CVE-2026-149135**, Fortinet FortiAnalyzer, Fortinet FortiAnalyzer Cloud, Fortinet FortiManager, Fortinet FortiManager Cloud, An incorrect comparison vulnerability may allow an unauthenticated remote attacker to compromise the system. [https://nvd.nist.gov/vuln/detail/CVE-2026-149135](https://nvd.nist.gov/vuln/detail/CVE-2026-149135), [https://fortiguard.fortinet.com/psirt/#8641](https://fortiguard.fortinet.com/psirt/#8641)\n- **CVE-2026-149018**, PostgreSQL psqlODBC, Improper handling of values written into SQL text or connection strings can allow users to run SQL with application role privileges or alter connection behaviors. [https://nvd.nist.gov/vuln/detail/CVE-2026-149018](https://nvd.nist.gov/vuln/detail/CVE-2026-149018), [https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-h27x-2q3q-8qpr](https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-h27x-2q3q-8qpr), [https://odbc.postgresql.org/changelog/](https://odbc.postgresql.org/changelog/)\n- **CVE-2026-142385**, Fortinet FortiMail, Fortinet FortiNDR, Fortinet FortiRecorder, Fortinet FortiVoice, Excessive platform resource consumption within a loop may allow an unauthenticated attacker to perform a DoS attack via crafted HTTP requests. [https://nvd.nist.gov/vuln/detail/CVE-2026-142385](https://nvd.nist.gov/vuln/detail/CVE-2026-142385), [https://fortiguard.fortinet.com/psirt/#7662](https://fortiguard.fortinet.com/psirt/#7662)\n- **CVE-2026-149133**, Fortinet FortiOS, A missing release of memory after effective lifetime may allow an unauthenticated attacker to cause a denial-of-service via TCP requests. [https://nvd.nist.gov/vuln/detail/CVE-2026-149133](https://nvd.nist.gov/vuln/detail/CVE-2026-149133), [https://fortiguard.fortinet.com/psirt/#8262](https://fortiguard.fortinet.com/psirt/#8262)\n- **CVE-2026-149134**, Fortinet FortiAnalyzer, Fortinet FortiAnalyzer Cloud, Fortinet FortiManager, Fortinet FortiManager Cloud, A race condition vulnerability may allow an unauthenticated remote attacker to corrupt Apache worker memory and cause a denial of service via concurrent crafted HTTP requests. [https://nvd.nist.gov/vuln/detail/CVE-2026-149134](https://nvd.nist.gov/vuln/detail/CVE-2026-149134), [https://fortiguard.fortinet.com/psirt/#8709](https://fortiguard.fortinet.com/psirt/#8709)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-142383</strong>, Fortinet FortiWeb, A path traversal vulnerability may allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142383\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#7607\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n<li><strong>CVE-2026-147577</strong>, Fortinet FortiAnalyzer, Fortinet FortiAnalyzer Cloud, Fortinet FortiManager, Fortinet FortiManager Cloud, An improper authentication vulnerability may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147577\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#9222\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n<li><strong>CVE-2026-149137</strong>, Fortinet FortiAnalyzer, Fortinet FortiAnalyzer Cloud, Fortinet FortiManager, Fortinet FortiManager Cloud, A path traversal vulnerability may allow an unauthorized user or attacker to access restricted directories. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149137\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#8637\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n<li><strong>CVE-2026-149136</strong>, Fortinet FortiAnalyzer, Fortinet FortiManager, An improper authentication vulnerability may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149136\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#7577\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n<li><strong>CVE-2026-149138</strong>, Fortinet FortiAuthenticator, A weak password recovery mechanism for forgotten passwords may allow an unauthenticated attacker to gain unauthorized access to user accounts. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149138\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#8531\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n<li><strong>CVE-2026-142388</strong>, Fortinet FortiSIEM, An OS Command Injection vulnerability may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142388\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#7176\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n<li><strong>CVE-2026-109113</strong>, GitLab GitLab, Incorrect authorization checks could have allowed an authenticated user to run code in merge request pipelines with access to secrets and runners reserved for protected branches. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-109113\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/\" rel=\"noopener noreferrer nofollow\">docs.gitlab.com</a>, <a href=\"https://gitlab.com/gitlab-org/gitlab/-/work_items/633359\" rel=\"noopener noreferrer nofollow\">gitlab.com</a></li>\n<li><strong>CVE-2026-142386</strong>, Fortinet FortiSIEM, An improper access control vulnerability may allow an authenticated user to disclose information via crafted requests. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142386\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#6920\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n<li><strong>CVE-2026-129310</strong>, npm:@enclave-vm/core, A V8 defect on Node.js 24 can cause the host process to crash with a segmentation fault when scripts are run repeatedly in fresh contexts. Fix: upgrade to version 2.19.0. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-129310\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://github.com/agentfront/enclave/security/advisories/GHSA-j3v4-xfqw-7r96\" rel=\"noopener noreferrer nofollow\">github.com</a>, <a href=\"https://github.com/agentfront/enclave/pull/110\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-149135</strong>, Fortinet FortiAnalyzer, Fortinet FortiAnalyzer Cloud, Fortinet FortiManager, Fortinet FortiManager Cloud, An incorrect comparison vulnerability may allow an unauthenticated remote attacker to compromise the system. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149135\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#8641\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n<li><strong>CVE-2026-149018</strong>, PostgreSQL psqlODBC, Improper handling of values written into SQL text or connection strings can allow users to run SQL with application role privileges or alter connection behaviors. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149018\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-h27x-2q3q-8qpr\" rel=\"noopener noreferrer nofollow\">github.com</a>, <a href=\"https://odbc.postgresql.org/changelog/\" rel=\"noopener noreferrer nofollow\">odbc.postgresql.org</a></li>\n<li><strong>CVE-2026-142385</strong>, Fortinet FortiMail, Fortinet FortiNDR, Fortinet FortiRecorder, Fortinet FortiVoice, Excessive platform resource consumption within a loop may allow an unauthenticated attacker to perform a DoS attack via crafted HTTP requests. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142385\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#7662\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n<li><strong>CVE-2026-149133</strong>, Fortinet FortiOS, A missing release of memory after effective lifetime may allow an unauthenticated attacker to cause a denial-of-service via TCP requests. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149133\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#8262\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n<li><strong>CVE-2026-149134</strong>, Fortinet FortiAnalyzer, Fortinet FortiAnalyzer Cloud, Fortinet FortiManager, Fortinet FortiManager Cloud, A race condition vulnerability may allow an unauthenticated remote attacker to corrupt Apache worker memory and cause a denial of service via concurrent crafted HTTP requests. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149134\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://fortiguard.fortinet.com/psirt/#8709\" rel=\"noopener noreferrer nofollow\">fortiguard.fortinet.com</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-142383",
+   "aliases": [],
+   "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0…",
+   "product": "Fortinet FortiWeb",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+    "https://fortiguard.fortinet.com/psirt/#7607"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:45.913000Z",
+   "kev_date_added": null,
+   "match_text": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.\nFortinet FortiWeb",
+   "core_text": "Fortinet FortiWeb"
+  },
+  {
+   "id": "CVE-2026-147577",
+   "aliases": [],
+   "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyz…",
+   "product": "Fortinet FortiAnalyzer",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+    "https://fortiguard.fortinet.com/psirt/#9222"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:53.057000Z",
+   "kev_date_added": null,
+   "match_text": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.\nFortinet FortiAnalyzer\nFortinet FortiAnalyzer Cloud\nFortinet FortiManager\nFortinet FortiManager Cloud",
+   "core_text": "Fortinet FortiAnalyzer\nFortinet FortiAnalyzer Cloud\nFortinet FortiManager\nFortinet FortiManager Cloud"
+  },
+  {
+   "id": "CVE-2026-149137",
+   "aliases": [],
+   "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyze…",
+   "product": "Fortinet FortiAnalyzer",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
+    "https://fortiguard.fortinet.com/psirt/#8637"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:57.750000Z",
+   "kev_date_added": null,
+   "match_text": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11, FortiManager Cloud 7.2.1 through 7.2.12 may allow an unauthenticated attacker to execute unauthorized code or commands via specially crafted packets\nFortinet FortiAnalyzer\nFortinet FortiAnalyzer Cloud\nFortinet FortiManager\nFortinet FortiManager Cloud",
+   "core_text": "Fortinet FortiAnalyzer\nFortinet FortiAnalyzer Cloud\nFortinet FortiManager\nFortinet FortiManager Cloud"
+  },
+  {
+   "id": "CVE-2026-149136",
+   "aliases": [],
+   "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyz…",
+   "product": "Fortinet FortiAnalyzer",
+   "severity": "critical",
+   "cvss": 9.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149136",
+    "https://fortiguard.fortinet.com/psirt/#7577"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:57.573000Z",
+   "kev_date_added": null,
+   "match_text": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests.\nFortinet FortiAnalyzer\nFortinet FortiManager",
+   "core_text": "Fortinet FortiAnalyzer\nFortinet FortiManager"
+  },
+  {
+   "id": "CVE-2026-149138",
+   "aliases": [],
+   "title": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0…",
+   "product": "Fortinet FortiAuthenticator",
+   "severity": "critical",
+   "cvss": 9.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149138",
+    "https://fortiguard.fortinet.com/psirt/#8531"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:57.980000Z",
+   "kev_date_added": null,
+   "match_text": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.\nFortinet FortiAuthenticator",
+   "core_text": "Fortinet FortiAuthenticator"
+  },
+  {
+   "id": "CVE-2026-142388",
+   "aliases": [],
+   "title": "An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vul…",
+   "product": "Fortinet FortiSIEM",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142388",
+    "https://fortiguard.fortinet.com/psirt/#7176"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:46.733000Z",
+   "kev_date_added": null,
+   "match_text": "An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests.\nFortinet FortiSIEM",
+   "core_text": "Fortinet FortiSIEM"
+  },
+  {
+   "id": "CVE-2026-109113",
+   "aliases": [],
+   "title": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and…",
+   "product": "GitLab GitLab",
+   "severity": "high",
+   "cvss": 8.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-109113",
+    "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/",
+    "https://gitlab.com/gitlab-org/gitlab/-/work_items/633359"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:42.453000Z",
+   "kev_date_added": null,
+   "match_text": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to run code in merge request pipelines with access to secrets and runners reserved for protected branches due to incorrect authorization checks.\nGitLab GitLab",
+   "core_text": "GitLab GitLab"
+  },
+  {
+   "id": "CVE-2026-142386",
+   "aliases": [],
+   "title": "A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose informat…",
+   "product": "Fortinet FortiSIEM",
+   "severity": "high",
+   "cvss": 8.3,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142386",
+    "https://fortiguard.fortinet.com/psirt/#6920"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:46.340000Z",
+   "kev_date_added": null,
+   "match_text": "A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted requests.\nFortinet FortiSIEM",
+   "core_text": "Fortinet FortiSIEM"
+  },
+  {
+   "id": "CVE-2026-129310",
+   "aliases": [
+    "GHSA-j3v4-xfqw-7r96"
+   ],
+   "title": "Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
+   "product": "npm:@enclave-vm/core",
+   "severity": "high",
+   "cvss": 8.2,
+   "kev": false,
+   "epss_percentile": 0.58126,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-129310",
+    "https://github.com/agentfront/enclave/security/advisories/GHSA-j3v4-xfqw-7r96",
+    "https://github.com/agentfront/enclave/pull/110"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:53:34Z",
+   "kev_date_added": null,
+   "match_text": "Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core\n### Summary\n\nOn Node.js 24 the host process can crash with a segmentation fault while scripts are executed, without any hostile script. V8 13.x has a defect in the entry into baseline-compiled code that is reused in a new context, and running scripts repeatedly in fresh contexts, which is what the enclave does, is that pattern.\n\n### Details\n\nAll references are to v2.18.0.\n\nV8 returns the same compiled functions for the same source text, and a `vm.Script` run in several contexts instantiates the same compiled functions in each. Once such a function has baseline code, a new closure of it in a later context is entered straight into that code. In V8 13.x, in builds without the V8 sandbox (which is what Node.js ships), a garbage collection that starts during that entry reads a stale register as a pointer and the process dies (`SIGSEGV` in `ClearStaleLeftTrimmedPointerVisitor`, below `Builtins_BaselineOutOfLinePrologue`). Node.js 22 does not have the code in question; V8 14.1 (Node.js 25) fixed it.\n\nMeasured on Node.js 24.18.0 (arm64), each process running one script 500 times with frequent garbage collections: 4 of 30 processes crashed with 2.18.0 as released. Without forcing collections, 2 of 24 processes crashed within 1,300 executions on a build that does more work per execution.\n\nSeparately, V8 hashes a source longer than 16,383 characters by its length alone and keeps compi",
+   "core_text": "npm:@enclave-vm/core\nnpm @enclave-vm/core\nEnclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core"
+  },
+  {
+   "id": "CVE-2026-149135",
+   "aliases": [],
+   "title": "A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.4 through 7.6.9, F…",
+   "product": "Fortinet FortiAnalyzer",
+   "severity": "high",
+   "cvss": 8.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149135",
+    "https://fortiguard.fortinet.com/psirt/#8641"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:57.353000Z",
+   "kev_date_added": null,
+   "match_text": "A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.4 through 7.6.9, FortiAnalyzer 7.4.7 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.4 through 7.6.8, FortiAnalyzer Cloud 7.4.7 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.3, FortiManager 7.6.4 through 7.6.9, FortiManager 7.4.7 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.0 through 8.0.2, FortiManager Cloud 7.6.4 through 7.6.8, FortiManager Cloud 7.4.7 through 7.4.11, FortiManager Cloud 7.2.1 through 7.2.12 may allow  an unauthenticated remote attacker to perform a denial of service attack via http requests.\nFortinet FortiAnalyzer\nFortinet FortiAnalyzer Cloud\nFortinet FortiManager\nFortinet FortiManager Cloud",
+   "core_text": "Fortinet FortiAnalyzer\nFortinet FortiAnalyzer Cloud\nFortinet FortiManager\nFortinet FortiManager Cloud"
+  },
+  {
+   "id": "CVE-2026-149018",
+   "aliases": [
+    "GHSA-h27x-2q3q-8qpr"
+   ],
+   "title": "In several places the driver writes values from the application or its users into SQL text or a connection string wrongl…",
+   "product": "PostgreSQL psqlODBC",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149018",
+    "https://github.com/postgresql-interfaces/psqlodbc/security/advisories/GHSA-h27x-2q3q-8qpr",
+    "https://odbc.postgresql.org/changelog/"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:56.590000Z",
+   "kev_date_added": null,
+   "match_text": "In several places the driver writes values from the application or its users into SQL text or a connection string wrongly. Whoever supplies such a value can run SQL with the privileges of the application's database role, or change how the driver connects.\n\nConnection string injection with Big5 locales (systems other than Windows). In the zh_TW and zh_HK locales, whose names do not name their encoding, whoever supplies a braced value in a connection string, such as a password, can add connection keywords. Those can send the login to another server or run SQL through ConnSettings. The fix for CVE-2026-136507 missed this case.\n\nConnection keywords dropped after a NUL byte. When an application passes a NUL byte through inside a braced connection-string value, the driver drops every keyword after it, such as UID, Servername or SSLmode, without an error. An end user who supplies only the password can make the connection use a fallback account or connect without TLS. The fix for CVE-2026-136507 missed this case.\n\nSQL injection after a change of client encoding. The driver escapes values by the client encoding the session had at connect time. After the application changes it, with SET client_encoding, RESET ALL or DISCARD ALL, on a server with standard_conforming_strings off, a bound value or a catalog function argument can run SQL. This affects sessions that change between GBK, BIG5, UHC or GB18030 and UTF8.\n\nSQL injection with the SHIFT_JIS_2004 client encoding. With client encodin",
+   "core_text": "PostgreSQL psqlODBC"
+  },
+  {
+   "id": "CVE-2026-142385",
+   "aliases": [],
+   "title": "An Excessive Platform Resource Consumption within a Loop vulnerability [CWE-1050] vulnerability in Fortinet FortiMail 8.…",
+   "product": "Fortinet FortiMail",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142385",
+    "https://fortiguard.fortinet.com/psirt/#7662"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:46.080000Z",
+   "kev_date_added": null,
+   "match_text": "An Excessive Platform Resource Consumption within a Loop vulnerability [CWE-1050] vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, FortiMail 7.4.0 through 7.4.7, FortiNDR 7.6.0 through 7.6.4, FortiNDR 7.4 all versions, FortiNDR 7.2 all versions, FortiNDR 7.1 all versions, FortiRecorder 7.6.0, FortiRecorder 7.2.0 through 7.2.11, FortiVoice 8.0.0 through 8.0.1, FortiVoice 7.4.0 through 7.4.1, FortiVoice 7.2.0 through 7.2.4, FortiVoice 7.0.0 through 7.0.8 may allow an unauthenticated attacker to perform a DoS attack via crafted HTTP requests.\nFortinet FortiMail\nFortinet FortiNDR\nFortinet FortiRecorder\nFortinet FortiVoice",
+   "core_text": "Fortinet FortiMail\nFortinet FortiNDR\nFortinet FortiRecorder\nFortinet FortiVoice"
+  },
+  {
+   "id": "CVE-2026-149133",
+   "aliases": [],
+   "title": "A missing release of memory after effective lifetime vulnerability in Fortinet FortiOS 8.0.0 through 8.0.3 may allow an …",
+   "product": "Fortinet FortiOS",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149133",
+    "https://fortiguard.fortinet.com/psirt/#8262"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:56.987000Z",
+   "kev_date_added": null,
+   "match_text": "A missing release of memory after effective lifetime vulnerability in Fortinet FortiOS 8.0.0 through 8.0.3 may allow an unauthenticated attacker to cause a denial-of-service (DoS) via tcp requests.\nFortinet FortiOS",
+   "core_text": "Fortinet FortiOS"
+  },
+  {
+   "id": "CVE-2026-149134",
+   "aliases": [],
+   "title": "A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet …",
+   "product": "Fortinet FortiAnalyzer",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149134",
+    "https://fortiguard.fortinet.com/psirt/#8709"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T22:17:57.157000Z",
+   "kev_date_added": null,
+   "match_text": "A concurrent execution using shared resource with improper synchronization ('race condition') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.0 through 7.6.9, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.0 through 7.6.8, FortiManager 8.0.0 through 8.0.3, FortiManager 7.6.0 through 7.6.9, FortiManager Cloud 8.0.0 through 8.0.2, FortiManager Cloud 7.6.0 through 7.6.8 may allow  an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests.\nFortinet FortiAnalyzer\nFortinet FortiAnalyzer Cloud\nFortinet FortiManager\nFortinet FortiManager Cloud",
+   "core_text": "Fortinet FortiAnalyzer\nFortinet FortiAnalyzer Cloud\nFortinet FortiManager\nFortinet FortiManager Cloud"
+  }
+ ],
+ "sources": [
+  "epss",
+  "ghsa",
+  "nvd"
+ ],
+ "deliveries": {}
+}
