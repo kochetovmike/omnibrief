@@ -503,7 +503,7 @@
   "first_seen": "2026-12-09T00:05:18.758151Z",
   "kev": false,
   "last_material_change": "2026-12-09T00:05:18.758151Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [
    "npm:mongodb@6.22.0",
    "npm:mongodb@7.8.0"
@@ -3143,7 +3143,7 @@
   "first_seen": "2026-12-08T21:05:15.058170Z",
   "kev": false,
   "last_material_change": "2026-12-08T21:05:15.058170Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -3964,7 +3964,7 @@
   "first_seen": "2026-12-09T00:05:18.758151Z",
   "kev": false,
   "last_material_change": "2026-12-09T00:05:18.758151Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [
    "npm:mongodb@7.8.0"
   ],
@@ -9524,7 +9524,7 @@
   "first_seen": "2026-12-08T22:05:23.597820Z",
   "kev": false,
   "last_material_change": "2026-12-08T22:05:23.597820Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -9533,7 +9533,7 @@
   "first_seen": "2026-12-08T22:05:23.597820Z",
   "kev": false,
   "last_material_change": "2026-12-08T22:05:23.597820Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -9542,7 +9542,7 @@
   "first_seen": "2026-12-08T22:05:23.597820Z",
   "kev": false,
   "last_material_change": "2026-12-08T22:05:23.597820Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -9551,7 +9551,7 @@
   "first_seen": "2026-12-08T22:05:23.597820Z",
   "kev": false,
   "last_material_change": "2026-12-08T22:05:23.597820Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -9560,7 +9560,7 @@
   "first_seen": "2026-12-08T22:05:23.597820Z",
   "kev": false,
   "last_material_change": "2026-12-08T22:05:23.597820Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -9569,7 +9569,7 @@
   "first_seen": "2026-12-08T22:05:23.597820Z",
   "kev": false,
   "last_material_change": "2026-12-08T22:05:23.597820Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -9578,7 +9578,7 @@
   "first_seen": "2026-12-08T22:05:23.597820Z",
   "kev": false,
   "last_material_change": "2026-12-08T22:05:23.597820Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -10751,7 +10751,7 @@
   "first_seen": "2026-12-07T19:05:23.371884Z",
   "kev": true,
   "last_material_change": "2026-12-07T19:05:23.371884Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": null
  },
@@ -10850,7 +10850,7 @@
   "first_seen": "2026-12-08T23:05:15.853138Z",
   "kev": false,
   "last_material_change": "2026-12-08T23:05:15.853138Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -10859,7 +10859,7 @@
   "first_seen": "2026-12-09T00:05:18.758151Z",
   "kev": false,
   "last_material_change": "2026-12-09T00:05:18.758151Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -11291,7 +11291,7 @@
   "first_seen": "2026-12-08T22:05:23.597820Z",
   "kev": false,
   "last_material_change": "2026-12-08T22:05:23.597820Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -11300,7 +11300,7 @@
   "first_seen": "2026-12-08T22:05:23.597820Z",
   "kev": false,
   "last_material_change": "2026-12-08T22:05:23.597820Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
@@ -11309,7 +11309,7 @@
   "first_seen": "2026-12-08T22:05:23.597820Z",
   "kev": false,
   "last_material_change": "2026-12-08T22:05:23.597820Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "last_seen": "2026-12-09T01:05:19.100247Z",
   "patched": [],
   "severity": "high"
  },
