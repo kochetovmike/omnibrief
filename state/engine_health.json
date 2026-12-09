@@ -13,9 +13,9 @@
    "type": "telegram"
   },
   "tg_security": {
-   "last_attempt_utc": "2026-12-09T18:06:36.614701+00:00",
-   "reason": "transient: transport error: ConnectError",
-   "status": "pending",
+   "last_attempt_utc": "2026-12-09T19:06:17.943053+00:00",
+   "reason": null,
+   "status": "ok",
    "type": "telegram"
   },
   "tg_tenders": {
@@ -25,15 +25,15 @@
    "type": "telegram"
   }
  },
- "last_run_utc": "2026-12-09T19:05:21.230576+00:00",
- "last_success_utc": "2026-12-09T19:05:21.230576+00:00",
+ "last_run_utc": "2026-12-09T20:05:21.900340+00:00",
+ "last_success_utc": "2026-12-09T20:05:21.900340+00:00",
  "llm": {
   "calls_today": 5,
   "per_day": 40,
   "per_run": 6,
-  "this_run": 1
+  "this_run": 0
  },
- "run_id": "20261209T190521Z",
+ "run_id": "20261209T200521Z",
  "sinks": {
   "artifact": "ok",
   "jsonl_git": "ok"
@@ -51,8 +51,8 @@
   "earthquakes": {
    "due": "due: cadence",
    "error": null,
-   "last_attempt": "2026-12-09T19:05:21.230576+00:00",
-   "last_success": "2026-12-09T19:05:21.230576+00:00",
+   "last_attempt": "2026-12-09T20:05:21.900340+00:00",
+   "last_success": "2026-12-09T20:05:21.900340+00:00",
    "static": "ok",
    "status": "ok"
   },
@@ -67,8 +67,8 @@
   "space-weather": {
    "due": "due: cadence",
    "error": null,
-   "last_attempt": "2026-12-09T19:05:21.230576+00:00",
-   "last_success": "2026-12-09T19:05:21.230576+00:00",
+   "last_attempt": "2026-12-09T20:05:21.900340+00:00",
+   "last_success": "2026-12-09T20:05:21.900340+00:00",
    "static": "ok",
    "status": "ok"
   },
@@ -83,16 +83,16 @@
   "vulns": {
    "due": "due: cadence",
    "error": null,
-   "last_attempt": "2026-12-09T19:05:21.230576+00:00",
-   "last_success": "2026-12-09T19:05:21.230576+00:00",
+   "last_attempt": "2026-12-09T20:05:21.900340+00:00",
+   "last_success": "2026-12-09T20:05:21.900340+00:00",
    "static": "ok",
    "status": "ok"
   },
   "weather-at": {
    "due": "due: cadence",
    "error": null,
-   "last_attempt": "2026-12-09T19:05:21.230576+00:00",
-   "last_success": "2026-12-09T19:05:21.230576+00:00",
+   "last_attempt": "2026-12-09T20:05:21.900340+00:00",
+   "last_success": "2026-12-09T20:05:21.900340+00:00",
    "static": "ok",
    "status": "ok"
   }
