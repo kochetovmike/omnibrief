@@ -6094,6 +6094,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-131530": {
+  "aliases": [],
+  "first_seen": "2026-12-09T18:05:17.571258Z",
+  "kev": true,
+  "last_material_change": "2026-12-09T18:05:17.571258Z",
+  "last_seen": "2026-12-09T18:05:17.571258Z",
+  "patched": [],
+  "severity": null
+ },
  "CVE-2026-131579": {
   "aliases": [],
   "first_seen": "2026-12-01T07:05:19.504341Z",
@@ -10185,9 +10194,9 @@
  "CVE-2026-142748": {
   "aliases": [],
   "first_seen": "2026-12-08T19:05:22.993025Z",
-  "kev": false,
-  "last_material_change": "2026-12-08T19:05:22.993025Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
+  "kev": true,
+  "last_material_change": "2026-12-09T18:05:17.571258Z",
+  "last_seen": "2026-12-09T18:05:17.571258Z",
   "patched": [],
   "severity": "critical"
  },
@@ -10470,6 +10479,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-144435": {
+  "aliases": [],
+  "first_seen": "2026-12-09T18:05:17.571258Z",
+  "kev": true,
+  "last_material_change": "2026-12-09T18:05:17.571258Z",
+  "last_seen": "2026-12-09T18:05:17.571258Z",
+  "patched": [],
+  "severity": null
+ },
  "CVE-2026-144468": {
   "aliases": [
    "GHSA-mcrf-v94r-p6fc"
@@ -10751,7 +10769,7 @@
   "first_seen": "2026-12-07T19:05:23.371884Z",
   "kev": true,
   "last_material_change": "2026-12-07T19:05:23.371884Z",
-  "last_seen": "2026-12-09T17:05:18.106213Z",
+  "last_seen": "2026-12-09T18:05:17.571258Z",
   "patched": [],
   "severity": null
  },
@@ -10844,6 +10862,15 @@
   "last_seen": "2026-12-09T00:05:18.758151Z",
   "patched": [],
   "severity": "high"
+ },
+ "CVE-2026-145717": {
+  "aliases": [],
+  "first_seen": "2026-12-09T18:05:17.571258Z",
+  "kev": true,
+  "last_material_change": "2026-12-09T18:05:17.571258Z",
+  "last_seen": "2026-12-09T18:05:17.571258Z",
+  "patched": [],
+  "severity": null
  },
  "CVE-2026-146837": {
   "aliases": [],
