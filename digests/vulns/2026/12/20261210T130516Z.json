@@ -1,0 +1,301 @@
+{
+ "topic": "vulns",
+ "run_id": "20261210T130516Z",
+ "created_utc": "2026-12-10T13:05:16.247480Z",
+ "title": "Vulnerability digest — 10 Dec 2026, 14:05 CET",
+ "summarised": false,
+ "markdown": "*Un-summarised digest: the summariser was unavailable for this run, so this lists the records without prose.*\n\n- **CVE-2026-117689** (high 7.5) — The Autopay plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including,… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-117689) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/platnosci-online-blue-media/tags/5.1.0/src/Plugin.php#L657) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/platnosci-online-blue-media/tags/5.1.0/src/Plugin.php#L789)\n- **CVE-2026-120041** (high 7.5) — The Tiered Pricing Table for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up t… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-120041) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/tier-pricing-table/tags/8.2.0/src/Core/FileManager.php#L106) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/tier-pricing-table/tags/8.2.0/src/Frontend/PricingTableShortcode.php#L40)\n- **CVE-2026-15347** (high 7.5) — The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the 'eufdc' parame… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-15347) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/easy-upload-files-during-checkout/trunk/inc/functions.php#L1282) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/easy-upload-files-during-checkout/trunk/inc/functions.php#L230)\n- **CVE-2026-109192** (high 7.2) — The Ninja Forms Views – Display &amp; Edit Ninja Forms Submissions on your site frontend plugin for WordPress is vulnerable … — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-109192) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/views-for-ninja-forms/tags/3.3.5/../ninja-forms/includes/AJAX/Controllers/Submission.php#L451) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/views-for-ninja-forms/tags/3.3.5/../ninja-forms/includes/Handlers/LocaleNumberFormatting.php#L102)\n- **CVE-2026-120680** (high 7.2) — The WP Travel – Ultimate Travel Booking System, Tour Management Engine plugin for WordPress is vulnerable to Stored Cros… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-120680) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/wp-travel/tags/12.1.0/inc/admin/class-admin-booking.php#L318) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/wp-travel/tags/12.1.0/inc/booking-functions.php#L142)\n- **CVE-2026-121791** (high 7.2) — The Range Slider Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'inpu… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-121791) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/range-slider-addon-for-gravity-forms/tags/1.1.9/includes/fields/class-nu-range-slider-field.php#L121) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/range-slider-addon-for-gravity-forms/tags/1.1.9/includes/fields/class-nu-range-slider-field.php#L139)\n- **CVE-2026-133366** (high 7.2) — The Custom Payment Gateways for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'a… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-133366) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/custom-payment-gateways-woocommerce/tags/2.2.0/includes/class-alg-wc-custom-payment-gateways-input-fields.php#L274) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/custom-payment-gateways-woocommerce/tags/2.2.0/includes/class-alg-wc-custom-payment-gateways-input-fields.php#L306)\n- **CVE-2026-136480** (high 7.2) — The Vertical News Scroller plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-136480) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/vertical-news-scroller/tags/1.32/newsScroller.php#L1797) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/vertical-news-scroller/tags/1.32/newsScroller.php#L1820)\n- **CVE-2026-136527** (high 7.2) — The Full Width Slider – Responsive Hero, Banner &amp; Image Slider plugin for WordPress is vulnerable to Stored Cross-Site S… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-136527) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/full-width-responsive-slider-wp/tags/1.2.0/full-width-responsive-slider-wp-core.php#L2395) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/full-width-responsive-slider-wp/tags/1.2.0/full-width-responsive-slider-wp-core.php#L2403)\n- **CVE-2026-136879** (high 7.2) — The POS Entegratör – Gurmehub Ödeme Eklentisi plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the … — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-136879) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/pos-entegrator/tags/3.8.9/hooks/class-gpos-wordpress.php#L287) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/pos-entegrator/tags/3.8.9/includes/gpos-functions.php#L782)\n- **CVE-2026-136886** (high 7.2) — The PayPal Brasil para WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wc-bcdc-br… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-136886) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/paypal-brasil-para-woocommerce/tags/1.8.2/includes/payment-methods/class-paypal-brasil-bcdc-gateway.php#L955) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/paypal-brasil-para-woocommerce/tags/1.8.2/includes/payment-methods/class-paypal-brasil-bcdc-gateway.php#L997)\n- **CVE-2026-139941** (high 7.2) — The WebP Express plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alt\\_text' parameter in all v… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-139941) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/webp-express/tags/0.25.16/lib/classes/AlterHtmlInit.php#L57) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/webp-express/tags/0.25.16/vendor/rosell-dk/dom-util-for-webp/src/PictureTags.php#L146)\n- **CVE-2026-92250** (high 7.2) — The WPtouch – Make your WordPress Website Mobile-Friendly plugin for WordPress is vulnerable to Stored Cross-Site Script… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-92250) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/wptouch/tags/4.3.62/core/class-wptouch-pro.php#L2378) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/wptouch/tags/4.3.62/core/class-wptouch-pro.php#L431)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<p><em>Un-summarised digest: the summariser was unavailable for this run, so this lists the records without prose.</em></p>\n<ul>\n<li><strong>CVE-2026-117689</strong> (high 7.5) — The Autopay plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including,… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-117689\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/platnosci-online-blue-media/tags/5.1.0/src/Plugin.php#L657\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/platnosci-online-blue-media/tags/5.1.0/src/Plugin.php#L789\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-120041</strong> (high 7.5) — The Tiered Pricing Table for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up t… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-120041\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/tier-pricing-table/tags/8.2.0/src/Core/FileManager.php#L106\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/tier-pricing-table/tags/8.2.0/src/Frontend/PricingTableShortcode.php#L40\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-15347</strong> (high 7.5) — The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the 'eufdc' parame… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-15347\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/easy-upload-files-during-checkout/trunk/inc/functions.php#L1282\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/easy-upload-files-during-checkout/trunk/inc/functions.php#L230\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-109192</strong> (high 7.2) — The Ninja Forms Views – Display &amp; Edit Ninja Forms Submissions on your site frontend plugin for WordPress is vulnerable … — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-109192\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/views-for-ninja-forms/tags/3.3.5/../ninja-forms/includes/AJAX/Controllers/Submission.php#L451\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/views-for-ninja-forms/tags/3.3.5/../ninja-forms/includes/Handlers/LocaleNumberFormatting.php#L102\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-120680</strong> (high 7.2) — The WP Travel – Ultimate Travel Booking System, Tour Management Engine plugin for WordPress is vulnerable to Stored Cros… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-120680\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/wp-travel/tags/12.1.0/inc/admin/class-admin-booking.php#L318\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/wp-travel/tags/12.1.0/inc/booking-functions.php#L142\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-121791</strong> (high 7.2) — The Range Slider Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'inpu… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-121791\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/range-slider-addon-for-gravity-forms/tags/1.1.9/includes/fields/class-nu-range-slider-field.php#L121\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/range-slider-addon-for-gravity-forms/tags/1.1.9/includes/fields/class-nu-range-slider-field.php#L139\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-133366</strong> (high 7.2) — The Custom Payment Gateways for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'a… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133366\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/custom-payment-gateways-woocommerce/tags/2.2.0/includes/class-alg-wc-custom-payment-gateways-input-fields.php#L274\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/custom-payment-gateways-woocommerce/tags/2.2.0/includes/class-alg-wc-custom-payment-gateways-input-fields.php#L306\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136480</strong> (high 7.2) — The Vertical News Scroller plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136480\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/vertical-news-scroller/tags/1.32/newsScroller.php#L1797\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/vertical-news-scroller/tags/1.32/newsScroller.php#L1820\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136527</strong> (high 7.2) — The Full Width Slider – Responsive Hero, Banner &amp; Image Slider plugin for WordPress is vulnerable to Stored Cross-Site S… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136527\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/full-width-responsive-slider-wp/tags/1.2.0/full-width-responsive-slider-wp-core.php#L2395\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/full-width-responsive-slider-wp/tags/1.2.0/full-width-responsive-slider-wp-core.php#L2403\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136879</strong> (high 7.2) — The POS Entegratör – Gurmehub Ödeme Eklentisi plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the … — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136879\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/pos-entegrator/tags/3.8.9/hooks/class-gpos-wordpress.php#L287\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/pos-entegrator/tags/3.8.9/includes/gpos-functions.php#L782\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136886</strong> (high 7.2) — The PayPal Brasil para WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wc-bcdc-br… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136886\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/paypal-brasil-para-woocommerce/tags/1.8.2/includes/payment-methods/class-paypal-brasil-bcdc-gateway.php#L955\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/paypal-brasil-para-woocommerce/tags/1.8.2/includes/payment-methods/class-paypal-brasil-bcdc-gateway.php#L997\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-139941</strong> (high 7.2) — The WebP Express plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alt_text' parameter in all v… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-139941\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/webp-express/tags/0.25.16/lib/classes/AlterHtmlInit.php#L57\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/webp-express/tags/0.25.16/vendor/rosell-dk/dom-util-for-webp/src/PictureTags.php#L146\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-92250</strong> (high 7.2) — The WPtouch – Make your WordPress Website Mobile-Friendly plugin for WordPress is vulnerable to Stored Cross-Site Script… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-92250\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/wptouch/tags/4.3.62/core/class-wptouch-pro.php#L2378\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/wptouch/tags/4.3.62/core/class-wptouch-pro.php#L431\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-117689",
+   "aliases": [],
+   "title": "The Autopay plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including,…",
+   "product": "bluemediapl Autopay",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-117689",
+    "https://plugins.trac.wordpress.org/browser/platnosci-online-blue-media/tags/5.1.0/src/Plugin.php#L657",
+    "https://plugins.trac.wordpress.org/browser/platnosci-online-blue-media/tags/5.1.0/src/Plugin.php#L789"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:26.133000Z",
+   "kev_date_added": null,
+   "match_text": "The Autopay plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including, 5.1.1 via the 'OrderID' parameter due to missing validation on a user controlled key. This makes it possible for unauthenticated attackers to enumerate sequential order IDs and harvest the secret WooCommerce order key from the 302 Location header, then use that key to access the order-received page and view victim billing name, shipping address, line items, and order totals. Exploitation is limited to orders that completed the Autopay redirect flow, as the only soft gate requires the order's bm_transaction_init_params meta to be an array — a condition every such order satisfies.\nbluemediapl Autopay",
+   "core_text": "bluemediapl Autopay"
+  },
+  {
+   "id": "CVE-2026-120041",
+   "aliases": [],
+   "title": "The Tiered Pricing Table for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up t…",
+   "product": "bycrik Tiered Pricing Table for WooCommerce – B2B & Wholesale Prices",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-120041",
+    "https://plugins.trac.wordpress.org/browser/tier-pricing-table/tags/8.2.0/src/Core/FileManager.php#L106",
+    "https://plugins.trac.wordpress.org/browser/tier-pricing-table/tags/8.2.0/src/Frontend/PricingTableShortcode.php#L40"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:26.537000Z",
+   "kev_date_added": null,
+   "match_text": "The Tiered Pricing Table for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 8.3.1 via the 'table_style' parameter parameter. This makes it possible for authenticated attackers, with contributor-level access and above, to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included. This requires that at least one WooCommerce product on the site has a tiered pricing rule configured, which is trivially satisfied on any live store using this plugin.\nbycrik Tiered Pricing Table for WooCommerce – B2B & Wholesale Prices",
+   "core_text": "bycrik Tiered Pricing Table for WooCommerce – B2B & Wholesale Prices"
+  },
+  {
+   "id": "CVE-2026-15347",
+   "aliases": [],
+   "title": "The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the 'eufdc' parame…",
+   "product": "fahadmahmood Easy Upload Files During Checkout",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-15347",
+    "https://plugins.trac.wordpress.org/browser/easy-upload-files-during-checkout/trunk/inc/functions.php#L1282",
+    "https://plugins.trac.wordpress.org/browser/easy-upload-files-during-checkout/trunk/inc/functions.php#L230"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:33.270000Z",
+   "kev_date_added": null,
+   "match_text": "The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the 'eufdc' parameter in all versions up to and including 3.0.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The vulnerability is exploitable because sanitization via sanitize_text_field() and sanitize_eufdc_data() is applied to the base64-encoded form of the input before decoding, meaning SQL metacharacters introduced by the attacker in the base64-encoded payload survive intact in the decoded string that reaches the SQL query.\nfahadmahmood Easy Upload Files During Checkout",
+   "core_text": "fahadmahmood Easy Upload Files During Checkout"
+  },
+  {
+   "id": "CVE-2026-109192",
+   "aliases": [],
+   "title": "The Ninja Forms Views – Display & Edit Ninja Forms Submissions on your site frontend plugin for WordPress is vulnerable …",
+   "product": "aman086 Ninja Forms Views – Display & Edit Ninja Forms Submissions on your site frontend",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-109192",
+    "https://plugins.trac.wordpress.org/browser/views-for-ninja-forms/tags/3.3.5/../ninja-forms/includes/AJAX/Controllers/Submission.php#L451",
+    "https://plugins.trac.wordpress.org/browser/views-for-ninja-forms/tags/3.3.5/../ninja-forms/includes/Handlers/LocaleNumberFormatting.php#L102"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:23.700000Z",
+   "kev_date_added": null,
+   "match_text": "The Ninja Forms Views – Display & Edit Ninja Forms Submissions on your site frontend plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'formData[settings][decimal_point]' parameter in all versions up to, and including, 3.3.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The malicious payload is stored in the submission's extra.calculations post meta via the publicly accessible wp_ajax_nopriv_nf_ajax_submit endpoint, bypassing wp_kses_post which only governs standard post fields.\naman086 Ninja Forms Views – Display & Edit Ninja Forms Submissions on your site frontend",
+   "core_text": "aman086 Ninja Forms Views – Display & Edit Ninja Forms Submissions on your site frontend"
+  },
+  {
+   "id": "CVE-2026-120680",
+   "aliases": [],
+   "title": "The WP Travel – Ultimate Travel Booking System, Tour Management Engine plugin for WordPress is vulnerable to Stored Cros…",
+   "product": "wptravel WP Travel – Ultimate Travel Booking System, Tour Management Engine",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-120680",
+    "https://plugins.trac.wordpress.org/browser/wp-travel/tags/12.1.0/inc/admin/class-admin-booking.php#L318",
+    "https://plugins.trac.wordpress.org/browser/wp-travel/tags/12.1.0/inc/booking-functions.php#L142"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:26.887000Z",
+   "kev_date_added": null,
+   "match_text": "The WP Travel – Ultimate Travel Booking System, Tour Management Engine plugin for WordPress is vulnerable to Stored Cross-Site Scripting via traveller-field array keys in versions up to, and including, 12.2.0 This is due to insufficient input sanitization and output escaping in the guest-checkout handler wptravel_book_now() and the admin booking editor WP_Travel_Admin_Booking::booking_info(): wptravel_sanitize_array() recurses over values but passes array keys through untouched, those keys are stored verbatim as post-meta via update_post_meta(), reflected into input id/name attributes with unescaped sprintf() in WP_Travel_FW_Field_Text::render(), and emitted through wp_kses() with a custom allowlist that explicitly permits the <script> tag. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page, specifically when an administrator opens the affected booking's Edit view.\nwptravel WP Travel – Ultimate Travel Booking System, Tour Management Engine",
+   "core_text": "wptravel WP Travel – Ultimate Travel Booking System, Tour Management Engine"
+  },
+  {
+   "id": "CVE-2026-121791",
+   "aliases": [],
+   "title": "The Range Slider Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'inpu…",
+   "product": "pluginscafe Range Slider Addon for Gravity Forms",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-121791",
+    "https://plugins.trac.wordpress.org/browser/range-slider-addon-for-gravity-forms/tags/1.1.9/includes/fields/class-nu-range-slider-field.php#L121",
+    "https://plugins.trac.wordpress.org/browser/range-slider-addon-for-gravity-forms/tags/1.1.9/includes/fields/class-nu-range-slider-field.php#L139"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:27.067000Z",
+   "kev_date_added": null,
+   "match_text": "The Range Slider Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'input_<field-id>' parameter in all versions up to, and including, 1.1.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.\npluginscafe Range Slider Addon for Gravity Forms",
+   "core_text": "pluginscafe Range Slider Addon for Gravity Forms"
+  },
+  {
+   "id": "CVE-2026-133366",
+   "aliases": [],
+   "title": "The Custom Payment Gateways for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'a…",
+   "product": "dhruvin Custom Payment Gateways for WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133366",
+    "https://plugins.trac.wordpress.org/browser/custom-payment-gateways-woocommerce/tags/2.2.0/includes/class-alg-wc-custom-payment-gateways-input-fields.php#L274",
+    "https://plugins.trac.wordpress.org/browser/custom-payment-gateways-woocommerce/tags/2.2.0/includes/class-alg-wc-custom-payment-gateways-input-fields.php#L306"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:28.637000Z",
+   "kev_date_added": null,
+   "match_text": "The Custom Payment Gateways for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alg_wc_cpg_input_fields[<gateway>][<title>] (classic); payment_data gatewayisnames/gatewayisdata (Store API)' parameter in all versions up to, and including, 2.2.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. No custom input fields need to be configured in the plugin settings for exploitation; the plugin stores attacker-supplied values in order meta regardless of whether any field is configured.\ndhruvin Custom Payment Gateways for WooCommerce",
+   "core_text": "dhruvin Custom Payment Gateways for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-136480",
+   "aliases": [],
+   "title": "The Vertical News Scroller plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter…",
+   "product": "nik00726 Vertical News Scroller",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136480",
+    "https://plugins.trac.wordpress.org/browser/vertical-news-scroller/tags/1.32/newsScroller.php#L1797",
+    "https://plugins.trac.wordpress.org/browser/vertical-news-scroller/tags/1.32/newsScroller.php#L1820"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:29.047000Z",
+   "kev_date_added": null,
+   "match_text": "The Vertical News Scroller plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.33 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. On block themes (such as the WordPress default Twenty Twenty-Five), the core/comment-content block triggers the render_block filter, meaning a comment must first be approved by an administrator before the payload executes for site visitors — a routine moderation step, as the stored payload is indistinguishable from an ordinary URL in the admin interface.\nnik00726 Vertical News Scroller",
+   "core_text": "nik00726 Vertical News Scroller"
+  },
+  {
+   "id": "CVE-2026-136527",
+   "aliases": [],
+   "title": "The Full Width Slider – Responsive Hero, Banner & Image Slider plugin for WordPress is vulnerable to Stored Cross-Site S…",
+   "product": "nik00726 Full Width Slider – Responsive Hero, Banner & Image Slider",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136527",
+    "https://plugins.trac.wordpress.org/browser/full-width-responsive-slider-wp/tags/1.2.0/full-width-responsive-slider-wp-core.php#L2395",
+    "https://plugins.trac.wordpress.org/browser/full-width-responsive-slider-wp/tags/1.2.0/full-width-responsive-slider-wp-core.php#L2403"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:29.230000Z",
+   "kev_date_added": null,
+   "match_text": "The Full Width Slider – Responsive Hero, Banner & Image Slider plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'url' parameter in all versions up to, and including, 1.2.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires two approved guest comments on the same post: one containing the plugin's opening HTML-comment marker in the comment body and a second containing the closing marker, with the attacker-controlled &#8221; entities placed in the second comment's author URL field.\nnik00726 Full Width Slider – Responsive Hero, Banner & Image Slider",
+   "core_text": "nik00726 Full Width Slider – Responsive Hero, Banner & Image Slider"
+  },
+  {
+   "id": "CVE-2026-136879",
+   "aliases": [],
+   "title": "The POS Entegratör – Gurmehub Ödeme Eklentisi plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the …",
+   "product": "gurmehub POS Entegratör – Gurmehub Ödeme Eklentisi",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136879",
+    "https://plugins.trac.wordpress.org/browser/pos-entegrator/tags/3.8.9/hooks/class-gpos-wordpress.php#L287",
+    "https://plugins.trac.wordpress.org/browser/pos-entegrator/tags/3.8.9/includes/gpos-functions.php#L782"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:29.620000Z",
+   "kev_date_added": null,
+   "match_text": "The POS Entegratör – Gurmehub Ödeme Eklentisi plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'fail_message' parameter of the public /gpos-callback/<transaction_id>/ payment-callback endpoint in versions up to, and including, 3.8.9 This is due to insufficient input sanitization in gpos_clean() (which only applies sanitize_text_field + wp_unslash and tolerates payloads with a space after '<' or HTML entities) and missing output escaping in gpos_transaction_note(), which interpolates the attacker-controlled error message directly into HTML stored as a WooCommerce order note. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.\ngurmehub POS Entegratör – Gurmehub Ödeme Eklentisi",
+   "core_text": "gurmehub POS Entegratör – Gurmehub Ödeme Eklentisi"
+  },
+  {
+   "id": "CVE-2026-136886",
+   "aliases": [],
+   "title": "The PayPal Brasil para WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wc-bcdc-br…",
+   "product": "odefranca PayPal Brasil para WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136886",
+    "https://plugins.trac.wordpress.org/browser/paypal-brasil-para-woocommerce/tags/1.8.2/includes/payment-methods/class-paypal-brasil-bcdc-gateway.php#L955",
+    "https://plugins.trac.wordpress.org/browser/paypal-brasil-para-woocommerce/tags/1.8.2/includes/payment-methods/class-paypal-brasil-bcdc-gateway.php#L997"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:29.803000Z",
+   "kev_date_added": null,
+   "match_text": "The PayPal Brasil para WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wc-bcdc-brasil-error' parameter in all versions up to, and including, 1.8.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires that the merchant has enabled and credential-validated the BCDC credit/debit card gateway; any unauthenticated visitor can then trigger the vulnerability via a single guest-checkout POST request to the publicly accessible wc-ajax=checkout endpoint using the nonce emitted on the guest checkout page.\nodefranca PayPal Brasil para WooCommerce",
+   "core_text": "odefranca PayPal Brasil para WooCommerce"
+  },
+  {
+   "id": "CVE-2026-139941",
+   "aliases": [],
+   "title": "The WebP Express plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alt_text' parameter in all v…",
+   "product": "roselldk WebP Express",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-139941",
+    "https://plugins.trac.wordpress.org/browser/webp-express/tags/0.25.16/lib/classes/AlterHtmlInit.php#L57",
+    "https://plugins.trac.wordpress.org/browser/webp-express/tags/0.25.16/vendor/rosell-dk/dom-util-for-webp/src/PictureTags.php#L146"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:30.053000Z",
+   "kev_date_added": null,
+   "match_text": "The WebP Express plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alt_text' parameter in all versions up to, and including, 0.25.16 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the 'Alter HTML' feature with 'picture' mode enabled in WebP Express, and a payload stored via an Author-level (or higher) account that sets a quote-carrying value as an image attachment's alt text through the WordPress REST API. Exploitation by unauthenticated attackers requires that wordPress Multisite enabled AND network setting 'Both sites and user accounts can be registered' active AND deliverable mail to attacker-controlled address so Core's standard email activation completes. On a default installation, where that is not configured, the vulnerability requires attackers with author-level access and above.\nroselldk WebP Express",
+   "core_text": "roselldk WebP Express"
+  },
+  {
+   "id": "CVE-2026-92250",
+   "aliases": [],
+   "title": "The WPtouch – Make your WordPress Website Mobile-Friendly plugin for WordPress is vulnerable to Stored Cross-Site Script…",
+   "product": "wptouch WPtouch – Make your WordPress Website Mobile-Friendly",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-92250",
+    "https://plugins.trac.wordpress.org/browser/wptouch/tags/4.3.62/core/class-wptouch-pro.php#L2378",
+    "https://plugins.trac.wordpress.org/browser/wptouch/tags/4.3.62/core/class-wptouch-pro.php#L431"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T12:18:33.653000Z",
+   "kev_date_added": null,
+   "match_text": "The WPtouch – Make your WordPress Website Mobile-Friendly plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_content' parameter in all versions up to, and including, 4.3.62 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The 'Process desktop shortcodes' plugin setting must be enabled for the stored payload to be rendered on front-end pages; this setting defaults to disabled, which limits prevalence, but it is a standard product option and not a security boundary.\nwptouch WPtouch – Make your WordPress Website Mobile-Friendly",
+   "core_text": "wptouch WPtouch – Make your WordPress Website Mobile-Friendly"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
