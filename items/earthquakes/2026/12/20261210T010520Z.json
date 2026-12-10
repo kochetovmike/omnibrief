@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us6000uhdn",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.5 earthquake — 12 km SE of Kíssamos, Greece",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn",
+  "published": "2026-12-10T00:17:23.110000Z",
+  "updated": "2026-12-10T00:36:31.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 35.4048,
+   "lon": 23.7425,
+   "depth_km": 10.0
+  },
+  "fields": {
+   "magnitude": 4.5,
+   "mag_type": "mb",
+   "place": "12 km SE of Kíssamos, Greece",
+   "country": "Greece",
+   "depth_km": 10,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "0d1b922a4522cea5254ae3e4aa6e32e04c24c10906cc3c5db2bc39a3d5cc9796",
+  "status": "new"
+ }
+]
