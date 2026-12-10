@@ -1,9 +1,9 @@
 {
  "held": 0,
- "last_attempt_utc": "2026-12-10T20:38:59.413069+00:00",
+ "last_attempt_utc": "2026-12-10T21:06:00.574894+00:00",
  "migrated_from": "telegram.json",
  "posted_last_run": 0,
- "reason": null,
+ "reason": "transient: transport error: ConnectError",
  "sent": {
   "vulns:alert:20261120T193201Z:CVE-2026-123890": {
    "message_id": 6,
@@ -478,5 +478,5 @@
    "sent_utc": "2026-12-10T19:06:00.942282+00:00"
   }
  },
- "status": "ok"
+ "status": "pending"
 }
