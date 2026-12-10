@@ -1,0 +1,301 @@
+{
+ "topic": "vulns",
+ "run_id": "20261210T060519Z",
+ "created_utc": "2026-12-10T06:05:19.372579Z",
+ "title": "Vulnerability digest — 10 Dec 2026, 07:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2026-131840**, properfraction ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content, An authorization bypass vulnerability allows unauthenticated attackers to permanently delete legacy WP User Avatar attachments site-wide, including post rows, associated metadata, and underlying files.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-131840)\n  - [Plugin Browser Line 220](https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Classes/EditUserProfile.php#L220)\n  - [Plugin Browser Line 442](https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Classes/EditUserProfile.php#L442)\n- **CVE-2026-147758**, bordoni FakerPress, A media file deletion vulnerability via the `meta` parameter of the `fakerpress/v1/attachments/generate` REST API endpoint allows attackers to overwrite internal metadata entries with path-traversing values.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147758)\n  - [Plugin Browser Line 144](https://plugins.trac.wordpress.org/browser/fakerpress/tags/0.11.0/src/FakerPress/Module/Attachment.php#L144)\n  - [Plugin Browser Line 430](https://plugins.trac.wordpress.org/browser/fakerpress/tags/0.11.0/src/FakerPress/Module/Attachment.php#L430)\n- **CVE-2026-135623**, rubengc GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI, An information exposure vulnerability via the 'context' parameter allows unauthenticated attackers to extract data from password-protected, private, or draft posts.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135623)\n  - [Plugin Browser Line 145](https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/api/class-wp-rest-gamipress-posts-controller.php#L145)\n  - [Plugin Browser Line 22](https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/api/class-wp-rest-gamipress-posts-controller.php#L22)\n- **CVE-2026-135624**, rubengc GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI, A sensitive information exposure vulnerability via the 'user_id' parameter allows unauthenticated attackers to extract complete earnings histories for any WordPress user.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-135624)\n  - [Plugin Browser Line 111](https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/ajax-functions.php#L111)\n  - [Plugin Browser Line 115](https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/ajax-functions.php#L115)\n- **CVE-2026-132204**, cartasi Nexi XPay, A Stored Cross-Site Scripting vulnerability via the 'messaggio' parameter allows unauthenticated attackers to inject arbitrary web scripts due to insufficient sanitization and escaping.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132204)\n  - [Plugin Browser Line 406](https://plugins.trac.wordpress.org/browser/cartasi-x-pay/tags/8.4.0/src/classes/Nexi/WC_Gateway_XPay_API.php#L406)\n  - [Plugin Browser Line 270](https://plugins.trac.wordpress.org/browser/cartasi-x-pay/tags/8.4.0/src/classes/Nexi/WC_Gateway_XPay_Process_Completion.php#L270)\n- **CVE-2026-136484**, melograno wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts Plugin, A Stored Cross-Site Scripting vulnerability via the 'userAgent (entry metadata column)' parameter allows unauthenticated attackers to inject arbitrary web scripts.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136484)\n  - [Plugin Browser Line 6](https://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/assets/js/bootstrap/noconf.bootstrap.min.js#L6)\n  - [Plugin Browser Line 257](https://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/assets/js/wpdatatables/admin/common.js#L257)\n- **CVE-2026-136938**, joedolson My Tickets – Accessible Event Ticketing, A Stored Cross-Site Scripting vulnerability via the 'mt_cart_order[<event_id>][<key>][count]' parameter allows unauthenticated attackers to inject arbitrary web scripts.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136938)\n  - [GitHub Commit](https://github.com/joedolson/my-tickets/commit/811f70c0cfa66835a8e1264a86c18992b6dd6aae)\n  - [Plugin Browser Line 146](https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cart-handler.php#L146)\n- **CVE-2026-140088**, wpjobportal WP Job Portal – AI-Powered Recruitment System for Company or Job Board website, A Stored Cross-Site Scripting vulnerability via the 'duration' parameter allows unauthenticated attackers to inject arbitrary web scripts.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-140088)\n  - [Plugin Browser Line 395](https://plugins.trac.wordpress.org/browser/wp-job-portal/tags/2.9.2/includes/constants.php#L395)\n  - [Plugin Browser Line 315](https://plugins.trac.wordpress.org/browser/wp-job-portal/tags/2.9.2/includes/request.php#L315)\n- **CVE-2026-142137**, nik00726 Thumbnail Slider With Lightbox, A Stored Cross-Site Scripting vulnerability via the 'comment' parameter allows unauthenticated attackers to inject arbitrary web scripts.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142137)\n  - [Plugin Browser Line 3094](https://plugins.trac.wordpress.org/browser/wp-responsive-slider-with-lightbox/tags/1.0.22/wp-responsive-slider-with-lightbox.php#L3094)\n  - [Plugin Browser Line 3205](https://plugins.trac.wordpress.org/browser/wp-responsive-slider-with-lightbox/tags/1.0.22/wp-responsive-slider-with-lightbox.php#L3205)\n- **CVE-2026-147712**, martins56 PB Integrações (antigo PagBank Integrações) para WooCommerce, A Stored Cross-Site Scripting vulnerability via the 'charges[0].payment_method.card.brand' parameter allows unauthenticated attackers to inject arbitrary web scripts.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147712)\n  - [GitHub Release](https://github.com/r-martins/PagBank-WooCommerce/releases/tag/5.2.1)\n  - [Plugin Browser Line 57](https://plugins.trac.wordpress.org/browser/pagbank-connect/tags/5.1.10/src/Connect.php#L57)\n- **CVE-2026-147714**, joedolson My Tickets – Accessible Event Ticketing, A Stored Cross-Site Scripting vulnerability via the 'mt_gateway' parameter allows unauthenticated attackers to inject arbitrary web scripts.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147714)\n  - [GitHub Commit](https://github.com/joedolson/my-tickets/commit/0ca4c9330570f65e92d8debced8654a765795869)\n  - [Plugin Browser Line 129](https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cart-handler.php#L129)\n- **CVE-2026-147721**, wpclever WPC Product Bundles for WooCommerce, A Stored Cross-Site Scripting vulnerability via the 'woosb_ids' parameter allows unauthenticated attackers to inject arbitrary web scripts.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147721)\n  - [Plugin Browser Line 632](https://plugins.trac.wordpress.org/browser/woo-product-bundle/tags/8.8.2/includes/class-helper.php#L632)\n  - [Plugin Browser Line 695](https://plugins.trac.wordpress.org/browser/woo-product-bundle/tags/8.8.2/includes/class-helper.php#L695)\n- **CVE-2026-147722**, tivnet WPGlobus, A Stored Cross-Site Scripting vulnerability via the 'language' parameter allows unauthenticated attackers to inject arbitrary web scripts.\n  - [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-147722)\n  - [Plugin Browser Line 249](https://plugins.trac.wordpress.org/browser/wpglobus/tags/3.0.8/includes/builders/class-wpglobus-builder.php#L249)\n  - [Plugin Browser Line 292](https://plugins.trac.wordpress.org/browser/wpglobus/tags/3.0.8/includes/builders/class-wpglobus-config-builder.php#L292)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-131840</strong>, properfraction ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration &amp; Login Form, User Profile &amp; Restrict Content, An authorization bypass vulnerability allows unauthenticated attackers to permanently delete legacy WP User Avatar attachments site-wide, including post rows, associated metadata, and underlying files.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-131840\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Classes/EditUserProfile.php#L220\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Classes/EditUserProfile.php#L442\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-147758</strong>, bordoni FakerPress, A media file deletion vulnerability via the <code>meta</code> parameter of the <code>fakerpress/v1/attachments/generate</code> REST API endpoint allows attackers to overwrite internal metadata entries with path-traversing values.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147758\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/fakerpress/tags/0.11.0/src/FakerPress/Module/Attachment.php#L144\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/fakerpress/tags/0.11.0/src/FakerPress/Module/Attachment.php#L430\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-135623</strong>, rubengc GamiPress – Gamification plugin to reward points, badges &amp; ranks in WordPress, now with AI, An information exposure vulnerability via the 'context' parameter allows unauthenticated attackers to extract data from password-protected, private, or draft posts.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-135623\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/api/class-wp-rest-gamipress-posts-controller.php#L145\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/api/class-wp-rest-gamipress-posts-controller.php#L22\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-135624</strong>, rubengc GamiPress – Gamification plugin to reward points, badges &amp; ranks in WordPress, now with AI, A sensitive information exposure vulnerability via the 'user_id' parameter allows unauthenticated attackers to extract complete earnings histories for any WordPress user.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-135624\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/ajax-functions.php#L111\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/ajax-functions.php#L115\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-132204</strong>, cartasi Nexi XPay, A Stored Cross-Site Scripting vulnerability via the 'messaggio' parameter allows unauthenticated attackers to inject arbitrary web scripts due to insufficient sanitization and escaping.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132204\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/cartasi-x-pay/tags/8.4.0/src/classes/Nexi/WC_Gateway_XPay_API.php#L406\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/cartasi-x-pay/tags/8.4.0/src/classes/Nexi/WC_Gateway_XPay_Process_Completion.php#L270\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136484</strong>, melograno wpDataTables – WordPress Data Table, Dynamic Tables &amp; Table Charts Plugin, A Stored Cross-Site Scripting vulnerability via the 'userAgent (entry metadata column)' parameter allows unauthenticated attackers to inject arbitrary web scripts.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136484\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/assets/js/bootstrap/noconf.bootstrap.min.js#L6\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/assets/js/wpdatatables/admin/common.js#L257\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136938</strong>, joedolson My Tickets – Accessible Event Ticketing, A Stored Cross-Site Scripting vulnerability via the 'mt_cart_order[][][count]' parameter allows unauthenticated attackers to inject arbitrary web scripts.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136938\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://github.com/joedolson/my-tickets/commit/811f70c0cfa66835a8e1264a86c18992b6dd6aae\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cart-handler.php#L146\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-140088</strong>, wpjobportal WP Job Portal – AI-Powered Recruitment System for Company or Job Board website, A Stored Cross-Site Scripting vulnerability via the 'duration' parameter allows unauthenticated attackers to inject arbitrary web scripts.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-140088\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wp-job-portal/tags/2.9.2/includes/constants.php#L395\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wp-job-portal/tags/2.9.2/includes/request.php#L315\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-142137</strong>, nik00726 Thumbnail Slider With Lightbox, A Stored Cross-Site Scripting vulnerability via the 'comment' parameter allows unauthenticated attackers to inject arbitrary web scripts.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142137\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wp-responsive-slider-with-lightbox/tags/1.0.22/wp-responsive-slider-with-lightbox.php#L3094\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wp-responsive-slider-with-lightbox/tags/1.0.22/wp-responsive-slider-with-lightbox.php#L3205\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-147712</strong>, martins56 PB Integrações (antigo PagBank Integrações) para WooCommerce, A Stored Cross-Site Scripting vulnerability via the 'charges[0].payment_method.card.brand' parameter allows unauthenticated attackers to inject arbitrary web scripts.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147712\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://github.com/r-martins/PagBank-WooCommerce/releases/tag/5.2.1\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/pagbank-connect/tags/5.1.10/src/Connect.php#L57\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-147714</strong>, joedolson My Tickets – Accessible Event Ticketing, A Stored Cross-Site Scripting vulnerability via the 'mt_gateway' parameter allows unauthenticated attackers to inject arbitrary web scripts.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147714\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://github.com/joedolson/my-tickets/commit/0ca4c9330570f65e92d8debced8654a765795869\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cart-handler.php#L129\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-147721</strong>, wpclever WPC Product Bundles for WooCommerce, A Stored Cross-Site Scripting vulnerability via the 'woosb_ids' parameter allows unauthenticated attackers to inject arbitrary web scripts.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147721\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/woo-product-bundle/tags/8.8.2/includes/class-helper.php#L632\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/woo-product-bundle/tags/8.8.2/includes/class-helper.php#L695\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-147722</strong>, tivnet WPGlobus, A Stored Cross-Site Scripting vulnerability via the 'language' parameter allows unauthenticated attackers to inject arbitrary web scripts.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147722\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wpglobus/tags/3.0.8/includes/builders/class-wpglobus-builder.php#L249\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wpglobus/tags/3.0.8/includes/builders/class-wpglobus-config-builder.php#L292\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-131840",
+   "aliases": [],
+   "title": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Rest…",
+   "product": "properfraction ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content",
+   "severity": "critical",
+   "cvss": 9.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-131840",
+    "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Classes/EditUserProfile.php#L220",
+    "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Classes/EditUserProfile.php#L442"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:35.590000Z",
+   "kev_date_added": null,
+   "match_text": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 4.18.1. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to permanently delete every legacy WP User Avatar attachment site-wide, removing post rows, associated metadata, and the underlying files from disk. This is exploitable on any front-end URL that does not contain the profilepress-edit-profile shortcode, because the login redirect guard only fires on shortcode pages; a valid nonce for user_id=0 is freely obtainable by any unauthenticated visitor from a public ProfilePress registration form.\nproperfraction ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content",
+   "core_text": "properfraction ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content"
+  },
+  {
+   "id": "CVE-2026-147758",
+   "aliases": [],
+   "title": "The FakerPress plugin for WordPress is vulnerable to Media File Deletion in all versions up to, and including, 0.11.0 vi…",
+   "product": "bordoni FakerPress",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147758",
+    "https://plugins.trac.wordpress.org/browser/fakerpress/tags/0.11.0/src/FakerPress/Module/Attachment.php#L144",
+    "https://plugins.trac.wordpress.org/browser/fakerpress/tags/0.11.0/src/FakerPress/Module/Attachment.php#L430"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:52.877000Z",
+   "kev_date_added": null,
+   "match_text": "The FakerPress plugin for WordPress is vulnerable to Media File Deletion in all versions up to, and including, 0.11.0 via the `meta` parameter of the `fakerpress/v1/attachments/generate` REST API endpoint. The vulnerability exists because the `meta` parameter is typed as a bare `object` with no inner property constraints, causing WordPress's schema sanitizer to pass attacker-chosen keys and values through untouched, while `update_attachment_fields()` iterates those keys without any allowlist check — allowing the WordPress-internal metadata entries `_wp_attached_file` and `_wp_attachment_metadata` to be overwritten with attacker-controlled, path-traversing values via the `raw` meta type. This makes it possible for authenticated attackers, with author-level access and above, to delete files recorded against the poisoned attachment outside the `wp-content/uploads` directory — including `wp-config.php` — because `wp_delete_attachment_files()` derives file paths directly from the attacker-controlled metadata values and passes them to `unlink()` without further validation. The attacker first creates a FakerPress-flagged attachment with a crafted `meta` payload, then triggers deletion either through the plugin's Settings erase feature or directly via `DELETE /wp-json/wp/v2/media/{id}?force=true` against their own attachment, requiring no action from a higher-privileged user.\nbordoni FakerPress",
+   "core_text": "bordoni FakerPress"
+  },
+  {
+   "id": "CVE-2026-135623",
+   "aliases": [],
+   "title": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is v…",
+   "product": "rubengc GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-135623",
+    "https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/api/class-wp-rest-gamipress-posts-controller.php#L145",
+    "https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/api/class-wp-rest-gamipress-posts-controller.php#L22"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:37.407000Z",
+   "kev_date_added": null,
+   "match_text": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to Information Exposure in all versions up to, and including, 8.1.8 via the 'context' parameter due to insufficient restrictions on which posts can be included. This makes it possible for unauthenticated attackers to extract data from password protected, private, or draft posts that they should not have access to. This is exploitable via a single unauthenticated GET request supplying context=edit, which causes core's prepare_item_for_response() to include the password field and raw content variants that are withheld from unauthenticated requests on all standard WordPress REST API endpoints.\nrubengc GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI",
+   "core_text": "rubengc GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI"
+  },
+  {
+   "id": "CVE-2026-135624",
+   "aliases": [],
+   "title": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is v…",
+   "product": "rubengc GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-135624",
+    "https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/ajax-functions.php#L111",
+    "https://plugins.trac.wordpress.org/browser/gamipress/tags/8.1.8/includes/ajax-functions.php#L115"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:39.970000Z",
+   "kev_date_added": null,
+   "match_text": "The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 8.1.8 via the 'user_id' parameter. This makes it possible for unauthenticated attackers to extract a complete earnings history for any WordPress user — including point awards and deductions, achievement and rank completions with associated dates, and credential verification URLs otherwise visible only to the credential owner. The nonce used as the sole guard is emitted into the front-end gamipress JavaScript object on every page load, making it trivially obtainable by an unauthenticated visitor before issuing the malicious request.\nrubengc GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI",
+   "core_text": "rubengc GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI"
+  },
+  {
+   "id": "CVE-2026-132204",
+   "aliases": [],
+   "title": "The Nexi XPay plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'messaggio' parameter in all ver…",
+   "product": "cartasi Nexi XPay",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132204",
+    "https://plugins.trac.wordpress.org/browser/cartasi-x-pay/tags/8.4.0/src/classes/Nexi/WC_Gateway_XPay_API.php#L406",
+    "https://plugins.trac.wordpress.org/browser/cartasi-x-pay/tags/8.4.0/src/classes/Nexi/WC_Gateway_XPay_Process_Completion.php#L270"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:36.733000Z",
+   "kev_date_added": null,
+   "match_text": "The Nexi XPay plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'messaggio' parameter in all versions up to, and including, 8.4.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The MAC signature validation and order-match gate checks are both bypassable in the default shipped configuration — the nexi_xpay_mac secret is empty after the plugin's own activation migration, making the sha1 signature an attacker-computable constant, and isExpectedCodTrans() passes for any order that never completed an XPay transaction because hash_equals compares two empty strings.\ncartasi Nexi XPay",
+   "core_text": "cartasi Nexi XPay"
+  },
+  {
+   "id": "CVE-2026-136484",
+   "aliases": [],
+   "title": "The wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts Plugin plugin for WordPress is vulnerable to Stor…",
+   "product": "melograno wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts Plugin",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136484",
+    "https://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/assets/js/bootstrap/noconf.bootstrap.min.js#L6",
+    "https://plugins.trac.wordpress.org/browser/wpdatatables/tags/6.6.1.2/assets/js/wpdatatables/admin/common.js#L257"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:46.070000Z",
+   "kev_date_added": null,
+   "match_text": "The wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'userAgent (entry metadata column)' parameter in all versions up to, and including, 6.6.1.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the IvyForms–wpDataTables integration to be enabled both globally and for the targeted form, and the affected table to be published on a front-end page; once those conditions are met, a single unauthenticated REST request to /ivyforms/v1/form/submission/ with a crafted User-Agent is sufficient to store the payload.\nmelograno wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts Plugin",
+   "core_text": "melograno wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts Plugin"
+  },
+  {
+   "id": "CVE-2026-136938",
+   "aliases": [],
+   "title": "The My Tickets – Accessible Event Ticketing plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'm…",
+   "product": "joedolson My Tickets – Accessible Event Ticketing",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136938",
+    "https://github.com/joedolson/my-tickets/commit/811f70c0cfa66835a8e1264a86c18992b6dd6aae",
+    "https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cart-handler.php#L146"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:47.627000Z",
+   "kev_date_added": null,
+   "match_text": "The My Tickets – Accessible Event Ticketing plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'mt_cart_order[<event_id>][<key>][count]' parameter in all versions up to, and including, 2.3.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires the attacker to deliver the crafted /purchase/?payment_id= link to a privileged user within 300 seconds of the payment being created, as the frontend render path enforces a 5-minute post_modified window; the wp-admin payment edit screen is not exploitable due to wp_kses sanitization on that path.\njoedolson My Tickets – Accessible Event Ticketing",
+   "core_text": "joedolson My Tickets – Accessible Event Ticketing"
+  },
+  {
+   "id": "CVE-2026-140088",
+   "aliases": [],
+   "title": "The WP Job Portal – AI-Powered Recruitment System for Company or Job Board website plugin for WordPress is vulnerable to…",
+   "product": "wpjobportal WP Job Portal – AI-Powered Recruitment System for Company or Job Board website",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-140088",
+    "https://plugins.trac.wordpress.org/browser/wp-job-portal/tags/2.9.2/includes/constants.php#L395",
+    "https://plugins.trac.wordpress.org/browser/wp-job-portal/tags/2.9.2/includes/request.php#L315"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:48.970000Z",
+   "kev_date_added": null,
+   "match_text": "The WP Job Portal – AI-Powered Recruitment System for Company or Job Board website plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'duration' parameter in all versions up to, and including, 2.9.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. A self-registered Subscriber can elevate themselves to the plugin's Employer role without administrator intervention via the role-choice screen, then post a job containing a whitespace-prefixed script payload through the Add Job form, requiring only that open user registration is enabled on the site. Exploitation by unauthenticated attackers requires that site has 'Anyone can register' enabled (default WordPress Subscriber role) so an unauthenticated attacker can create the account and then adopt the plugin's Employer role. On a default installation, where that is not configured, the vulnerability requires attackers with subscriber-level access and above.\nwpjobportal WP Job Portal – AI-Powered Recruitment System for Company or Job Board website",
+   "core_text": "wpjobportal WP Job Portal – AI-Powered Recruitment System for Company or Job Board website"
+  },
+  {
+   "id": "CVE-2026-142137",
+   "aliases": [],
+   "title": "The Thumbnail Slider With Lightbox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' p…",
+   "product": "nik00726 Thumbnail Slider With Lightbox",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142137",
+    "https://plugins.trac.wordpress.org/browser/wp-responsive-slider-with-lightbox/tags/1.0.22/wp-responsive-slider-with-lightbox.php#L3094",
+    "https://plugins.trac.wordpress.org/browser/wp-responsive-slider-with-lightbox/tags/1.0.22/wp-responsive-slider-with-lightbox.php#L3205"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:49.733000Z",
+   "kev_date_added": null,
+   "match_text": "The Thumbnail Slider With Lightbox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.0.22 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit is achievable without the plugin's own shortcode or block being present on the page: an unauthenticated attacker uses the publicly known static HTML comment delimiters to scope the entity-rewrite, embeds a crafted URL in a comment body that WordPress's make_clickable() converts into an href attribute, and the plugin's subsequent &#8221;-to-quote rewrite breaks out of that attribute to inject executable event-handler attributes — requiring no administrator action beyond approving the attacker's first-ever comment.\nnik00726 Thumbnail Slider With Lightbox",
+   "core_text": "nik00726 Thumbnail Slider With Lightbox"
+  },
+  {
+   "id": "CVE-2026-147712",
+   "aliases": [],
+   "title": "The PB Integrações (antigo PagBank Integrações) para WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site…",
+   "product": "martins56 PB Integrações (antigo PagBank Integrações) para WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147712",
+    "https://github.com/r-martins/PagBank-WooCommerce/releases/tag/5.2.1",
+    "https://plugins.trac.wordpress.org/browser/pagbank-connect/tags/5.1.10/src/Connect.php#L57"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:51.963000Z",
+   "kev_date_added": null,
+   "match_text": "The PB Integrações (antigo PagBank Integrações) para WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'charges[0].payment_method.card.brand' parameter in all versions up to, and including, 5.2.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation against orders created before version 5.1.7 is feasible unauthenticated because the webhook hash gate falls back to a 5-character (20-bit) truncated wp_hash() of the order ID, yielding a brute-forceable space of approximately 1,048,576 possibilities.\nmartins56 PB Integrações (antigo PagBank Integrações) para WooCommerce",
+   "core_text": "martins56 PB Integrações (antigo PagBank Integrações) para WooCommerce"
+  },
+  {
+   "id": "CVE-2026-147714",
+   "aliases": [],
+   "title": "The My Tickets – Accessible Event Ticketing plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'm…",
+   "product": "joedolson My Tickets – Accessible Event Ticketing",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147714",
+    "https://github.com/joedolson/my-tickets/commit/0ca4c9330570f65e92d8debced8654a765795869",
+    "https://plugins.trac.wordpress.org/browser/my-tickets/tags/2.3.2/mt-cart-handler.php#L129"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:52.220000Z",
+   "kev_date_added": null,
+   "match_text": "The My Tickets – Accessible Event Ticketing plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'mt_gateway' parameter in all versions up to, and including, 2.3.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit requires only a publicly available cart nonce (printed on the front-end purchase page) and no authentication, as no capability check or gateway allow-list validation is performed before the crafted value is stored in post meta.\njoedolson My Tickets – Accessible Event Ticketing",
+   "core_text": "joedolson My Tickets – Accessible Event Ticketing"
+  },
+  {
+   "id": "CVE-2026-147721",
+   "aliases": [],
+   "title": "The WPC Product Bundles for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'woosb…",
+   "product": "wpclever WPC Product Bundles for WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147721",
+    "https://plugins.trac.wordpress.org/browser/woo-product-bundle/tags/8.8.2/includes/class-helper.php#L632",
+    "https://plugins.trac.wordpress.org/browser/woo-product-bundle/tags/8.8.2/includes/class-helper.php#L695"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:52.453000Z",
+   "kev_date_added": null,
+   "match_text": "The WPC Product Bundles for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'woosb_ids' parameter in all versions up to, and including, 8.8.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.\nwpclever WPC Product Bundles for WooCommerce",
+   "core_text": "wpclever WPC Product Bundles for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-147722",
+   "aliases": [],
+   "title": "The WPGlobus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'language' parameter in all versi…",
+   "product": "tivnet WPGlobus",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147722",
+    "https://plugins.trac.wordpress.org/browser/wpglobus/tags/3.0.8/includes/builders/class-wpglobus-builder.php#L249",
+    "https://plugins.trac.wordpress.org/browser/wpglobus/tags/3.0.8/includes/builders/class-wpglobus-config-builder.php#L292"
+   ],
+   "summarised": true,
+   "published": "2026-12-10T05:19:52.660000Z",
+   "kev_date_added": null,
+   "match_text": "The WPGlobus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'language' parameter in all versions up to, and including, 3.0.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected payload only executes when the WPGlobus Switcher button type option is set to 'languageCode' or 'flagCode'; the default 'flagLanguage' setting does not render the stored value as HTML.\ntivnet WPGlobus",
+   "core_text": "tivnet WPGlobus"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
