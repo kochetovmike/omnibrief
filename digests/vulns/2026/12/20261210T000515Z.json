@@ -1,0 +1,206 @@
+{
+ "topic": "vulns",
+ "run_id": "20261210T000515Z",
+ "created_utc": "2026-12-10T00:05:15.402471Z",
+ "title": "Vulnerability digest — 10 Dec 2026, 01:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2026-133644** (GHSA-c4ww-8wjx-7f4w), maven:org.apache.struts:struts2-core, maven:org.apache.struts:struts2-rest-plugin, maven:org.apache.struts:struts2-bean-validation-plugin: An incorrect authorization vulnerability in Apache Struts allows actions to be invoked with any HTTP method when HTTP method restrictions are placed on an action's default method and the mapping does not explicitly name it. Users are recommended to upgrade to version 7.5.0. [https://nvd.nist.gov/vuln/detail/CVE-2026-133644](https://nvd.nist.gov/vuln/detail/CVE-2026-133644), [https://cwiki.apache.org/confluence/display/WW/S2-088](https://cwiki.apache.org/confluence/display/WW/S2-088), [https://github.com/apache/struts/commit/38e364022](https://github.com/apache/struts/commit/38e364022)\n- **CVE-2026-133649** (GHSA-pjj3-3jg9-6632), maven:org.apache.struts:struts2-core: An incorrect authorization vulnerability in Apache Struts causes HTTP method restrictions declared only on the action class to be unenforced when the action configuration explicitly names the method to be invoked. [https://nvd.nist.gov/vuln/detail/CVE-2026-133649](https://nvd.nist.gov/vuln/detail/CVE-2026-133649), [https://cwiki.apache.org/confluence/display/WW/S2-079](https://cwiki.apache.org/confluence/display/WW/S2-079), [https://github.com/apache/struts/commit/84ef60eae](https://github.com/apache/struts/commit/84ef60eae)\n- **CVE-2026-133642** (GHSA-mxcr-j5q5-7m98), maven:org.apache.struts:struts2-core: An interpretation conflict vulnerability in Apache Struts allows path-based access control and URL pattern bypasses because Struts derives paths from received requests rather than decoded and normalized container paths. [https://nvd.nist.gov/vuln/detail/CVE-2026-133642](https://nvd.nist.gov/vuln/detail/CVE-2026-133642), [https://cwiki.apache.org/confluence/display/WW/S2-086](https://cwiki.apache.org/confluence/display/WW/S2-086), [https://github.com/apache/struts/commit/c6e32e9cc](https://github.com/apache/struts/commit/c6e32e9cc)\n- **CVE-2026-133637** (GHSA-2www-j5fx-7287) (Status: updated - fix released: maven:org.apache.struts:struts2-bean-validation-plugin@6.13.0, maven:org.apache.struts:struts2-bean-validation-plugin@7.5.0), maven:org.apache.struts:struts2-bean-validation-plugin: An expression language injection vulnerability in Apache Struts Bean Validation Plugin can lead to remote code execution if validation messages evaluate submitted values as expressions. [https://nvd.nist.gov/vuln/detail/CVE-2026-133637](https://nvd.nist.gov/vuln/detail/CVE-2026-133637), [https://cwiki.apache.org/confluence/display/WW/S2-081](https://cwiki.apache.org/confluence/display/WW/S2-081), [https://github.com/apache/struts/commit/95f205802](https://github.com/apache/struts/commit/95f205802)\n- **CVE-2026-133638** (GHSA-33cv-52c3-g6g9), maven:org.apache.struts:struts2-core: A cross-site request forgery vulnerability in Apache Struts' Execute and Wait Interceptor allows unissued tokens to be accepted, defeating token interceptor protection. [https://nvd.nist.gov/vuln/detail/CVE-2026-133638](https://nvd.nist.gov/vuln/detail/CVE-2026-133638), [https://cwiki.apache.org/confluence/display/WW/S2-082](https://cwiki.apache.org/confluence/display/WW/S2-082), [https://github.com/apache/struts/commit/8f481e740](https://github.com/apache/struts/commit/8f481e740)\n- **CVE-2026-0342**, Palo Alto Networks Cloud NGFW, Palo Alto Networks PAN-OS, Palo Alto Networks Prisma Access: An improper validation vulnerability in the SAML authentication feature allows an unauthenticated user to cause a denial of service or make unauthorized internal requests, with repeated attempts causing the firewall to reboot into maintenance mode. [https://nvd.nist.gov/vuln/detail/CVE-2026-0342](https://nvd.nist.gov/vuln/detail/CVE-2026-0342), [https://security.paloaltonetworks.com/CVE-2026-0342](https://security.paloaltonetworks.com/CVE-2026-0342)\n- **CVE-2026-137111**, GitLab GitLab: GitLab contains an authorization issue where authenticated users with composite identity tokens could run pipelines on protected branches and tags that their service account was not permitted to use. [https://nvd.nist.gov/vuln/detail/CVE-2026-137111](https://nvd.nist.gov/vuln/detail/CVE-2026-137111), [https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/](https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/), [https://gitlab.com/gitlab-org/gitlab/-/work_items/611361](https://gitlab.com/gitlab-org/gitlab/-/work_items/611361)\n- **CVE-2026-133641** (GHSA-6c5p-fc94-w7q4), maven:org.apache.struts:struts2-core: An asymmetric resource consumption vulnerability in Apache Struts allows unauthenticated remote attackers to exhaust server CPU and memory via oversized string generation when binding request parameters to BigDecimal properties. [https://nvd.nist.gov/vuln/detail/CVE-2026-133641](https://nvd.nist.gov/vuln/detail/CVE-2026-133641), [https://cwiki.apache.org/confluence/display/WW/S2-085](https://cwiki.apache.org/confluence/display/WW/S2-085), [https://github.com/apache/struts/commit/87a53f726](https://github.com/apache/struts/commit/87a53f726)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-133644</strong> (GHSA-c4ww-8wjx-7f4w), maven:org.apache.struts:struts2-core, maven:org.apache.struts:struts2-rest-plugin, maven:org.apache.struts:struts2-bean-validation-plugin: An incorrect authorization vulnerability in Apache Struts allows actions to be invoked with any HTTP method when HTTP method restrictions are placed on an action's default method and the mapping does not explicitly name it. Users are recommended to upgrade to version 7.5.0. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133644\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://cwiki.apache.org/confluence/display/WW/S2-088\" rel=\"noopener noreferrer nofollow\">cwiki.apache.org</a>, <a href=\"https://github.com/apache/struts/commit/38e364022\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-133649</strong> (GHSA-pjj3-3jg9-6632), maven:org.apache.struts:struts2-core: An incorrect authorization vulnerability in Apache Struts causes HTTP method restrictions declared only on the action class to be unenforced when the action configuration explicitly names the method to be invoked. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133649\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://cwiki.apache.org/confluence/display/WW/S2-079\" rel=\"noopener noreferrer nofollow\">cwiki.apache.org</a>, <a href=\"https://github.com/apache/struts/commit/84ef60eae\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-133642</strong> (GHSA-mxcr-j5q5-7m98), maven:org.apache.struts:struts2-core: An interpretation conflict vulnerability in Apache Struts allows path-based access control and URL pattern bypasses because Struts derives paths from received requests rather than decoded and normalized container paths. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133642\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://cwiki.apache.org/confluence/display/WW/S2-086\" rel=\"noopener noreferrer nofollow\">cwiki.apache.org</a>, <a href=\"https://github.com/apache/struts/commit/c6e32e9cc\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-133637</strong> (GHSA-2www-j5fx-7287) (Status: updated - fix released: maven:org.apache.struts:struts2-bean-validation-plugin@6.13.0, maven:org.apache.struts:struts2-bean-validation-plugin@7.5.0), maven:org.apache.struts:struts2-bean-validation-plugin: An expression language injection vulnerability in Apache Struts Bean Validation Plugin can lead to remote code execution if validation messages evaluate submitted values as expressions. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133637\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://cwiki.apache.org/confluence/display/WW/S2-081\" rel=\"noopener noreferrer nofollow\">cwiki.apache.org</a>, <a href=\"https://github.com/apache/struts/commit/95f205802\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-133638</strong> (GHSA-33cv-52c3-g6g9), maven:org.apache.struts:struts2-core: A cross-site request forgery vulnerability in Apache Struts' Execute and Wait Interceptor allows unissued tokens to be accepted, defeating token interceptor protection. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133638\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://cwiki.apache.org/confluence/display/WW/S2-082\" rel=\"noopener noreferrer nofollow\">cwiki.apache.org</a>, <a href=\"https://github.com/apache/struts/commit/8f481e740\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-0342</strong>, Palo Alto Networks Cloud NGFW, Palo Alto Networks PAN-OS, Palo Alto Networks Prisma Access: An improper validation vulnerability in the SAML authentication feature allows an unauthenticated user to cause a denial of service or make unauthorized internal requests, with repeated attempts causing the firewall to reboot into maintenance mode. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-0342\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://security.paloaltonetworks.com/CVE-2026-0342\" rel=\"noopener noreferrer nofollow\">security.paloaltonetworks.com</a></li>\n<li><strong>CVE-2026-137111</strong>, GitLab GitLab: GitLab contains an authorization issue where authenticated users with composite identity tokens could run pipelines on protected branches and tags that their service account was not permitted to use. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-137111\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/\" rel=\"noopener noreferrer nofollow\">docs.gitlab.com</a>, <a href=\"https://gitlab.com/gitlab-org/gitlab/-/work_items/611361\" rel=\"noopener noreferrer nofollow\">gitlab.com</a></li>\n<li><strong>CVE-2026-133641</strong> (GHSA-6c5p-fc94-w7q4), maven:org.apache.struts:struts2-core: An asymmetric resource consumption vulnerability in Apache Struts allows unauthenticated remote attackers to exhaust server CPU and memory via oversized string generation when binding request parameters to BigDecimal properties. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133641\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://cwiki.apache.org/confluence/display/WW/S2-085\" rel=\"noopener noreferrer nofollow\">cwiki.apache.org</a>, <a href=\"https://github.com/apache/struts/commit/87a53f726\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-133644",
+   "aliases": [
+    "GHSA-c4ww-8wjx-7f4w"
+   ],
+   "title": "Apache Struts: HTTP method restriction on action's default method not enforced",
+   "product": "maven:org.apache.struts:struts2-core",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": 0.67621,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133644",
+    "https://cwiki.apache.org/confluence/display/WW/S2-088",
+    "https://github.com/apache/struts/commit/38e364022"
+   ],
+   "summarised": true,
+   "published": "2026-11-30T12:30:30Z",
+   "kev_date_added": null,
+   "match_text": "Apache Struts: HTTP method restriction on action's default method not enforced\nIncorrect authorization vulnerability in Apache Struts. An action can restrict which HTTP methods it accepts with the HTTP method annotations such as @HttpPost. When the annotation is placed on the action's default method and the action mapping does not name that method explicitly, the restriction is not enforced and the action can be invoked with any HTTP method. Applications that do not use these annotations are not affected. Actions that carry the annotation on the action class enforce the restriction as documented.\n\nThis issue affects Apache Struts: from 6.2.0 through 6.13.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 7.5.0, which fixes the issue. The 6.x maintenance line does not carry the fix; on 6.x, declare the restriction on the action class instead of on the method.\nmaven:org.apache.struts:struts2-core\nmaven:org.apache.struts:struts2-rest-plugin\nmaven:org.apache.struts:struts2-bean-validation-plugin\nmaven org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-rest-plugin\nmaven org.apache.struts:struts2-bean-validation-plugin",
+   "core_text": "maven:org.apache.struts:struts2-core\nmaven:org.apache.struts:struts2-rest-plugin\nmaven:org.apache.struts:struts2-bean-validation-plugin\nmaven org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-rest-plugin\nmaven org.apache.struts:struts2-bean-validation-plugin\nApache Struts: HTTP method restriction on action's default method not enforced"
+  },
+  {
+   "id": "CVE-2026-133649",
+   "aliases": [
+    "GHSA-pjj3-3jg9-6632"
+   ],
+   "title": "Apache Struts: HTTP method restriction on an action class is not enforced",
+   "product": "maven:org.apache.struts:struts2-core",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": 0.67621,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133649",
+    "https://cwiki.apache.org/confluence/display/WW/S2-079",
+    "https://github.com/apache/struts/commit/84ef60eae"
+   ],
+   "summarised": true,
+   "published": "2026-11-30T12:30:28Z",
+   "kev_date_added": null,
+   "match_text": "Apache Struts: HTTP method restriction on an action class is not enforced\nIncorrect authorization vulnerability in Apache Struts. Struts can restrict an action to a set of HTTP methods through annotations declared either on the action class or on the action method. In Struts 6.9.0 a restriction declared only on the action class is not enforced when the action configuration names the method to be invoked, so a request that uses a method the application intended to reject is accepted and the action runs. Applications that do not use these annotations are not affected. Neither are applications that declare the restriction on the invoked method, nor actions left to the default method. Struts 6.8.0 and earlier are not affected, and no release on the 7.x maintenance line is affected.\n\nThis issue affects Apache Struts: 6.9.0.\n\nUsers are recommended to upgrade to version 6.10.0, which fixes the issue.\nmaven:org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core",
+   "core_text": "maven:org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core\nApache Struts: HTTP method restriction on an action class is not enforced"
+  },
+  {
+   "id": "CVE-2026-133642",
+   "aliases": [
+    "GHSA-mxcr-j5q5-7m98"
+   ],
+   "title": "Apache Struts: Path-based access control bypass via action path mapping",
+   "product": "maven:org.apache.struts:struts2-core",
+   "severity": "critical",
+   "cvss": 9.1,
+   "kev": false,
+   "epss_percentile": 0.64663,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133642",
+    "https://cwiki.apache.org/confluence/display/WW/S2-086",
+    "https://github.com/apache/struts/commit/c6e32e9cc"
+   ],
+   "summarised": true,
+   "published": "2026-11-30T12:30:29Z",
+   "kev_date_added": null,
+   "match_text": "Apache Struts: Path-based access control bypass via action path mapping\nInterpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action, apply it to the action that actually runs and are not affected by the bypass.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.\nmaven:org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core",
+   "core_text": "maven:org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core\nApache Struts: Path-based access control bypass via action path mapping"
+  },
+  {
+   "id": "CVE-2026-133637",
+   "aliases": [
+    "GHSA-2www-j5fx-7287"
+   ],
+   "title": "Apache Struts: Remote Code Execution via Bean Validation Plugin error messages",
+   "product": "maven:org.apache.struts:struts2-bean-validation-plugin",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": 0.82128,
+   "status": "updated",
+   "changes": [
+    "fix released: maven:org.apache.struts:struts2-bean-validation-plugin@6.13.0, maven:org.apache.struts:struts2-bean-validation-plugin@7.5.0"
+   ],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133637",
+    "https://cwiki.apache.org/confluence/display/WW/S2-081",
+    "https://github.com/apache/struts/commit/95f205802"
+   ],
+   "summarised": true,
+   "published": "2026-11-30T12:30:29Z",
+   "kev_date_added": null,
+   "match_text": "Apache Struts: Remote Code Execution via Bean Validation Plugin error messages\nImproper neutralization of special elements used in an expression language statement ('Expression Language Injection') vulnerability in Apache Struts. If the application uses the Bean Validation plugin, a validation message that places the submitted value into its text could be evaluated as an expression rather than shown as text, which may lead to remote code execution. This can happen with validation constraints whose standard message already includes the value being validated. Struts 7 is affected only when the OGNL allowlist is disabled; it is enabled by default. Applications that do not use the Bean Validation plugin are not affected.\n\nThis issue affects Apache Struts: from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.\nmaven:org.apache.struts:struts2-bean-validation-plugin\nmaven org.apache.struts:struts2-bean-validation-plugin\nmaven org.apache.struts:struts2-bean-validation-plugin",
+   "core_text": "maven:org.apache.struts:struts2-bean-validation-plugin\nmaven org.apache.struts:struts2-bean-validation-plugin\nmaven org.apache.struts:struts2-bean-validation-plugin\nApache Struts: Remote Code Execution via Bean Validation Plugin error messages"
+  },
+  {
+   "id": "CVE-2026-133638",
+   "aliases": [
+    "GHSA-33cv-52c3-g6g9"
+   ],
+   "title": "Apache Struts: CSRF token bypass in Execute and Wait Interceptor",
+   "product": "maven:org.apache.struts:struts2-core",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": 0.48402,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133638",
+    "https://cwiki.apache.org/confluence/display/WW/S2-082",
+    "https://github.com/apache/struts/commit/8f481e740"
+   ],
+   "summarised": true,
+   "published": "2026-11-30T12:30:29Z",
+   "kev_date_added": null,
+   "match_text": "Apache Struts: CSRF token bypass in Execute and Wait Interceptor\nCross-site request forgery (CSRF) vulnerability in Apache Struts. If the application uses the Execute and Wait Interceptor, a request to such an action could cause the Token Interceptor and the Token Session Interceptor to accept a token the application never issued, so a cross-site request could defeat the protection these interceptors give against cross-site request forgery. Applications that do not use the Execute and Wait Interceptor, or that do not rely on the Token Interceptor or the Token Session Interceptor, are not affected.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.\nmaven:org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core",
+   "core_text": "maven:org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core\nApache Struts: CSRF token bypass in Execute and Wait Interceptor"
+  },
+  {
+   "id": "CVE-2026-0342",
+   "aliases": [],
+   "title": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an…",
+   "product": "Palo Alto Networks Cloud NGFW",
+   "severity": "high",
+   "cvss": 8.3,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+    "https://security.paloaltonetworks.com/CVE-2026-0342"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T23:17:06.500000Z",
+   "kev_date_added": null,
+   "match_text": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.\nPalo Alto Networks Cloud NGFW\nPalo Alto Networks PAN-OS\nPalo Alto Networks Prisma Access",
+   "core_text": "Palo Alto Networks Cloud NGFW\nPalo Alto Networks PAN-OS\nPalo Alto Networks Prisma Access"
+  },
+  {
+   "id": "CVE-2026-137111",
+   "aliases": [],
+   "title": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.4 before 19.4.12, 19.5 before 19.5.10, and…",
+   "product": "GitLab GitLab",
+   "severity": "high",
+   "cvss": 7.6,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137111",
+    "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/",
+    "https://gitlab.com/gitlab-org/gitlab/-/work_items/611361"
+   ],
+   "summarised": true,
+   "published": "2026-12-09T23:17:10.990000Z",
+   "kev_date_added": null,
+   "match_text": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.4 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user with a composite identity token to run pipelines on protected branches and tags that its service account was not permitted to use due to incorrect authorization checks.\nGitLab GitLab",
+   "core_text": "GitLab GitLab"
+  },
+  {
+   "id": "CVE-2026-133641",
+   "aliases": [
+    "GHSA-6c5p-fc94-w7q4"
+   ],
+   "title": "Apache Struts: Denial of service via BigDecimal request parameter rendering and localized messages",
+   "product": "maven:org.apache.struts:struts2-core",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": 0.79692,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133641",
+    "https://cwiki.apache.org/confluence/display/WW/S2-085",
+    "https://github.com/apache/struts/commit/87a53f726"
+   ],
+   "summarised": true,
+   "published": "2026-11-30T12:30:29Z",
+   "kev_date_added": null,
+   "match_text": "Apache Struts: Denial of service via BigDecimal request parameter rendering and localized messages\nAsymmetric resource consumption (amplification) vulnerability in Apache Struts. When a request parameter is bound to an arbitrary-precision decimal (java.math.BigDecimal) property that is then rendered through the number tag, or passed as an argument into a localized message, including the error message of a validator that rejects the value, the framework can build a string many orders of magnitude larger than the request that produced it. The string is built on the server whether or not it is sent to the client, allowing an unauthenticated remote attacker to exhaust server CPU and memory. Applications that do not bind request parameters to BigDecimal properties, or that neither render them with the number tag nor pass them into localized messages, are not affected. Properties of other numeric types are not affected.\n\nThis issue affects Apache Struts: from 2.5.12 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.\nmaven:org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core",
+   "core_text": "maven:org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core\nmaven org.apache.struts:struts2-core\nApache Struts: Denial of service via BigDecimal request parameter rendering and localized messages"
+  }
+ ],
+ "sources": [
+  "epss",
+  "ghsa",
+  "nvd"
+ ],
+ "deliveries": {}
+}
