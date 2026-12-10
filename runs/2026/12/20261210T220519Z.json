@@ -1,0 +1,48 @@
+{
+ "run_id": "20261210T220519Z",
+ "topic": "vulns",
+ "started_utc": "2026-12-10T22:05:19.007610Z",
+ "finished_utc": "2026-12-10T22:05:20.809578Z",
+ "status": "ok",
+ "sources": {
+  "cisa-kev": {
+   "status": "ok",
+   "count": 10,
+   "error": null
+  },
+  "nvd": {
+   "status": "ok",
+   "count": 246,
+   "error": null
+  },
+  "ghsa": {
+   "status": "ok",
+   "count": 5,
+   "error": null
+  },
+  "epss": {
+   "status": "ok",
+   "count": 1,
+   "error": null
+  }
+ },
+ "publishers": {
+  "telegram": {
+   "status": "ok",
+   "reason": null
+  },
+  "atom": {
+   "status": "ok",
+   "reason": null
+  }
+ },
+ "llm": "skipped",
+ "counts": {
+  "discovered": 261,
+  "merged": 260,
+  "new": 234,
+  "updated": 0,
+  "included": 0
+ },
+ "digest_written": false
+}
