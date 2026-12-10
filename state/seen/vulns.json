@@ -49,7 +49,7 @@
   "first_seen": "2026-12-10T00:05:15.402471Z",
   "kev": false,
   "last_material_change": "2026-12-10T00:05:15.402471Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "high"
  },
@@ -159,7 +159,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "high"
  },
@@ -4310,7 +4310,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-10T02:05:31.735905Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "nuget:Microsoft.Bcl.Cryptography@10.0.16",
    "nuget:Microsoft.Bcl.Cryptography@11.0.1",
@@ -4890,7 +4890,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "npm:@enclave-vm/core@2.19.0"
   ],
@@ -6179,7 +6179,7 @@
   "first_seen": "2026-12-09T18:05:17.571258Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": null
  },
@@ -6658,7 +6658,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-10T02:05:31.735905Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "nuget:Microsoft.NETCore.App.Runtime.linux-arm64@10.0.16",
    "nuget:Microsoft.NETCore.App.Runtime.linux-arm64@11.0.1",
@@ -6692,7 +6692,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-10T01:05:20.960459Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "nuget:System.Security.Cryptography.Cose@10.0.16",
    "nuget:System.Security.Cryptography.Cose@11.0.1"
@@ -6724,7 +6724,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-10T02:05:31.735905Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "nuget:Microsoft.AspNetCore.Mvc.Formatters.Json@2.3.15",
    "nuget:Microsoft.AspNetCore.Mvc.NewtonsoftJson@10.0.16",
@@ -6739,7 +6739,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-10T01:05:20.960459Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "nuget:Microsoft.NETCore.App.Runtime.win-arm64@10.0.16",
    "nuget:Microsoft.NETCore.App.Runtime.win-arm64@11.0.1",
@@ -6757,7 +6757,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-10T02:05:31.735905Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "nuget:Microsoft.AspNetCore.App.Runtime.linux-arm64@10.0.16",
    "nuget:Microsoft.AspNetCore.App.Runtime.linux-arm64@11.0.1",
@@ -7044,7 +7044,7 @@
   "first_seen": "2026-11-30T16:05:15.989059Z",
   "kev": false,
   "last_material_change": "2026-12-10T00:05:15.402471Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "maven:org.apache.struts:struts2-bean-validation-plugin@6.13.0",
    "maven:org.apache.struts:struts2-bean-validation-plugin@7.5.0"
@@ -7058,7 +7058,7 @@
   "first_seen": "2026-12-10T00:05:15.402471Z",
   "kev": false,
   "last_material_change": "2026-12-10T00:05:15.402471Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "maven:org.apache.struts:struts2-core@6.13.0",
    "maven:org.apache.struts:struts2-core@7.5.0"
@@ -7072,7 +7072,7 @@
   "first_seen": "2026-12-10T00:05:15.402471Z",
   "kev": false,
   "last_material_change": "2026-12-10T00:05:15.402471Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "maven:org.apache.struts:struts2-core@6.13.0",
    "maven:org.apache.struts:struts2-core@7.5.0"
@@ -7086,7 +7086,7 @@
   "first_seen": "2026-12-10T00:05:15.402471Z",
   "kev": false,
   "last_material_change": "2026-12-10T00:05:15.402471Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "maven:org.apache.struts:struts2-core@6.13.0",
    "maven:org.apache.struts:struts2-core@7.5.0"
@@ -7100,7 +7100,7 @@
   "first_seen": "2026-12-10T00:05:15.402471Z",
   "kev": false,
   "last_material_change": "2026-12-10T00:05:15.402471Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "maven:org.apache.struts:struts2-bean-validation-plugin@7.5.0",
    "maven:org.apache.struts:struts2-core@7.5.0",
@@ -7115,7 +7115,7 @@
   "first_seen": "2026-12-10T00:05:15.402471Z",
   "kev": false,
   "last_material_change": "2026-12-10T00:05:15.402471Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "maven:org.apache.struts:struts2-core@6.10.0"
   ],
@@ -8939,7 +8939,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-10T02:05:31.735905Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "nuget:Microsoft.AspNetCore.App.Runtime.linux-arm64@10.0.16",
    "nuget:Microsoft.AspNetCore.App.Runtime.linux-arm@10.0.16",
@@ -8990,7 +8990,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-10T01:05:20.960459Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "nuget:Microsoft.AspNetCore.App.Runtime.linux-arm64@11.0.1",
    "nuget:Microsoft.AspNetCore.App.Runtime.linux-arm@11.0.1",
@@ -9076,7 +9076,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-10T01:05:20.960459Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [
    "nuget:Microsoft.AspNetCore.App.Runtime.win-arm64@11.0.1",
    "nuget:Microsoft.AspNetCore.App.Runtime.win-x64@11.0.1",
@@ -9251,7 +9251,7 @@
   "first_seen": "2026-12-10T00:05:15.402471Z",
   "kev": false,
   "last_material_change": "2026-12-10T00:05:15.402471Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "high"
  },
@@ -10091,7 +10091,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "critical"
  },
@@ -10100,7 +10100,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "high"
  },
@@ -10109,7 +10109,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "high"
  },
@@ -10118,7 +10118,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "high"
  },
@@ -10520,7 +10520,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "critical"
  },
@@ -10817,7 +10817,7 @@
   "first_seen": "2026-12-09T18:05:17.571258Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": null
  },
@@ -11201,7 +11201,7 @@
   "first_seen": "2026-12-09T18:05:17.571258Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": null
  },
@@ -11651,7 +11651,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "critical"
  },
@@ -11689,7 +11689,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "high"
  },
@@ -11720,7 +11720,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "high"
  },
@@ -11729,7 +11729,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "high"
  },
@@ -11738,7 +11738,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "high"
  },
@@ -11747,7 +11747,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "critical"
  },
@@ -11756,7 +11756,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "critical"
  },
@@ -11765,7 +11765,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": false,
   "last_material_change": "2026-12-09T23:05:18.415628Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": "critical"
  },
@@ -11801,7 +11801,7 @@
   "first_seen": "2026-12-09T21:05:16.283173Z",
   "kev": true,
   "last_material_change": "2026-12-09T21:05:16.283173Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": null
  },
@@ -11974,7 +11974,7 @@
   "first_seen": "2026-12-09T21:05:16.283173Z",
   "kev": true,
   "last_material_change": "2026-12-09T21:05:16.283173Z",
-  "last_seen": "2026-12-10T03:05:32.728834Z",
+  "last_seen": "2026-12-10T04:05:18.609403Z",
   "patched": [],
   "severity": null
  },
