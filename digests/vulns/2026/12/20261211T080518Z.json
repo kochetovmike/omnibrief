@@ -1,0 +1,279 @@
+{
+ "topic": "vulns",
+ "run_id": "20261211T080518Z",
+ "created_utc": "2026-12-11T08:05:18.589407Z",
+ "title": "Vulnerability digest — 11 Dec 2026, 09:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2026-119082**, frogerme OTP Authenticator, The OTP Authenticator plugin for WordPress up to version 1.1 is vulnerable to an authentication bypass due to returning generated one-time passwords in JSON responses and improper validation checks. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-119082), [Trac Plugin Browser](https://plugins.trac.wordpress.org/browser/otp-authenticator/tags/2.0), [Trac File Browser](https://plugins.trac.wordpress.org/browser/otp-authenticator/trunk/inc/class-otpa-passwordless.php#L119))\n- **CVE-2026-136525**, devitemsllc Support Genix – Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System, The Support Genix plugin for WordPress up to version 1.4.59 is vulnerable to time-based SQL injection via the 'payload' parameter because user-supplied input lacks sufficient escaping and preparation. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136525), [Trac File Browser (API)](https://plugins.trac.wordpress.org/browser/support-genix-lite/tags/1.4.59/api/v1/ApbdWpsAPI_Ticket.php#L755), [Trac File Browser (Model)](https://plugins.trac.wordpress.org/browser/support-genix-lite/tags/1.4.59/core/ApbdWpsModel.php#L1173))\n- **CVE-2026-3420**, vasyltech Access Governance for WordPress (aka AAM), The Advanced Access Manager plugin for WordPress up to version 7.0.11 is vulnerable to local PHP file inclusion via the 'aam-post-list' shortcode, allowing authenticated contributors and above to execute arbitrary files. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-3420), [Trac File Browser (Template)](https://plugins.trac.wordpress.org/browser/advanced-access-manager/trunk/application/Backend/tmpl/partial/post-list.php#L15), [Trac File Browser (Handler)](https://plugins.trac.wordpress.org/browser/advanced-access-manager/trunk/application/Service/Shortcode/Handler/PostList.php#L47))\n- **CVE-2026-107766**, invisnet WP fail2ban – Advanced Security, The WP fail2ban plugin for WordPress up to version 5.4.2 is vulnerable to stored Cross-Site Scripting via the 'purchased_plan' parameter due to insufficient input sanitization and output escaping. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-107766), [Trac File Browser (SDK)](https://plugins.trac.wordpress.org/browser/wp-fail2ban/tags/5.4.2/vendor/freemius/wordpress-sdk/includes/class-freemius.php#L4548), [Trac File Browser (Escaping)](https://plugins.trac.wordpress.org/browser/wp-fail2ban/tags/5.4.2/vendor/freemius/wordpress-sdk/includes/fs-html-escaping-functions.php#L18))\n- **CVE-2026-128110**, johndarrel Hide My WP Ghost – Security & Firewall, The Hide My WP Ghost plugin for WordPress up to version 7.0.19 is vulnerable to stored Cross-Site Scripting via the 'comment' parameter due to insufficient input sanitization and output escaping. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-128110), [Trac File Browser (Tools)](https://plugins.trac.wordpress.org/browser/hide-my-wp/tags/7.0.18/classes/Tools.php#L1096), [Trac File Browser (Rewrite)](https://plugins.trac.wordpress.org/browser/hide-my-wp/tags/7.0.18/models/Rewrite.php#L151))\n- **CVE-2026-132197**, wunderfarm WF Magnific Lightbox, The WF Magnific Lightbox plugin for WordPress up to version 0.9.14 is vulnerable to stored Cross-Site Scripting via the 'comment' parameter due to inadequate sanitization and output escaping. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-132197), [Trac File Browser (JS)](https://plugins.trac.wordpress.org/browser/wf-magnific-lightbox/tags/0.9.14/js/jquery.magnific-popup.min.1.0.1.js#L4), [Trac File Browser (Init)](https://plugins.trac.wordpress.org/browser/wf-magnific-lightbox/tags/0.9.14/js/wfml-init.js#L193))\n- **CVE-2026-136889**, peterschulznl WP Data Access – App Builder for Tables, Forms, Dashboards, Charts & Maps, The WP Data Access plugin for WordPress up to version 5.5.95 is vulnerable to stored Cross-Site Scripting via the 'val[<hyperlinked-column>]' parameter due to insufficient sanitization and output escaping. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136889), [Trac File Browser (Apps)](https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.94/WPDataAccess/API/WPDA_Apps.php#L1115), [Trac File Browser (Table)](https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.94/WPDataAccess/API/WPDA_Table.php#L1508))\n- **CVE-2026-136997**, opajaap WP Photo Album Plus, The WP Photo Album Plus plugin for WordPress up to version 9.3.08.001 is vulnerable to stored Cross-Site Scripting via the 'wppa-shortcode' parameter due to insufficient input sanitization and output escaping. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-136997), [Download Plugin Zip](https://downloads.wordpress.org/plugin/wp-photo-album-plus.9.3.08.002.zip), [Trac File Browser](https://plugins.trac.wordpress.org/browser/wp-photo-album-plus/tags/9.3.07.003/wppa-ajax.php#L1222))\n- **CVE-2026-137005**, easywpstuff Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS), The Easy Optimizer plugin for WordPress up to version 2.8.2 is vulnerable to stored Cross-Site Scripting via the 'HTTP_HOST' parameter due to insufficient input sanitization and output escaping. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-137005), [Trac File Browser (Cache Preload 1)](https://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.8.1/includes/class-easyopt-cache-preload.php#L1555), [Trac File Browser (Cache Preload 2)](https://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.8.1/includes/class-easyopt-cache-preload.php#L2049))\n- **CVE-2026-142139**, philkurth Advanced Forms for ACF, The Advanced Forms for ACF plugin for WordPress up to version 1.9.3.9 is vulnerable to stored Cross-Site Scripting via the 'acf[<wysiwyg_field_key>]' parameter due to insufficient input sanitization and output escaping. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-142139), [Trac File Browser (API)](https://plugins.trac.wordpress.org/browser/advanced-forms/tags/1.9.3.9/api/api-forms.php#L113), [Trac File Browser (Core Entries)](https://plugins.trac.wordpress.org/browser/advanced-forms/tags/1.9.3.9/core/core-entries.php#L62))\n- **CVE-2026-144221**, hivepress HivePress – Business Directory, Listings & Classified Ads Plugin, The HivePress plugin for WordPress up to version 1.8.3 is vulnerable to stored Cross-Site Scripting via custom attribute slugs due to insufficient input sanitization and output escaping. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144221), [GitHub Pull Request](https://github.com/hivepress/hivepress/pull/381/changes/f5fedd2d7bc76fde431cafa9e205233fb35373f9), [Trac File Browser](https://plugins.trac.wordpress.org/browser/hivepress/tags/1.8.3/includes/controllers/class-user.php#L294))\n- **CVE-2026-144400**, jetmonsters JetFormBuilder — Dynamic Blocks Form Builder, The JetFormBuilder plugin for WordPress up to version 3.6.8.3 is vulnerable to stored Cross-Site Scripting via the WYSIWYG field name parameter due to insufficient input sanitization and output escaping. ([NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-144400), [Trac File Browser (Form)](https://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.6.8.3/includes/blocks/types/form.php#L156), [Trac File Browser (Arguments)](https://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.6.8.3/includes/classes/arguments/form-arguments.php#L170))\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-119082</strong>, frogerme OTP Authenticator, The OTP Authenticator plugin for WordPress up to version 1.1 is vulnerable to an authentication bypass due to returning generated one-time passwords in JSON responses and improper validation checks. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-119082\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/otp-authenticator/tags/2.0\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/otp-authenticator/trunk/inc/class-otpa-passwordless.php#L119\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-136525</strong>, devitemsllc Support Genix – Helpdesk, AI Chatbot, Knowledge Base &amp; Customer Support Ticketing System, The Support Genix plugin for WordPress up to version 1.4.59 is vulnerable to time-based SQL injection via the 'payload' parameter because user-supplied input lacks sufficient escaping and preparation. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136525\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/support-genix-lite/tags/1.4.59/api/v1/ApbdWpsAPI_Ticket.php#L755\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/support-genix-lite/tags/1.4.59/core/ApbdWpsModel.php#L1173\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-3420</strong>, vasyltech Access Governance for WordPress (aka AAM), The Advanced Access Manager plugin for WordPress up to version 7.0.11 is vulnerable to local PHP file inclusion via the 'aam-post-list' shortcode, allowing authenticated contributors and above to execute arbitrary files. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-3420\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/advanced-access-manager/trunk/application/Backend/tmpl/partial/post-list.php#L15\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/advanced-access-manager/trunk/application/Service/Shortcode/Handler/PostList.php#L47\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-107766</strong>, invisnet WP fail2ban – Advanced Security, The WP fail2ban plugin for WordPress up to version 5.4.2 is vulnerable to stored Cross-Site Scripting via the 'purchased_plan' parameter due to insufficient input sanitization and output escaping. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-107766\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wp-fail2ban/tags/5.4.2/vendor/freemius/wordpress-sdk/includes/class-freemius.php#L4548\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wp-fail2ban/tags/5.4.2/vendor/freemius/wordpress-sdk/includes/fs-html-escaping-functions.php#L18\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-128110</strong>, johndarrel Hide My WP Ghost – Security &amp; Firewall, The Hide My WP Ghost plugin for WordPress up to version 7.0.19 is vulnerable to stored Cross-Site Scripting via the 'comment' parameter due to insufficient input sanitization and output escaping. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-128110\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/hide-my-wp/tags/7.0.18/classes/Tools.php#L1096\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/hide-my-wp/tags/7.0.18/models/Rewrite.php#L151\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-132197</strong>, wunderfarm WF Magnific Lightbox, The WF Magnific Lightbox plugin for WordPress up to version 0.9.14 is vulnerable to stored Cross-Site Scripting via the 'comment' parameter due to inadequate sanitization and output escaping. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132197\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wf-magnific-lightbox/tags/0.9.14/js/jquery.magnific-popup.min.1.0.1.js#L4\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wf-magnific-lightbox/tags/0.9.14/js/wfml-init.js#L193\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-136889</strong>, peterschulznl WP Data Access – App Builder for Tables, Forms, Dashboards, Charts &amp; Maps, The WP Data Access plugin for WordPress up to version 5.5.95 is vulnerable to stored Cross-Site Scripting via the 'val[]' parameter due to insufficient sanitization and output escaping. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136889\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.94/WPDataAccess/API/WPDA_Apps.php#L1115\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.94/WPDataAccess/API/WPDA_Table.php#L1508\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-136997</strong>, opajaap WP Photo Album Plus, The WP Photo Album Plus plugin for WordPress up to version 9.3.08.001 is vulnerable to stored Cross-Site Scripting via the 'wppa-shortcode' parameter due to insufficient input sanitization and output escaping. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136997\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://downloads.wordpress.org/plugin/wp-photo-album-plus.9.3.08.002.zip\" rel=\"noopener noreferrer nofollow\">downloads.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wp-photo-album-plus/tags/9.3.07.003/wppa-ajax.php#L1222\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-137005</strong>, easywpstuff Easy Optimizer – Speed, Cache &amp; Core Web Vitals for PageSpeed (Unused CSS, Delay JS), The Easy Optimizer plugin for WordPress up to version 2.8.2 is vulnerable to stored Cross-Site Scripting via the 'HTTP_HOST' parameter due to insufficient input sanitization and output escaping. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-137005\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.8.1/includes/class-easyopt-cache-preload.php#L1555\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.8.1/includes/class-easyopt-cache-preload.php#L2049\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-142139</strong>, philkurth Advanced Forms for ACF, The Advanced Forms for ACF plugin for WordPress up to version 1.9.3.9 is vulnerable to stored Cross-Site Scripting via the 'acf[]' parameter due to insufficient input sanitization and output escaping. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142139\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/advanced-forms/tags/1.9.3.9/api/api-forms.php#L113\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/advanced-forms/tags/1.9.3.9/core/core-entries.php#L62\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-144221</strong>, hivepress HivePress – Business Directory, Listings &amp; Classified Ads Plugin, The HivePress plugin for WordPress up to version 1.8.3 is vulnerable to stored Cross-Site Scripting via custom attribute slugs due to insufficient input sanitization and output escaping. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-144221\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://github.com/hivepress/hivepress/pull/381/changes/f5fedd2d7bc76fde431cafa9e205233fb35373f9\" rel=\"noopener noreferrer nofollow\">github.com</a>, <a href=\"https://plugins.trac.wordpress.org/browser/hivepress/tags/1.8.3/includes/controllers/class-user.php#L294\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n<li><strong>CVE-2026-144400</strong>, jetmonsters JetFormBuilder — Dynamic Blocks Form Builder, The JetFormBuilder plugin for WordPress up to version 3.6.8.3 is vulnerable to stored Cross-Site Scripting via the WYSIWYG field name parameter due to insufficient input sanitization and output escaping. (<a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-144400\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.6.8.3/includes/blocks/types/form.php#L156\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.6.8.3/includes/classes/arguments/form-arguments.php#L170\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>)</li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-119082",
+   "aliases": [],
+   "title": "The OTP Authenticator plugin for WordPress is vulnerable to Authentication Bypass in versions up to, and including, 1.1 …",
+   "product": "frogerme OTP Authenticator",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-119082",
+    "https://plugins.trac.wordpress.org/browser/otp-authenticator/tags/2.0",
+    "https://plugins.trac.wordpress.org/browser/otp-authenticator/trunk/inc/class-otpa-passwordless.php#L119"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:13.443000Z",
+   "kev_date_added": null,
+   "match_text": "The OTP Authenticator plugin for WordPress is vulnerable to Authentication Bypass in versions up to, and including, 1.1 This is due to the plugin's passwordless-login API handler returning the generated one-time password inside the JSON response of the unauthenticated `request_otp_code` endpoint (the gateway's `request_code()` attaches `$result['otp_code'] = $otp_code` and `handle_api_request()` forwards the entire result through `wp_send_json_success()`), while the only gate — an `otpa_nonce` — is served to logged-out visitors on the public passwordless-login page and keyed to the caller's IP. The passwordless handler also looks up the target account by the attacker-supplied `payload[identifier]` and promotes the request's user context via `wp_set_current_user()` before persisting and later verifying the OTP, which means the same anonymous session can immediately replay the disclosed code to `verify_otp_code` and receive a `wp_set_auth_cookie()` for the chosen user. This makes it possible for unauthenticated attackers to log in as any user, including an administrator, whose email address is known and whose `otpa_mail` identifier has been initialized (which happens automatically the first time that user's profile page is rendered), provided Passwordless Authentication is enabled.\nfrogerme OTP Authenticator",
+   "core_text": "frogerme OTP Authenticator"
+  },
+  {
+   "id": "CVE-2026-136525",
+   "aliases": [],
+   "title": "The Support Genix – Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System plugin for WordPress is vul…",
+   "product": "devitemsllc Support Genix – Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136525",
+    "https://plugins.trac.wordpress.org/browser/support-genix-lite/tags/1.4.59/api/v1/ApbdWpsAPI_Ticket.php#L755",
+    "https://plugins.trac.wordpress.org/browser/support-genix-lite/tags/1.4.59/core/ApbdWpsModel.php#L1173"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:15.730000Z",
+   "kev_date_added": null,
+   "match_text": "The Support Genix – Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System plugin for WordPress is vulnerable to time-based SQL Injection via the 'payload' parameter in all versions up to, and including, 1.4.59 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The required nonce is publicly exposed on any page rendering the plugin's [supportgenix] portal shortcode, making the endpoint fully exploitable without an account.\ndevitemsllc Support Genix – Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System",
+   "core_text": "devitemsllc Support Genix – Helpdesk, AI Chatbot, Knowledge Base & Customer Support Ticketing System"
+  },
+  {
+   "id": "CVE-2026-3420",
+   "aliases": [],
+   "title": "The Advanced Access Manager – Access Governance for WordPress plugin for WordPress is vulnerable to Local PHP File Inclu…",
+   "product": "vasyltech Access Governance for WordPress (aka AAM)",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-3420",
+    "https://plugins.trac.wordpress.org/browser/advanced-access-manager/trunk/application/Backend/tmpl/partial/post-list.php#L15",
+    "https://plugins.trac.wordpress.org/browser/advanced-access-manager/trunk/application/Service/Shortcode/Handler/PostList.php#L47"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:18.897000Z",
+   "kev_date_added": null,
+   "match_text": "The Advanced Access Manager – Access Governance for WordPress plugin for WordPress is vulnerable to Local PHP File Inclusion in all versions up to, and including, 7.0.11 via the 'aam-post-list' shortcode. This makes it possible for authenticated attackers, with Contributor-level access and above, to include and execute arbitrary files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where images and other “safe” file types can be uploaded and included.\nvasyltech Access Governance for WordPress (aka AAM)",
+   "core_text": "vasyltech Access Governance for WordPress (aka AAM)"
+  },
+  {
+   "id": "CVE-2026-107766",
+   "aliases": [],
+   "title": "The WP fail2ban – Advanced Security plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'purchased…",
+   "product": "invisnet WP fail2ban – Advanced Security",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-107766",
+    "https://plugins.trac.wordpress.org/browser/wp-fail2ban/tags/5.4.2/vendor/freemius/wordpress-sdk/includes/class-freemius.php#L4548",
+    "https://plugins.trac.wordpress.org/browser/wp-fail2ban/tags/5.4.2/vendor/freemius/wordpress-sdk/includes/fs-html-escaping-functions.php#L18"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:13.083000Z",
+   "kev_date_added": null,
+   "match_text": "The WP fail2ban – Advanced Security plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'purchased_plan' parameter in all versions up to, and including, 5.4.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the site to have previously completed the one-time Freemius connect opt-in flow, which the plugin prompts for by default; once completed, the stored payload is visible site-wide to any Administrator on every admin page.\ninvisnet WP fail2ban – Advanced Security",
+   "core_text": "invisnet WP fail2ban – Advanced Security"
+  },
+  {
+   "id": "CVE-2026-128110",
+   "aliases": [],
+   "title": "The Hide My WP Ghost – Security & Firewall plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'co…",
+   "product": "johndarrel Hide My WP Ghost – Security & Firewall",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128110",
+    "https://plugins.trac.wordpress.org/browser/hide-my-wp/tags/7.0.18/classes/Tools.php#L1096",
+    "https://plugins.trac.wordpress.org/browser/hide-my-wp/tags/7.0.18/models/Rewrite.php#L151"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:14.820000Z",
+   "kev_date_added": null,
+   "match_text": "The Hide My WP Ghost – Security & Firewall plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 7.0.19 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This vulnerability is only exploitable on sites running the plugin in Lite or Ninja mode on WordPress 6.8 or later, where the speculation-rules JSON block containing wp-admin paths is present in page output and triggers the vulnerable regex path.\njohndarrel Hide My WP Ghost – Security & Firewall",
+   "core_text": "johndarrel Hide My WP Ghost – Security & Firewall"
+  },
+  {
+   "id": "CVE-2026-132197",
+   "aliases": [],
+   "title": "The WF Magnific Lightbox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter i…",
+   "product": "wunderfarm WF Magnific Lightbox",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132197",
+    "https://plugins.trac.wordpress.org/browser/wf-magnific-lightbox/tags/0.9.14/js/jquery.magnific-popup.min.1.0.1.js#L4",
+    "https://plugins.trac.wordpress.org/browser/wf-magnific-lightbox/tags/0.9.14/js/wfml-init.js#L193"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:15.150000Z",
+   "kev_date_added": null,
+   "match_text": "The WF Magnific Lightbox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 0.9.14 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires that a first-time commenter's submission passes administrator moderation, after which any visitor — including a logged-in administrator — who views the page and triggers a failed image load from the malicious link will execute the injected script.\nwunderfarm WF Magnific Lightbox",
+   "core_text": "wunderfarm WF Magnific Lightbox"
+  },
+  {
+   "id": "CVE-2026-136889",
+   "aliases": [],
+   "title": "The WP Data Access – App Builder for Tables, Forms, Dashboards, Charts & Maps plugin for WordPress is vulnerable to Stor…",
+   "product": "peterschulznl WP Data Access – App Builder for Tables, Forms, Dashboards, Charts & Maps",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136889",
+    "https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.94/WPDataAccess/API/WPDA_Apps.php#L1115",
+    "https://plugins.trac.wordpress.org/browser/wp-data-access/tags/5.5.94/WPDataAccess/API/WPDA_Table.php#L1508"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:16.027000Z",
+   "kev_date_added": null,
+   "match_text": "The WP Data Access – App Builder for Tables, Forms, Dashboards, Charts & Maps plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'val[<hyperlinked-column>]' parameter in all versions up to, and including, 5.5.95 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This is exploitable only when an administrator has published a WPDA app or table insert endpoint configured for anonymous REST API access with a Dynamic Hyperlink mapped to a writable column and a Data Project list page that renders that column.\npeterschulznl WP Data Access – App Builder for Tables, Forms, Dashboards, Charts & Maps",
+   "core_text": "peterschulznl WP Data Access – App Builder for Tables, Forms, Dashboards, Charts & Maps"
+  },
+  {
+   "id": "CVE-2026-136997",
+   "aliases": [],
+   "title": "The WP Photo Album Plus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wppa-shortcode' param…",
+   "product": "opajaap WP Photo Album Plus",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136997",
+    "https://downloads.wordpress.org/plugin/wp-photo-album-plus.9.3.08.002.zip",
+    "https://plugins.trac.wordpress.org/browser/wp-photo-album-plus/tags/9.3.07.003/wppa-ajax.php#L1222"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:16.340000Z",
+   "kev_date_added": null,
+   "match_text": "The WP Photo Album Plus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wppa-shortcode' parameter in all versions up to, and including, 9.3.08.001 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit requires first obtaining the wppa-check nonce, which is trivially available to unauthenticated users as it is emitted on every public frontend page.\nopajaap WP Photo Album Plus",
+   "core_text": "opajaap WP Photo Album Plus"
+  },
+  {
+   "id": "CVE-2026-137005",
+   "aliases": [],
+   "title": "The Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS) plugin for WordPress is vulnera…",
+   "product": "easywpstuff Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS)",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137005",
+    "https://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.8.1/includes/class-easyopt-cache-preload.php#L1555",
+    "https://plugins.trac.wordpress.org/browser/easy-optimizer/tags/2.8.1/includes/class-easyopt-cache-preload.php#L2049"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:16.650000Z",
+   "kev_date_added": null,
+   "match_text": "The Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'HTTP_HOST' parameter in all versions up to, and including, 2.8.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the page caching and preload features to be enabled, which are both turned on by default under the plugin's Safe and Balanced wizard presets.\neasywpstuff Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS)",
+   "core_text": "easywpstuff Easy Optimizer – Speed, Cache & Core Web Vitals for PageSpeed (Unused CSS, Delay JS)"
+  },
+  {
+   "id": "CVE-2026-142139",
+   "aliases": [],
+   "title": "The Advanced Forms for ACF plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'acf[<wysiwyg_field…",
+   "product": "philkurth Advanced Forms for ACF",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142139",
+    "https://plugins.trac.wordpress.org/browser/advanced-forms/tags/1.9.3.9/api/api-forms.php#L113",
+    "https://plugins.trac.wordpress.org/browser/advanced-forms/tags/1.9.3.9/core/core-entries.php#L62"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:17.920000Z",
+   "kev_date_added": null,
+   "match_text": "The Advanced Forms for ACF plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'acf[<wysiwyg_field_key>]' parameter in all versions up to, and including, 1.9.3.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the form's 'Create entries?' setting to be enabled and the form to contain an ACF WYSIWYG field, as these conditions are necessary for the malicious value to be persisted and executed.\nphilkurth Advanced Forms for ACF",
+   "core_text": "philkurth Advanced Forms for ACF"
+  },
+  {
+   "id": "CVE-2026-144221",
+   "aliases": [],
+   "title": "The HivePress – Business Directory, Listings & Classified Ads Plugin plugin for WordPress is vulnerable to Stored Cross-…",
+   "product": "hivepress HivePress – Business Directory, Listings & Classified Ads Plugin",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-144221",
+    "https://github.com/hivepress/hivepress/pull/381/changes/f5fedd2d7bc76fde431cafa9e205233fb35373f9",
+    "https://plugins.trac.wordpress.org/browser/hivepress/tags/1.8.3/includes/controllers/class-user.php#L294"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:18.250000Z",
+   "kev_date_added": null,
+   "match_text": "The HivePress – Business Directory, Listings & Classified Ads Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'custom attribute slug (e.g. bionotes)' parameter in all versions up to, and including, 1.8.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires that an administrator has configured a custom user attribute whose display template places the %value% token inside an href attribute with a realistic URL prefix (containing any of ':', '/', '?', or '#'), and that front-end user profile pages are publicly accessible.\nhivepress HivePress – Business Directory, Listings & Classified Ads Plugin",
+   "core_text": "hivepress HivePress – Business Directory, Listings & Classified Ads Plugin"
+  },
+  {
+   "id": "CVE-2026-144400",
+   "aliases": [],
+   "title": "The JetFormBuilder — Dynamic Blocks Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via t…",
+   "product": "jetmonsters JetFormBuilder — Dynamic Blocks Form Builder",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-144400",
+    "https://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.6.8.3/includes/blocks/types/form.php#L156",
+    "https://plugins.trac.wordpress.org/browser/jetformbuilder/tags/3.6.8.3/includes/classes/arguments/form-arguments.php#L170"
+   ],
+   "summarised": true,
+   "published": "2026-12-11T07:17:18.560000Z",
+   "kev_date_added": null,
+   "match_text": "The JetFormBuilder — Dynamic Blocks Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'f_body (name of the WYSIWYG field in the public submission form)' parameter in all versions up to, and including, 3.6.8.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the targeted site to have a publicly accessible form configured with an Insert/Update Post action that maps a WYSIWYG field to post_content, enabling an unauthenticated attacker to plant a block delimiter that WordPress renders on the post's subsequent page loads.\njetmonsters JetFormBuilder — Dynamic Blocks Form Builder",
+   "core_text": "jetmonsters JetFormBuilder — Dynamic Blocks Form Builder"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
