@@ -49,7 +49,7 @@
   "first_seen": "2026-12-10T00:05:15.402471Z",
   "kev": true,
   "last_material_change": "2026-12-10T15:05:20.491140Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": "high"
  },
@@ -132,7 +132,7 @@
   "first_seen": "2026-12-10T21:05:21.505934Z",
   "kev": true,
   "last_material_change": "2026-12-10T21:05:21.505934Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": "high"
  },
@@ -6494,7 +6494,7 @@
   "first_seen": "2026-12-09T18:05:17.571258Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": null
  },
@@ -9200,7 +9200,7 @@
   "first_seen": "2026-12-11T19:05:20.077253Z",
   "kev": false,
   "last_material_change": "2026-12-11T19:05:20.077253Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": "critical"
  },
@@ -9209,7 +9209,7 @@
   "first_seen": "2026-12-11T19:05:20.077253Z",
   "kev": false,
   "last_material_change": "2026-12-11T19:05:20.077253Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": "critical"
  },
@@ -9696,7 +9696,7 @@
   "first_seen": "2026-12-10T15:05:20.491140Z",
   "kev": true,
   "last_material_change": "2026-12-10T15:05:20.491140Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": null
  },
@@ -10265,6 +10265,15 @@
   "last_seen": "2026-12-10T11:05:15.988347Z",
   "patched": [],
   "severity": "high"
+ },
+ "CVE-2026-140097": {
+  "aliases": [],
+  "first_seen": "2026-12-11T21:05:17.833614Z",
+  "kev": true,
+  "last_material_change": "2026-12-11T21:05:17.833614Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
+  "patched": [],
+  "severity": null
  },
  "CVE-2026-140250": {
   "aliases": [
@@ -11370,7 +11379,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": "critical"
  },
@@ -11694,7 +11703,7 @@
   "first_seen": "2026-12-09T18:05:17.571258Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": null
  },
@@ -12087,7 +12096,7 @@
   "first_seen": "2026-12-09T18:05:17.571258Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": null
  },
@@ -12568,7 +12577,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": true,
   "last_material_change": "2026-12-10T15:05:20.491140Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": "critical"
  },
@@ -12783,7 +12792,7 @@
   "first_seen": "2026-12-11T18:05:17.654021Z",
   "kev": false,
   "last_material_change": "2026-12-11T18:05:17.654021Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": "high"
  },
@@ -12837,7 +12846,7 @@
   "first_seen": "2026-12-09T21:05:16.283173Z",
   "kev": true,
   "last_material_change": "2026-12-09T21:05:16.283173Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": null
  },
@@ -13019,7 +13028,7 @@
   "first_seen": "2026-12-09T21:05:16.283173Z",
   "kev": true,
   "last_material_change": "2026-12-09T21:05:16.283173Z",
-  "last_seen": "2026-12-11T20:05:20.504865Z",
+  "last_seen": "2026-12-11T21:05:17.833614Z",
   "patched": [],
   "severity": null
  },
