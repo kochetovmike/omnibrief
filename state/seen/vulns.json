@@ -49,7 +49,7 @@
   "first_seen": "2026-12-10T00:05:15.402471Z",
   "kev": true,
   "last_material_change": "2026-12-10T15:05:20.491140Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": "high"
  },
@@ -132,7 +132,7 @@
   "first_seen": "2026-12-10T21:05:21.505934Z",
   "kev": true,
   "last_material_change": "2026-12-10T21:05:21.505934Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": "high"
  },
@@ -6395,7 +6395,7 @@
   "first_seen": "2026-12-09T18:05:17.571258Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": null
  },
@@ -6886,12 +6886,27 @@
   "severity": "high"
  },
  "CVE-2026-133284": {
-  "aliases": [],
+  "aliases": [
+   "GHSA-qq45-j3hf-6c4j"
+  ],
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
-  "last_material_change": "2026-12-08T19:05:22.993025Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
-  "patched": [],
+  "last_material_change": "2026-12-11T01:05:16.555922Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
+  "patched": [
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-x64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-x64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-x64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-x64@11.0.1"
+  ],
   "severity": "high"
  },
  "CVE-2026-133285": {
@@ -6949,7 +6964,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-11T00:05:15.277925Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [
    "nuget:Microsoft.AspNetCore.App.Runtime.linux-arm64@10.0.16",
    "nuget:Microsoft.AspNetCore.App.Runtime.linux-arm64@11.0.1",
@@ -6980,12 +6995,27 @@
   "severity": "high"
  },
  "CVE-2026-133290": {
-  "aliases": [],
+  "aliases": [
+   "GHSA-h75v-rcgg-854x"
+  ],
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
-  "last_material_change": "2026-12-08T19:05:22.993025Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
-  "patched": [],
+  "last_material_change": "2026-12-11T01:05:16.555922Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
+  "patched": [
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-x64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-x64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-x64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-x64@11.0.1"
+  ],
   "severity": "high"
  },
  "CVE-2026-133292": {
@@ -7424,7 +7454,7 @@
   "first_seen": "2026-12-10T20:05:16.174743Z",
   "kev": false,
   "last_material_change": "2026-12-10T20:05:16.174743Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": "high"
  },
@@ -9300,12 +9330,39 @@
   "severity": "high"
  },
  "CVE-2026-136570": {
-  "aliases": [],
+  "aliases": [
+   "GHSA-mr7c-36pq-2g89"
+  ],
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
-  "last_material_change": "2026-12-08T19:05:22.993025Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
-  "patched": [],
+  "last_material_change": "2026-12-11T01:05:16.555922Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
+  "patched": [
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-arm@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-arm@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-x64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-musl-x64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-x64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.linux-x64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.osx-arm64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.osx-arm64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.osx-x64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.osx-x64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.win-arm64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.win-arm64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.win-x64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.win-x64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.win-x86@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.win-x86@11.0.1",
+   "nuget:System.Text.Json@10.0.16",
+   "nuget:System.Text.Json@11.0.1"
+  ],
   "severity": "high"
  },
  "CVE-2026-136571": {
@@ -9504,7 +9561,7 @@
   "first_seen": "2026-12-10T15:05:20.491140Z",
   "kev": true,
   "last_material_change": "2026-12-10T15:05:20.491140Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": null
  },
@@ -10016,7 +10073,7 @@
   "first_seen": "2026-12-10T23:05:19.152032Z",
   "kev": false,
   "last_material_change": "2026-12-10T23:05:19.152032Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": "critical"
  },
@@ -11142,7 +11199,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": "critical"
  },
@@ -11439,7 +11496,7 @@
   "first_seen": "2026-12-09T18:05:17.571258Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": null
  },
@@ -11823,7 +11880,7 @@
   "first_seen": "2026-12-09T18:05:17.571258Z",
   "kev": true,
   "last_material_change": "2026-12-09T18:05:17.571258Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": null
  },
@@ -12275,7 +12332,7 @@
   "first_seen": "2026-12-10T20:05:16.174743Z",
   "kev": false,
   "last_material_change": "2026-12-10T20:05:16.174743Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": "high"
  },
@@ -12286,7 +12343,7 @@
   "first_seen": "2026-12-10T20:05:16.174743Z",
   "kev": false,
   "last_material_change": "2026-12-10T20:05:16.174743Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": "high"
  },
@@ -12295,7 +12352,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": true,
   "last_material_change": "2026-12-10T15:05:20.491140Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": "critical"
  },
@@ -12472,7 +12529,7 @@
   "first_seen": "2026-12-10T20:05:16.174743Z",
   "kev": false,
   "last_material_change": "2026-12-10T20:05:16.174743Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": "high"
  },
@@ -12483,7 +12540,7 @@
   "first_seen": "2026-12-11T00:05:15.277925Z",
   "kev": false,
   "last_material_change": "2026-12-11T00:05:15.277925Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": "critical"
  },
@@ -12528,7 +12585,7 @@
   "first_seen": "2026-12-09T21:05:16.283173Z",
   "kev": true,
   "last_material_change": "2026-12-09T21:05:16.283173Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": null
  },
@@ -12701,7 +12758,7 @@
   "first_seen": "2026-12-09T21:05:16.283173Z",
   "kev": true,
   "last_material_change": "2026-12-09T21:05:16.283173Z",
-  "last_seen": "2026-12-11T00:05:15.277925Z",
+  "last_seen": "2026-12-11T01:05:16.555922Z",
   "patched": [],
   "severity": null
  },
