@@ -49,7 +49,7 @@
   "first_seen": "2026-12-10T00:05:15.402471Z",
   "kev": true,
   "last_material_change": "2026-12-10T15:05:20.491140Z",
-  "last_seen": "2026-12-12T00:05:16.954878Z",
+  "last_seen": "2026-12-12T01:05:15.178279Z",
   "patched": [],
   "severity": "high"
  },
@@ -132,7 +132,7 @@
   "first_seen": "2026-12-10T21:05:21.505934Z",
   "kev": true,
   "last_material_change": "2026-12-10T21:05:21.505934Z",
-  "last_seen": "2026-12-12T00:05:16.954878Z",
+  "last_seen": "2026-12-12T01:05:15.178279Z",
   "patched": [],
   "severity": "high"
  },
@@ -7483,6 +7483,20 @@
   ],
   "severity": "high"
  },
+ "CVE-2026-133640": {
+  "aliases": [
+   "GHSA-mq7h-p8jq-h3pp"
+  ],
+  "first_seen": "2026-12-12T01:05:15.178279Z",
+  "kev": false,
+  "last_material_change": "2026-12-12T01:05:15.178279Z",
+  "last_seen": "2026-12-12T01:05:15.178279Z",
+  "patched": [
+   "maven:org.apache.struts:struts2-core@6.13.0",
+   "maven:org.apache.struts:struts2-core@7.5.0"
+  ],
+  "severity": "high"
+ },
  "CVE-2026-133641": {
   "aliases": [
    "GHSA-6c5p-fc94-w7q4"
@@ -8239,7 +8253,7 @@
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
   "last_material_change": "2026-12-11T23:05:20.418236Z",
-  "last_seen": "2026-12-12T00:05:16.954878Z",
+  "last_seen": "2026-12-12T01:05:15.178279Z",
   "patched": [
    "nuget:microsoft.native.quic.msquic.openssl@2.5.14",
    "nuget:microsoft.native.quic.msquic.openssl@2.6.5",
@@ -9703,7 +9717,7 @@
   "first_seen": "2026-12-10T15:05:20.491140Z",
   "kev": true,
   "last_material_change": "2026-12-10T15:05:20.491140Z",
-  "last_seen": "2026-12-12T00:05:16.954878Z",
+  "last_seen": "2026-12-12T01:05:15.178279Z",
   "patched": [],
   "severity": null
  },
@@ -10157,12 +10171,19 @@
   "severity": "high"
  },
  "CVE-2026-139922": {
-  "aliases": [],
+  "aliases": [
+   "GHSA-cq3q-3qc2-2cpx"
+  ],
   "first_seen": "2026-12-08T19:05:22.993025Z",
   "kev": false,
-  "last_material_change": "2026-12-08T19:05:22.993025Z",
-  "last_seen": "2026-12-09T00:05:18.758151Z",
-  "patched": [],
+  "last_material_change": "2026-12-12T01:05:15.178279Z",
+  "last_seen": "2026-12-12T01:05:15.178279Z",
+  "patched": [
+   "nuget:microsoft.native.quic.msquic.openssl@2.5.14",
+   "nuget:microsoft.native.quic.msquic.openssl@2.6.5",
+   "nuget:microsoft.native.quic.msquic.schannel@2.5.14",
+   "nuget:microsoft.native.quic.msquic.schannel@2.6.5"
+  ],
   "severity": "high"
  },
  "CVE-2026-139924": {
@@ -10278,7 +10299,7 @@
   "first_seen": "2026-12-11T21:05:17.833614Z",
   "kev": true,
   "last_material_change": "2026-12-11T21:05:17.833614Z",
-  "last_seen": "2026-12-12T00:05:16.954878Z",
+  "last_seen": "2026-12-12T01:05:15.178279Z",
   "patched": [],
   "severity": null
  },
@@ -12584,7 +12605,7 @@
   "first_seen": "2026-12-09T23:05:18.415628Z",
   "kev": true,
   "last_material_change": "2026-12-10T15:05:20.491140Z",
-  "last_seen": "2026-12-12T00:05:16.954878Z",
+  "last_seen": "2026-12-12T01:05:15.178279Z",
   "patched": [],
   "severity": "critical"
  },
@@ -14011,12 +14032,28 @@
   "patched": [],
   "severity": "high"
  },
+ "GHSA-g8h8-gjm6-rcx9": {
+  "aliases": [],
+  "first_seen": "2026-12-12T01:05:15.178279Z",
+  "kev": false,
+  "last_material_change": "2026-12-12T01:05:15.178279Z",
+  "last_seen": "2026-12-12T01:05:15.178279Z",
+  "patched": [
+   "nuget:Microsoft.NETCore.App.Runtime.win-arm64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.win-arm64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.win-x64@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.win-x64@11.0.1",
+   "nuget:Microsoft.NETCore.App.Runtime.win-x86@10.0.16",
+   "nuget:Microsoft.NETCore.App.Runtime.win-x86@11.0.1"
+  ],
+  "severity": "high"
+ },
  "GHSA-xgmw-vgg5-rr4v": {
   "aliases": [],
   "first_seen": "2026-12-11T23:05:20.418236Z",
   "kev": false,
   "last_material_change": "2026-12-11T23:05:20.418236Z",
-  "last_seen": "2026-12-12T00:05:16.954878Z",
+  "last_seen": "2026-12-12T01:05:15.178279Z",
   "patched": [
    "nuget:Microsoft.NETCore.App.Runtime.win-arm64@10.0.16",
    "nuget:Microsoft.NETCore.App.Runtime.win-arm64@11.0.1",
