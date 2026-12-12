@@ -1,6 +1,6 @@
 {
  "held": 0,
- "last_attempt_utc": "2026-12-12T18:05:47.130947+00:00",
+ "last_attempt_utc": "2026-12-12T19:05:46.743612+00:00",
  "migrated_from": "telegram.json",
  "posted_last_run": 0,
  "reason": null,
@@ -508,6 +508,10 @@
   "vulns:brief:2026-12-11T19:00:00+00:00": {
    "message_id": 113,
    "sent_utc": "2026-12-12T07:05:52.676997+00:00"
+  },
+  "vulns:brief:2026-12-12T07:00:00+00:00": {
+   "at_utc": "2026-12-12T19:05:46.743612+00:00",
+   "skipped": "empty"
   }
  },
  "status": "ok"
