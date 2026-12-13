@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u60k",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.7 earthquake — 43 km NNW of Malfa, Italy",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60k",
+  "published": "2026-12-13T13:27:12.235000Z",
+  "updated": "2026-12-13T13:39:26.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 38.9154,
+   "lon": 14.5833,
+   "depth_km": 299.118
+  },
+  "fields": {
+   "magnitude": 4.7,
+   "mag_type": "mb",
+   "place": "43 km NNW of Malfa, Italy",
+   "country": "Italy",
+   "depth_km": 299.118,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "319872a575226571747fbad013cae219d33f7104a0f815f2947059c1c0e8aba6",
+  "status": "new"
+ }
+]
