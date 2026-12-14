@@ -1,0 +1,342 @@
+{
+ "topic": "vulns",
+ "run_id": "20261214T230518Z",
+ "created_utc": "2026-12-14T23:05:18.333261Z",
+ "title": "Vulnerability digest — 15 Dec 2026, 00:05 CET",
+ "summarised": true,
+ "markdown": "- **[CVE-2026-132473](https://nvd.nist.gov/vuln/detail/CVE-2026-132473)**, Apple macOS, A remote attacker may be able to achieve arbitrary code execution due to a path handling issue, which has been fixed in macOS Golden Gate 27.3. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-132473), [Vendor Advisory](https://support.apple.com/en-us/150143)\n- **[CVE-2026-145393](https://nvd.nist.gov/vuln/detail/CVE-2026-145393)**, Apple macOS, A remote user may cause unexpected app termination or arbitrary code execution due to a validation issue, which is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-145393), [Vendor Advisory](https://support.apple.com/en-us/150143), [Vendor Advisory](https://support.apple.com/en-us/150144)\n- **[CVE-2026-113990](https://nvd.nist.gov/vuln/detail/CVE-2026-113990)**, Apple macOS, Processing a maliciously crafted file may lead to arbitrary code execution due to an access restrictions issue, fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-113990), [Vendor Advisory](https://support.apple.com/en-us/150143), [Vendor Advisory](https://support.apple.com/en-us/150144)\n- **[CVE-2026-113992](https://nvd.nist.gov/vuln/detail/CVE-2026-113992)**, Apple macOS, Processing a maliciously crafted file may lead to arbitrary javascript code execution via an injection issue, fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-113992), [Vendor Advisory](https://support.apple.com/en-us/150143), [Vendor Advisory](https://support.apple.com/en-us/150144)\n- **[CVE-2026-132436](https://nvd.nist.gov/vuln/detail/CVE-2026-132436)**, Apple iOS and iPadOS, Apple macOS, Apple visionOS, Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution because of an out-of-bounds write, fixed in iOS/iPadOS 26.7.4 and 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, and visionOS 27.3. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-132436), [Vendor Advisory](https://support.apple.com/en-us/150141), [Vendor Advisory](https://support.apple.com/en-us/150142)\n- **[CVE-2026-132409](https://nvd.nist.gov/vuln/detail/CVE-2026-132409)**, Apple HomeView Software, Apple iOS and iPadOS, Apple macOS, Apple tvOS, Apple visionOS, An app may be able to gain root privileges due to a use-after-free issue, fixed in HomeView Software 27.3, iOS/iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, and watchOS 27.3. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-132409), [Vendor Advisory](https://support.apple.com/en-us/150141), [Vendor Advisory](https://support.apple.com/en-us/150143)\n- **[CVE-2026-112580](https://nvd.nist.gov/vuln/detail/CVE-2026-112580)**, Apple macOS, A remote attacker may be able to cause a denial-of-service due to an input validation issue, fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-112580), [Vendor Advisory](https://support.apple.com/en-us/150143), [Vendor Advisory](https://support.apple.com/en-us/150144)\n- **[CVE-2026-132471](https://nvd.nist.gov/vuln/detail/CVE-2026-132471)**, Apple iOS and iPadOS, Apple macOS, A remote attacker may be able to cause a denial-of-service via an input validation issue, fixed in iOS/iPadOS 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-132471), [Vendor Advisory](https://support.apple.com/en-us/150141), [Vendor Advisory](https://support.apple.com/en-us/150144)\n- **[CVE-2026-132551](https://nvd.nist.gov/vuln/detail/CVE-2026-132551)**, Apple iOS and iPadOS, Apple macOS, Apple visionOS, A remote attacker may be able to cause a denial-of-service through a memory corruption issue, fixed across multiple versions including iOS/iPadOS 26.7.4 and 27.3, macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4, and visionOS 27.3. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-132551), [Vendor Advisory](https://support.apple.com/en-us/150141), [Vendor Advisory](https://support.apple.com/en-us/150142)\n- **[CVE-2026-132552](https://nvd.nist.gov/vuln/detail/CVE-2026-132552)**, Apple HomeView Software, Apple iOS and iPadOS, Apple macOS, Apple tvOS, Apple visionOS, A remote attacker may be able to cause a denial-of-service due to an out-of-bounds write, fixed in HomeView 27.3, iOS/iPadOS 26.7.4 and 27.3, macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, and watchOS 27.3. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-132552), [Vendor Advisory](https://support.apple.com/en-us/150141), [Vendor Advisory](https://support.apple.com/en-us/150142)\n- **[CVE-2026-145396](https://nvd.nist.gov/vuln/detail/CVE-2026-145396)**, Apple HomeView Software, Apple iOS and iPadOS, Apple macOS, Apple tvOS, Apple visionOS, An attacker with existing kernel code execution may bypass kernel memory protections via an integer overflow, fixed in HomeView 27.3, iOS/iPadOS 26.7.4 and 27.3, macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, and watchOS 27.3. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-145396), [Vendor Advisory](https://support.apple.com/en-us/150141), [Vendor Advisory](https://support.apple.com/en-us/150142)\n- **[CVE-2026-145402](https://nvd.nist.gov/vuln/detail/CVE-2026-145402)**, Apple HomeView Software, Apple iOS and iPadOS, Apple macOS, Apple tvOS, Apple visionOS, An attacker with existing kernel code execution may bypass kernel memory protections due to a memory corruption issue, fixed across corresponding updates for HomeView, iOS/iPadOS, macOS, tvOS, visionOS, and watchOS version 27.3. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-145402), [Vendor Advisory](https://support.apple.com/en-us/150141), [Vendor Advisory](https://support.apple.com/en-us/150142)\n- **[CVE-2026-112579](https://nvd.nist.gov/vuln/detail/CVE-2026-112579)**, Apple macOS, Adding a malicious printer on the local network may lead to arbitrary code execution via an injection issue, fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-112579), [Vendor Advisory](https://support.apple.com/en-us/150143), [Vendor Advisory](https://support.apple.com/en-us/150144)\n- **[CVE-2026-132543](https://nvd.nist.gov/vuln/detail/CVE-2026-132543)**, Apple macOS, Unpacking a maliciously crafted archive may lead to unexpected app termination or arbitrary code execution due to an access issue, fixed in macOS Golden Gate 27.3. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-132543), [Vendor Advisory](https://support.apple.com/en-us/150143)\n- **[CVE-2026-132544](https://nvd.nist.gov/vuln/detail/CVE-2026-132544)**, Apple macOS, Unpacking a maliciously crafted archive may lead to unexpected app termination or arbitrary code execution via an access issue, fixed in macOS Golden Gate 27.3. [NVD Link](https://nvd.nist.gov/vuln/detail/CVE-2026-132544), [Vendor Advisory](https://support.apple.com/en-us/150143)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132473\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple macOS, A remote attacker may be able to achieve arbitrary code execution due to a path handling issue, which has been fixed in macOS Golden Gate 27.3. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132473\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150143\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-145393\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple macOS, A remote user may cause unexpected app termination or arbitrary code execution due to a validation issue, which is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-145393\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150143\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150144\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-113990\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple macOS, Processing a maliciously crafted file may lead to arbitrary code execution due to an access restrictions issue, fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-113990\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150143\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150144\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-113992\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple macOS, Processing a maliciously crafted file may lead to arbitrary javascript code execution via an injection issue, fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-113992\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150143\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150144\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132436\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple iOS and iPadOS, Apple macOS, Apple visionOS, Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution because of an out-of-bounds write, fixed in iOS/iPadOS 26.7.4 and 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, and visionOS 27.3. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132436\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150141\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150142\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132409\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple HomeView Software, Apple iOS and iPadOS, Apple macOS, Apple tvOS, Apple visionOS, An app may be able to gain root privileges due to a use-after-free issue, fixed in HomeView Software 27.3, iOS/iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, and watchOS 27.3. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132409\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150141\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150143\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-112580\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple macOS, A remote attacker may be able to cause a denial-of-service due to an input validation issue, fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-112580\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150143\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150144\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132471\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple iOS and iPadOS, Apple macOS, A remote attacker may be able to cause a denial-of-service via an input validation issue, fixed in iOS/iPadOS 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132471\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150141\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150144\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132551\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple iOS and iPadOS, Apple macOS, Apple visionOS, A remote attacker may be able to cause a denial-of-service through a memory corruption issue, fixed across multiple versions including iOS/iPadOS 26.7.4 and 27.3, macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4, and visionOS 27.3. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132551\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150141\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150142\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132552\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple HomeView Software, Apple iOS and iPadOS, Apple macOS, Apple tvOS, Apple visionOS, A remote attacker may be able to cause a denial-of-service due to an out-of-bounds write, fixed in HomeView 27.3, iOS/iPadOS 26.7.4 and 27.3, macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, and watchOS 27.3. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132552\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150141\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150142\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-145396\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple HomeView Software, Apple iOS and iPadOS, Apple macOS, Apple tvOS, Apple visionOS, An attacker with existing kernel code execution may bypass kernel memory protections via an integer overflow, fixed in HomeView 27.3, iOS/iPadOS 26.7.4 and 27.3, macOS Golden Gate 27.3, Sequoia 15.8.4, Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, and watchOS 27.3. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-145396\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150141\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150142\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-145402\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple HomeView Software, Apple iOS and iPadOS, Apple macOS, Apple tvOS, Apple visionOS, An attacker with existing kernel code execution may bypass kernel memory protections due to a memory corruption issue, fixed across corresponding updates for HomeView, iOS/iPadOS, macOS, tvOS, visionOS, and watchOS version 27.3. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-145402\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150141\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150142\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-112579\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple macOS, Adding a malicious printer on the local network may lead to arbitrary code execution via an injection issue, fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, and macOS Tahoe 26.7.4. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-112579\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150143\" rel=\"noopener noreferrer nofollow\">support.apple.com</a>, <a href=\"https://support.apple.com/en-us/150144\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132543\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple macOS, Unpacking a maliciously crafted archive may lead to unexpected app termination or arbitrary code execution due to an access issue, fixed in macOS Golden Gate 27.3. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132543\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150143\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n<li><strong><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132544\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></strong>, Apple macOS, Unpacking a maliciously crafted archive may lead to unexpected app termination or arbitrary code execution via an access issue, fixed in macOS Golden Gate 27.3. <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132544\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://support.apple.com/en-us/150143\" rel=\"noopener noreferrer nofollow\">support.apple.com</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-132473",
+   "aliases": [],
+   "title": "A path handling issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3. A remote at…",
+   "product": "Apple macOS",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132473",
+    "https://support.apple.com/en-us/150143"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:33.180000Z",
+   "kev_date_added": null,
+   "match_text": "A path handling issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3. A remote attacker may be able to cause arbitrary code execution.\nApple macOS",
+   "core_text": "Apple macOS"
+  },
+  {
+   "id": "CVE-2026-145393",
+   "aliases": [],
+   "title": "A validation issue was addressed with improved input sanitization. This issue is fixed in macOS Golden Gate 27.3, macOS …",
+   "product": "Apple macOS",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145393",
+    "https://support.apple.com/en-us/150143",
+    "https://support.apple.com/en-us/150144"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:53.537000Z",
+   "kev_date_added": null,
+   "match_text": "A validation issue was addressed with improved input sanitization. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A remote user may cause an unexpected app termination or arbitrary code execution.\nApple macOS",
+   "core_text": "Apple macOS"
+  },
+  {
+   "id": "CVE-2026-113990",
+   "aliases": [],
+   "title": "This issue was addressed with improved access restrictions. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia…",
+   "product": "Apple macOS",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-113990",
+    "https://support.apple.com/en-us/150143",
+    "https://support.apple.com/en-us/150144"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:12.370000Z",
+   "kev_date_added": null,
+   "match_text": "This issue was addressed with improved access restrictions. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted file may lead to arbitrary code execution.\nApple macOS",
+   "core_text": "Apple macOS"
+  },
+  {
+   "id": "CVE-2026-113992",
+   "aliases": [],
+   "title": "An injection issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia …",
+   "product": "Apple macOS",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-113992",
+    "https://support.apple.com/en-us/150143",
+    "https://support.apple.com/en-us/150144"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:12.537000Z",
+   "kev_date_added": null,
+   "match_text": "An injection issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted file may lead to arbitrary javascript code execution.\nApple macOS",
+   "core_text": "Apple macOS"
+  },
+  {
+   "id": "CVE-2026-132436",
+   "aliases": [],
+   "title": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 2…",
+   "product": "Apple iOS and iPadOS",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132436",
+    "https://support.apple.com/en-us/150141",
+    "https://support.apple.com/en-us/150142"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:29.810000Z",
+   "kev_date_added": null,
+   "match_text": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution.\nApple iOS and iPadOS\nApple macOS\nApple visionOS",
+   "core_text": "Apple iOS and iPadOS\nApple macOS\nApple visionOS"
+  },
+  {
+   "id": "CVE-2026-132409",
+   "aliases": [],
+   "title": "A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 2…",
+   "product": "Apple HomeView Software",
+   "severity": "high",
+   "cvss": 7.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132409",
+    "https://support.apple.com/en-us/150141",
+    "https://support.apple.com/en-us/150143"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:27.650000Z",
+   "kev_date_added": null,
+   "match_text": "A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to gain root privileges.\nApple HomeView Software\nApple iOS and iPadOS\nApple macOS\nApple tvOS\nApple visionOS\nApple watchOS",
+   "core_text": "Apple HomeView Software\nApple iOS and iPadOS\nApple macOS\nApple tvOS\nApple visionOS\nApple watchOS"
+  },
+  {
+   "id": "CVE-2026-112580",
+   "aliases": [],
+   "title": "A denial-of-service issue was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, m…",
+   "product": "Apple macOS",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-112580",
+    "https://support.apple.com/en-us/150143",
+    "https://support.apple.com/en-us/150144"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:02.473000Z",
+   "kev_date_added": null,
+   "match_text": "A denial-of-service issue was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A remote attacker may be able to cause a denial-of-service.\nApple macOS",
+   "core_text": "Apple macOS"
+  },
+  {
+   "id": "CVE-2026-132471",
+   "aliases": [],
+   "title": "A denial-of-service issue was addressed with improved input validation. This issue is fixed in iOS 27.3 and iPadOS 27.3,…",
+   "product": "Apple iOS and iPadOS",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132471",
+    "https://support.apple.com/en-us/150141",
+    "https://support.apple.com/en-us/150144"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:33.003000Z",
+   "kev_date_added": null,
+   "match_text": "A denial-of-service issue was addressed with improved input validation. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A remote attacker may be able to cause a denial-of-service.\nApple iOS and iPadOS\nApple macOS",
+   "core_text": "Apple iOS and iPadOS\nApple macOS"
+  },
+  {
+   "id": "CVE-2026-132551",
+   "aliases": [],
+   "title": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 26.7.4 and iPadOS 26.7…",
+   "product": "Apple iOS and iPadOS",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132551",
+    "https://support.apple.com/en-us/150141",
+    "https://support.apple.com/en-us/150142"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:38.830000Z",
+   "kev_date_added": null,
+   "match_text": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. A remote attacker may be able to cause a denial-of-service.\nApple iOS and iPadOS\nApple macOS\nApple visionOS",
+   "core_text": "Apple iOS and iPadOS\nApple macOS\nApple visionOS"
+  },
+  {
+   "id": "CVE-2026-132552",
+   "aliases": [],
+   "title": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Versi…",
+   "product": "Apple HomeView Software",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132552",
+    "https://support.apple.com/en-us/150141",
+    "https://support.apple.com/en-us/150142"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:38.993000Z",
+   "kev_date_added": null,
+   "match_text": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. A remote attacker may be able to cause a denial-of-service.\nApple HomeView Software\nApple iOS and iPadOS\nApple macOS\nApple tvOS\nApple visionOS\nApple watchOS",
+   "core_text": "Apple HomeView Software\nApple iOS and iPadOS\nApple macOS\nApple tvOS\nApple visionOS\nApple watchOS"
+  },
+  {
+   "id": "CVE-2026-145396",
+   "aliases": [],
+   "title": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3,…",
+   "product": "Apple HomeView Software",
+   "severity": "high",
+   "cvss": 7.4,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145396",
+    "https://support.apple.com/en-us/150141",
+    "https://support.apple.com/en-us/150142"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:53.703000Z",
+   "kev_date_added": null,
+   "match_text": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections.\nApple HomeView Software\nApple iOS and iPadOS\nApple macOS\nApple tvOS\nApple visionOS\nApple watchOS",
+   "core_text": "Apple HomeView Software\nApple iOS and iPadOS\nApple macOS\nApple tvOS\nApple visionOS\nApple watchOS"
+  },
+  {
+   "id": "CVE-2026-145402",
+   "aliases": [],
+   "title": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version …",
+   "product": "Apple HomeView Software",
+   "severity": "high",
+   "cvss": 7.4,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145402",
+    "https://support.apple.com/en-us/150141",
+    "https://support.apple.com/en-us/150142"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:54.410000Z",
+   "kev_date_added": null,
+   "match_text": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections.\nApple HomeView Software\nApple iOS and iPadOS\nApple macOS\nApple tvOS\nApple visionOS\nApple watchOS",
+   "core_text": "Apple HomeView Software\nApple iOS and iPadOS\nApple macOS\nApple tvOS\nApple visionOS\nApple watchOS"
+  },
+  {
+   "id": "CVE-2026-112579",
+   "aliases": [],
+   "title": "An injection issue was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Se…",
+   "product": "Apple macOS",
+   "severity": "high",
+   "cvss": 7.3,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-112579",
+    "https://support.apple.com/en-us/150143",
+    "https://support.apple.com/en-us/150144"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:02.303000Z",
+   "kev_date_added": null,
+   "match_text": "An injection issue was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Adding a malicious printer on the local network may lead to arbitrary code execution.\nApple macOS",
+   "core_text": "Apple macOS"
+  },
+  {
+   "id": "CVE-2026-132543",
+   "aliases": [],
+   "title": "An access issue was addressed with additional sandbox restrictions. This issue is fixed in macOS Golden Gate 27.3. Unpac…",
+   "product": "Apple macOS",
+   "severity": "high",
+   "cvss": 7.3,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132543",
+    "https://support.apple.com/en-us/150143"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:37.997000Z",
+   "kev_date_added": null,
+   "match_text": "An access issue was addressed with additional sandbox restrictions. This issue is fixed in macOS Golden Gate 27.3. Unpacking a maliciously crafted archive may lead to unexpected app termination or arbitrary code execution.\nApple macOS",
+   "core_text": "Apple macOS"
+  },
+  {
+   "id": "CVE-2026-132544",
+   "aliases": [],
+   "title": "An access issue was addressed with additional sandbox restrictions. This issue is fixed in macOS Golden Gate 27.3. Unpac…",
+   "product": "Apple macOS",
+   "severity": "high",
+   "cvss": 7.3,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132544",
+    "https://support.apple.com/en-us/150143"
+   ],
+   "summarised": true,
+   "published": "2026-12-14T22:18:38.193000Z",
+   "kev_date_added": null,
+   "match_text": "An access issue was addressed with additional sandbox restrictions. This issue is fixed in macOS Golden Gate 27.3. Unpacking a maliciously crafted archive may lead to unexpected app termination or arbitrary code execution.\nApple macOS",
+   "core_text": "Apple macOS"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
