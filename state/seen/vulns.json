@@ -8307,6 +8307,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-135412": {
+  "aliases": [],
+  "first_seen": "2026-12-14T15:05:18.059472Z",
+  "kev": false,
+  "last_material_change": "2026-12-14T15:05:18.059472Z",
+  "last_seen": "2026-12-14T15:05:18.059472Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-135446": {
   "aliases": [],
   "first_seen": "2026-11-23T19:05:14.309219Z",
