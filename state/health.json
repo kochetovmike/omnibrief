@@ -1,12 +1,12 @@
 {
  "degraded_sources": [],
- "included": 1,
- "last_run_utc": "2026-12-14T16:05:19.926513+00:00",
- "last_success_utc": "2026-12-14T16:05:19.926513+00:00",
+ "included": 0,
+ "last_run_utc": "2026-12-14T17:05:18.467340+00:00",
+ "last_success_utc": "2026-12-14T17:05:18.467340+00:00",
  "llm": {
-  "vulns": "ok"
+  "vulns": "skipped"
  },
- "new_records": 202,
+ "new_records": 206,
  "publishers": {
   "atom": "ok",
   "telegram": "ok"
