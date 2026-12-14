@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u631",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.1 earthquake — 2 km WNW of San Cosmo Albanese, Italy",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u631",
+  "published": "2026-12-14T04:35:20.374000Z",
+  "updated": "2026-12-14T04:49:29.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 39.5949,
+   "lon": 16.3928,
+   "depth_km": 21.974
+  },
+  "fields": {
+   "magnitude": 4.1,
+   "mag_type": "mwr",
+   "place": "2 km WNW of San Cosmo Albanese, Italy",
+   "country": "Italy",
+   "depth_km": 21.974,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "2c885a287390f3228d4c25c2bace245aaabe776c1ee457a3c9c8dbba0ad76820",
+  "status": "new"
+ }
+]
