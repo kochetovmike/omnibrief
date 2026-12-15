@@ -1,0 +1,191 @@
+{
+ "topic": "vulns",
+ "run_id": "20261215T080519Z",
+ "created_utc": "2026-12-15T08:05:19.307965Z",
+ "title": "Vulnerability digest — 15 Dec 2026, 09:05 CET",
+ "summarised": true,
+ "markdown": "* **CVE-2026-120523**, n/a UserPro - Community and User Profile WordPress Plugin, This plugin is vulnerable to unauthenticated privilege escalation via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action due to insufficient allow-list validation. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-120523](https://nvd.nist.gov/vuln/detail/CVE-2026-120523), [https://codecanyon.net/item/userpro-user-profiles-with-social-login/5958681](https://codecanyon.net/item/userpro-user-profiles-with-social-login/5958681), [https://www.wordfence.com/threat-intel/vulnerabilities/id/5be96c08-7fbe-41a6-bb4d-83e0a60912db?source=cve](https://www.wordfence.com/threat-intel/vulnerabilities/id/5be96c08-7fbe-41a6-bb4d-83e0a60912db?source=cve)\n* **CVE-2025-12179**, THEMELOGI Roneous - Creative Multi-Purpose WordPress Theme, This theme is vulnerable to local file inclusion via the 'style' parameter, allowing unauthenticated attackers to execute arbitrary PHP files on Windows environments or where a 'layout-' directory can be created. Links: [https://nvd.nist.gov/vuln/detail/CVE-2025-12179](https://nvd.nist.gov/vuln/detail/CVE-2025-12179), [https://drive.google.com/file/d/1aZ4ypYmAv1UQCs8-SJnzoiWIf9G0WdnS/view?usp=sharing](https://drive.google.com/file/d/1aZ4ypYmAv1UQCs8-SJnzoiWIf9G0WdnS/view?usp=sharing), [https://themeforest.net/item/roneous-creative-multipurpose-wordpress-theme/16202433](https://themeforest.net/item/roneous-creative-multipurpose-wordpress-theme/16202433)\n* **CVE-2026-142461**, sunshinephotocart Sunshine Photo Cart – Client Photo Gallery & Photo Proofing for Photographers, This plugin is vulnerable to an authorization bypass allowing unauthenticated attackers to read the full content of private posts and pages via the REST endpoint due to improper capability verification. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-142461](https://nvd.nist.gov/vuln/detail/CVE-2026-142461), [https://plugins.trac.wordpress.org/browser/sunshine-photo-cart/tags/3.8.3/includes/functions/misc.php#L653](https://plugins.trac.wordpress.org/browser/sunshine-photo-cart/tags/3.8.3/includes/functions/misc.php#L653), [https://plugins.trac.wordpress.org/browser/sunshine-photo-cart/tags/3.8.3/includes/functions/misc.php#L659](https://plugins.trac.wordpress.org/browser/sunshine-photo-cart/tags/3.8.3/includes/functions/misc.php#L659)\n* **CVE-2026-118058**, techlabpro1 Testimonial – Testimonial Slider and Showcase Plugin, This plugin is vulnerable to stored DOM-based cross-site scripting via the 'tss_testimonial' parameter due to insufficient sanitization and escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-118058](https://nvd.nist.gov/vuln/detail/CVE-2026-118058), [https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.2/assets/js/wptestimonial.js#L14](https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.2/assets/js/wptestimonial.js#L14), [https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.2/lib/classes/TSSFrontEndSubmission.php#L129](https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.2/lib/classes/TSSFrontEndSubmission.php#L129)\n* **CVE-2026-125002**, simplystatic Simply Static – The Static Site Generator, This plugin is vulnerable to stored cross-site scripting via the 'comment' parameter due to insufficient input sanitization and output escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-125002](https://nvd.nist.gov/vuln/detail/CVE-2026-125002), [https://plugins.trac.wordpress.org/browser/simply-static/tags/3.8.22/src/class-ss-url-extractor.php#L1908](https://plugins.trac.wordpress.org/browser/simply-static/tags/3.8.22/src/class-ss-url-extractor.php#L1908), [https://plugins.trac.wordpress.org/browser/simply-static/tags/3.8.22/src/class-ss-url-extractor.php#L2247](https://plugins.trac.wordpress.org/browser/simply-static/tags/3.8.22/src/class-ss-url-extractor.php#L2247)\n* **CVE-2026-135662**, coffee2code wpuntexturize, This plugin is vulnerable to stored cross-site scripting via the 'comment' parameter due to insufficient input sanitization and output escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-135662](https://nvd.nist.gov/vuln/detail/CVE-2026-135662), [https://plugins.trac.wordpress.org/browser/wpuntexturize/tags/2.3/wpuntexturize.php#L214](https://plugins.trac.wordpress.org/browser/wpuntexturize/tags/2.3/wpuntexturize.php#L214), [https://plugins.trac.wordpress.org/browser/wpuntexturize/tags/2.3/wpuntexturize.php#L286](https://plugins.trac.wordpress.org/browser/wpuntexturize/tags/2.3/wpuntexturize.php#L286)\n* **CVE-2026-136532**, quadlayers Checkout Field Manager (Checkout Manager) for WooCommerce, This plugin is vulnerable to stored cross-site scripting via custom shipping field parameters due to insufficient input sanitization and output escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-136532](https://nvd.nist.gov/vuln/detail/CVE-2026-136532), [https://plugins.trac.wordpress.org/browser/woocommerce-checkout-manager/tags/7.9.9/lib/controller/class-field-shipping.php#L104](https://plugins.trac.wordpress.org/browser/woocommerce-checkout-manager/tags/7.9.9/lib/controller/class-field-shipping.php#L104), [https://plugins.trac.wordpress.org/browser/woocommerce-checkout-manager/tags/7.9.9/lib/controller/class-field-shipping.php#L108](https://plugins.trac.wordpress.org/browser/woocommerce-checkout-manager/tags/7.9.9/lib/controller/class-field-shipping.php#L108)\n* **CVE-2026-137121**, techlabpro1 Testimonial – Testimonial Slider and Showcase Plugin, This plugin is vulnerable to stored cross-site scripting via the 'tss_testimonial' parameter due to insufficient input sanitization and output escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-137121](https://nvd.nist.gov/vuln/detail/CVE-2026-137121), [https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.3/assets/js/wptestimonial.js#L1049](https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.3/assets/js/wptestimonial.js#L1049), [https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.3/assets/js/wptestimonial.js#L794](https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.3/assets/js/wptestimonial.js#L794)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-120523</strong>, n/a UserPro - Community and User Profile WordPress Plugin, This plugin is vulnerable to unauthenticated privilege escalation via the <code>form_role</code> parameter of the <code>wp_ajax_nopriv_userpro_fbconnect</code> AJAX action due to insufficient allow-list validation. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-120523\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://codecanyon.net/item/userpro-user-profiles-with-social-login/5958681\" rel=\"noopener noreferrer nofollow\">codecanyon.net</a>, <a href=\"https://www.wordfence.com/threat-intel/vulnerabilities/id/5be96c08-7fbe-41a6-bb4d-83e0a60912db?source=cve\" rel=\"noopener noreferrer nofollow\">www.wordfence.com</a></li>\n<li><strong>CVE-2025-12179</strong>, THEMELOGI Roneous - Creative Multi-Purpose WordPress Theme, This theme is vulnerable to local file inclusion via the 'style' parameter, allowing unauthenticated attackers to execute arbitrary PHP files on Windows environments or where a 'layout-' directory can be created. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2025-12179\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://drive.google.com/file/d/1aZ4ypYmAv1UQCs8-SJnzoiWIf9G0WdnS/view?usp=sharing\" rel=\"noopener noreferrer nofollow\">drive.google.com</a>, <a href=\"https://themeforest.net/item/roneous-creative-multipurpose-wordpress-theme/16202433\" rel=\"noopener noreferrer nofollow\">themeforest.net</a></li>\n<li><strong>CVE-2026-142461</strong>, sunshinephotocart Sunshine Photo Cart – Client Photo Gallery &amp; Photo Proofing for Photographers, This plugin is vulnerable to an authorization bypass allowing unauthenticated attackers to read the full content of private posts and pages via the REST endpoint due to improper capability verification. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142461\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/sunshine-photo-cart/tags/3.8.3/includes/functions/misc.php#L653\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/sunshine-photo-cart/tags/3.8.3/includes/functions/misc.php#L659\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-118058</strong>, techlabpro1 Testimonial – Testimonial Slider and Showcase Plugin, This plugin is vulnerable to stored DOM-based cross-site scripting via the 'tss_testimonial' parameter due to insufficient sanitization and escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-118058\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.2/assets/js/wptestimonial.js#L14\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.2/lib/classes/TSSFrontEndSubmission.php#L129\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-125002</strong>, simplystatic Simply Static – The Static Site Generator, This plugin is vulnerable to stored cross-site scripting via the 'comment' parameter due to insufficient input sanitization and output escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-125002\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/simply-static/tags/3.8.22/src/class-ss-url-extractor.php#L1908\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/simply-static/tags/3.8.22/src/class-ss-url-extractor.php#L2247\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-135662</strong>, coffee2code wpuntexturize, This plugin is vulnerable to stored cross-site scripting via the 'comment' parameter due to insufficient input sanitization and output escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-135662\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wpuntexturize/tags/2.3/wpuntexturize.php#L214\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/wpuntexturize/tags/2.3/wpuntexturize.php#L286\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136532</strong>, quadlayers Checkout Field Manager (Checkout Manager) for WooCommerce, This plugin is vulnerable to stored cross-site scripting via custom shipping field parameters due to insufficient input sanitization and output escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136532\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/woocommerce-checkout-manager/tags/7.9.9/lib/controller/class-field-shipping.php#L104\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/woocommerce-checkout-manager/tags/7.9.9/lib/controller/class-field-shipping.php#L108\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-137121</strong>, techlabpro1 Testimonial – Testimonial Slider and Showcase Plugin, This plugin is vulnerable to stored cross-site scripting via the 'tss_testimonial' parameter due to insufficient input sanitization and output escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-137121\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.3/assets/js/wptestimonial.js#L1049\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.3/assets/js/wptestimonial.js#L794\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-120523",
+   "aliases": [],
+   "title": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in …",
+   "product": "n/a UserPro - Community and User Profile WordPress Plugin",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-120523",
+    "https://codecanyon.net/item/userpro-user-profiles-with-social-login/5958681",
+    "https://www.wordfence.com/threat-intel/vulnerabilities/id/5be96c08-7fbe-41a6-bb4d-83e0a60912db?source=cve"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T07:17:51.193000Z",
+   "kev_date_added": null,
+   "match_text": "The UserPro - Community and User Profile WordPress Plugin plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 5.1.17 via the `form_role` parameter of the `wp_ajax_nopriv_userpro_fbconnect` AJAX action. This is due to missing allow-list validation of the attacker-supplied `form_role` value in the `default_role()` function, where the only restriction is a single case-sensitive exact-match deny of the literal string `administrator`, allowing all other values — including capability-shaped strings — to be forwarded verbatim to `WP_User::set_role()`. This makes it possible for unauthenticated attackers to register a new WordPress account granted an arbitrary capability such as `create_users`, then leverage that capability via the WordPress REST API to create a full administrator account. The Facebook Connect fresh-user registration branch passes the raw `$_POST` array directly to `new_user()` without invoking the configured allow-list check, and the publicly emitted `user_pro_nonce` nonce provides no meaningful authentication barrier, making this exploitable by any attacker in possession of a valid Facebook Graph access token.\nn/a UserPro - Community and User Profile WordPress Plugin",
+   "core_text": "n/a UserPro - Community and User Profile WordPress Plugin"
+  },
+  {
+   "id": "CVE-2025-12179",
+   "aliases": [],
+   "title": "The Roneous - Creative Multi-Purpose WordPress Theme theme for WordPress is vulnerable to Local File Inclusion in all ve…",
+   "product": "THEMELOGI Roneous - Creative Multi-Purpose WordPress Theme",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2025-12179",
+    "https://drive.google.com/file/d/1aZ4ypYmAv1UQCs8-SJnzoiWIf9G0WdnS/view?usp=sharing",
+    "https://themeforest.net/item/roneous-creative-multipurpose-wordpress-theme/16202433"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T07:17:49.250000Z",
+   "kev_date_added": null,
+   "match_text": "The Roneous - Creative Multi-Purpose WordPress Theme theme for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 2.1.5 via the 'style' parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included. This can only be exploited in Windows environments or where the attacker can create a 'layout-' directory.\nTHEMELOGI Roneous - Creative Multi-Purpose WordPress Theme",
+   "core_text": "THEMELOGI Roneous - Creative Multi-Purpose WordPress Theme"
+  },
+  {
+   "id": "CVE-2026-142461",
+   "aliases": [],
+   "title": "The Sunshine Photo Cart – Client Photo Gallery & Photo Proofing for Photographers plugin for WordPress is vulnerable to …",
+   "product": "sunshinephotocart Sunshine Photo Cart – Client Photo Gallery & Photo Proofing for Photographers",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142461",
+    "https://plugins.trac.wordpress.org/browser/sunshine-photo-cart/tags/3.8.3/includes/functions/misc.php#L653",
+    "https://plugins.trac.wordpress.org/browser/sunshine-photo-cart/tags/3.8.3/includes/functions/misc.php#L659"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T07:17:53.663000Z",
+   "kev_date_added": null,
+   "match_text": "The Sunshine Photo Cart – Client Photo Gallery & Photo Proofing for Photographers plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 3.8.3. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to read the full content of every private post and page on the site by exploiting the unscoped read_private_posts capability grant via the /wp/v2/posts REST endpoint. The exploit requires brute-forcing sequential attachment IDs via the comment_post_ID parameter until one whose parent is a private sunshine-gallery is found, but this requires no prior authentication or knowledge of internal IDs.\nsunshinephotocart Sunshine Photo Cart – Client Photo Gallery & Photo Proofing for Photographers",
+   "core_text": "sunshinephotocart Sunshine Photo Cart – Client Photo Gallery & Photo Proofing for Photographers"
+  },
+  {
+   "id": "CVE-2026-118058",
+   "aliases": [],
+   "title": "The Testimonial – Testimonial Slider and Showcase Plugin plugin for WordPress is vulnerable to Stored DOM-Based Cross-Si…",
+   "product": "techlabpro1 Testimonial – Testimonial Slider and Showcase Plugin",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-118058",
+    "https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.2/assets/js/wptestimonial.js#L14",
+    "https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.2/lib/classes/TSSFrontEndSubmission.php#L129"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T07:17:50.937000Z",
+   "kev_date_added": null,
+   "match_text": "The Testimonial – Testimonial Slider and Showcase Plugin plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'tss_testimonial' parameter in all versions up to, and including, 3.0.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The plugin emits the required nonce on every page carrying the submission or grid shortcode, enabling unauthenticated attackers to retrieve it without any prior authentication; the stored payload is triggered via a delegated mouseover handler that reads the attacker-controlled data-filter-counter attribute and appends it as raw HTML, and fires once an administrator approves the pending testimonial post.\ntechlabpro1 Testimonial – Testimonial Slider and Showcase Plugin",
+   "core_text": "techlabpro1 Testimonial – Testimonial Slider and Showcase Plugin"
+  },
+  {
+   "id": "CVE-2026-125002",
+   "aliases": [],
+   "title": "The Simply Static – The Static Site Generator plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the …",
+   "product": "simplystatic Simply Static – The Static Site Generator",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125002",
+    "https://plugins.trac.wordpress.org/browser/simply-static/tags/3.8.22/src/class-ss-url-extractor.php#L1908",
+    "https://plugins.trac.wordpress.org/browser/simply-static/tags/3.8.22/src/class-ss-url-extractor.php#L2247"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T07:17:51.453000Z",
+   "kev_date_added": null,
+   "match_text": "The Simply Static – The Static Site Generator plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 3.9.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires an administrator to approve the attacker's initial comment (the payload reads as benign text in the WordPress moderation UI because the markup is hidden inside an HTML comment) and subsequently trigger a Simply Static export, which is the plugin's routine workflow.\nsimplystatic Simply Static – The Static Site Generator",
+   "core_text": "simplystatic Simply Static – The Static Site Generator"
+  },
+  {
+   "id": "CVE-2026-135662",
+   "aliases": [],
+   "title": "The wpuntexturize plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all v…",
+   "product": "coffee2code wpuntexturize",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-135662",
+    "https://plugins.trac.wordpress.org/browser/wpuntexturize/tags/2.3/wpuntexturize.php#L214",
+    "https://plugins.trac.wordpress.org/browser/wpuntexturize/tags/2.3/wpuntexturize.php#L286"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T07:17:52.167000Z",
+   "kev_date_added": null,
+   "match_text": "The wpuntexturize plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit is enabled by the plugin's default replacement map converting the &#8221; quote entity to a literal double-quote character, which — after WordPress core's make_clickable() has already wrapped a commenter-supplied URL in an &lt;a href=\"...\"&gt; tag — breaks out of the href attribute value and allows attacker-controlled text to be reparsed as new HTML attributes, including event handlers.\ncoffee2code wpuntexturize",
+   "core_text": "coffee2code wpuntexturize"
+  },
+  {
+   "id": "CVE-2026-136532",
+   "aliases": [],
+   "title": "The Checkout Field Manager (Checkout Manager) for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Sc…",
+   "product": "quadlayers Checkout Field Manager (Checkout Manager) for WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136532",
+    "https://plugins.trac.wordpress.org/browser/woocommerce-checkout-manager/tags/7.9.9/lib/controller/class-field-shipping.php#L104",
+    "https://plugins.trac.wordpress.org/browser/woocommerce-checkout-manager/tags/7.9.9/lib/controller/class-field-shipping.php#L108"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T07:17:52.660000Z",
+   "kev_date_added": null,
+   "match_text": "The Checkout Field Manager (Checkout Manager) for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'shipping_<custom_field_key>' parameter in all versions up to, and including, 7.9.10 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This vulnerability only affects custom shipping fields; custom billing fields are not exploitable because WooCommerce's billing output branch uses esc_html() rather than wp_kses_post().\nquadlayers Checkout Field Manager (Checkout Manager) for WooCommerce",
+   "core_text": "quadlayers Checkout Field Manager (Checkout Manager) for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-137121",
+   "aliases": [],
+   "title": "The Testimonial – Testimonial Slider and Showcase Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripti…",
+   "product": "techlabpro1 Testimonial – Testimonial Slider and Showcase Plugin",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-137121",
+    "https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.3/assets/js/wptestimonial.js#L1049",
+    "https://plugins.trac.wordpress.org/browser/testimonial-slider-and-showcase/tags/3.0.3/assets/js/wptestimonial.js#L794"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T07:17:52.907000Z",
+   "kev_date_added": null,
+   "match_text": "The Testimonial – Testimonial Slider and Showcase Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'tss_testimonial' parameter in all versions up to, and including, 3.0.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires an administrator to publish the submitted testimonial, and execution is triggered by a deliberate click on the attacker-forged control rather than on page load alone.\ntechlabpro1 Testimonial – Testimonial Slider and Showcase Plugin",
+   "core_text": "techlabpro1 Testimonial – Testimonial Slider and Showcase Plugin"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
