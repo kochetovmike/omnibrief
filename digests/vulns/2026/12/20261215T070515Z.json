@@ -1,0 +1,235 @@
+{
+ "topic": "vulns",
+ "run_id": "20261215T070515Z",
+ "created_utc": "2026-12-15T07:05:15.915666Z",
+ "title": "Vulnerability digest — 15 Dec 2026, 08:05 CET",
+ "summarised": true,
+ "markdown": "* **CVE-2026-83529**, rustaurius Front End Users, The plugin is vulnerable to privilege escalation via account takeover due to improper validation of a user's identity prior to updating their details.\n  [https://nvd.nist.gov/vuln/detail/CVE-2026-83529](https://nvd.nist.gov/vuln/detail/CVE-2026-83529), [https://plugins.trac.wordpress.org/browser/front-end-only-users/tags/3.2.35/Functions/Prepare_Data_For_Insertion.php#L160](https://plugins.trac.wordpress.org/browser/front-end-only-users/tags/3.2.35/Functions/Prepare_Data_For_Insertion.php#L160), [https://plugins.trac.wordpress.org/browser/front-end-only-users/tags/3.2.35/Functions/Prepare_Data_For_Insertion.php#L43](https://plugins.trac.wordpress.org/browser/front-end-only-users/tags/3.2.35/Functions/Prepare_Data_For_Insertion.php#L43)\n\n* **CVE-2026-149544**, pixarlabs Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits, The plugin is vulnerable to arbitrary file upload via the real_mimes function due to insufficient file type validation.\n  [https://nvd.nist.gov/vuln/detail/CVE-2026-149544](https://nvd.nist.gov/vuln/detail/CVE-2026-149544), [https://plugins.trac.wordpress.org/browser/master-addons/tags/3.2.7/inc/admin/templates/kits/class-importer.php#L1372](https://plugins.trac.wordpress.org/browser/master-addons/tags/3.2.7/inc/admin/templates/kits/class-importer.php#L1372), [https://plugins.trac.wordpress.org/browser/master-addons/tags/3.2.7/inc/admin/templates/kits/class-importer.php#L1390](https://plugins.trac.wordpress.org/browser/master-addons/tags/3.2.7/inc/admin/templates/kits/class-importer.php#L1390)\n\n* **CVE-2026-149698**, krishaweb Post Type Transfer, The plugin is vulnerable to PHP Object Injection via deserialization of untrusted input.\n  [https://nvd.nist.gov/vuln/detail/CVE-2026-149698](https://nvd.nist.gov/vuln/detail/CVE-2026-149698), [https://plugins.trac.wordpress.org/browser/post-type-transfer/tags/1.7/admin/class-ptt-csv-importer.php#L110](https://plugins.trac.wordpress.org/browser/post-type-transfer/tags/1.7/admin/class-ptt-csv-importer.php#L110), [https://plugins.trac.wordpress.org/browser/post-type-transfer/tags/1.7/admin/class-ptt-csv-importer.php#L350](https://plugins.trac.wordpress.org/browser/post-type-transfer/tags/1.7/admin/class-ptt-csv-importer.php#L350)\n\n* **CVE-2026-150449**, shapedplugin Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget, The plugin is vulnerable to missing authorization due to omitted ownership checks and validation in a REST handler's delete branch.\n  [https://nvd.nist.gov/vuln/detail/CVE-2026-150449](https://nvd.nist.gov/vuln/detail/CVE-2026-150449), [https://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.3/includes/Blocks/Includes/Manage_Dynamic_CSS.php#L227](https://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.3/includes/Blocks/Includes/Manage_Dynamic_CSS.php#L227), [https://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.3/includes/Blocks/Includes/Manage_Dynamic_CSS.php#L53](https://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.3/includes/Blocks/Includes/Manage_Dynamic_CSS.php#L53)\n\n* **CVE-2026-146736**, iqonicdesign KiviCare – Clinic & Patient Management System (EHR), The plugin is vulnerable to generic SQL injection via the 'appointmentStartDate' parameter due to insufficient escaping and a lack of proper preparation on the query.\n  [https://nvd.nist.gov/vuln/detail/CVE-2026-146736](https://nvd.nist.gov/vuln/detail/CVE-2026-146736), [https://plugins.trac.wordpress.org/browser/kivicare-clinic-management-system/tags/4.5.6/app/baseClasses/KCQueryBuilder.php#L620](https://plugins.trac.wordpress.org/browser/kivicare-clinic-management-system/tags/4.5.6/app/baseClasses/KCQueryBuilder.php#L620), [https://plugins.trac.wordpress.org/browser/kivicare-clinic-management-system/tags/4.5.6/app/baseClasses/KCQueryBuilder.php#L843](https://plugins.trac.wordpress.org/browser/kivicare-clinic-management-system/tags/4.5.6/app/baseClasses/KCQueryBuilder.php#L843)\n\n* **CVE-2026-149586**, trainingbusinesspros Groundhogg — AI CRM, Newsletters, and Marketing Automation, The plugin is vulnerable to authentication bypass leading to administrator account takeover because its REST endpoint accepts arbitrary meta keys without an allow-list or deny-list.\n  [https://nvd.nist.gov/vuln/detail/CVE-2026-149586](https://nvd.nist.gov/vuln/detail/CVE-2026-149586), [https://github.com/groundhoggwp/groundhogg/commit/aa7063674b9cf7bc9a869cc05ce3267530a4b838](https://github.com/groundhoggwp/groundhogg/commit/aa7063674b9cf7bc9a869cc05ce3267530a4b838), [https://plugins.trac.wordpress.org/browser/groundhogg/tags/4.14/api/v4/base-object-api.php#L970](https://plugins.trac.wordpress.org/browser/groundhogg/tags/4.14/api/v4/base-object-api.php#L970)\n\n* **CVE-2026-149587**, pixelyoursite PixelYourSite – Your smart PIXEL (TAG) & API Manager, The plugin is vulnerable to unauthorized data modification due to a missing authorization check on a REST route that allows sensitive options to be copied into pending changes without filtering.\n  [https://nvd.nist.gov/vuln/detail/CVE-2026-149587](https://nvd.nist.gov/vuln/detail/CVE-2026-149587), [https://plugins.trac.wordpress.org/browser/pixelyoursite/tags/11.4.7.1/includes/export-import/class-site-profile-importer.php#L294](https://plugins.trac.wordpress.org/browser/pixelyoursite/tags/11.4.7.1/includes/export-import/class-site-profile-importer.php#L294), [https://plugins.trac.wordpress.org/browser/pixelyoursite/tags/11.4.8/includes/export-import/class-site-profile-importer.php#L294](https://plugins.trac.wordpress.org/browser/pixelyoursite/tags/11.4.8/includes/export-import/class-site-profile-importer.php#L294)\n\n* **CVE-2026-141368**, maartenbelmans Advanced Product Fields (Product Addons) for WooCommerce, The plugin is vulnerable to stored Cross-Site Scripting via an email-type field parameter due to insufficient input sanitization and output escaping.\n  [https://nvd.nist.gov/vuln/detail/CVE-2026-141368](https://nvd.nist.gov/vuln/detail/CVE-2026-141368), [https://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/classes/class-fields.php#L475](https://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/classes/class-fields.php#L475), [https://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/controllers/class-product-controller.php#L205](https://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/controllers/class-product-controller.php#L205)\n\n* **CVE-2026-144258**, wpxpo WowAddons – Product Addons and Product Options With Custom Fields, The plugin is vulnerable to stored Cross-Site Scripting via the 'prad_selection' parameter due to insufficient input sanitization and output escaping.\n  [https://nvd.nist.gov/vuln/detail/CVE-2026-144258](https://nvd.nist.gov/vuln/detail/CVE-2026-144258), [https://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/common/class-functions.php#L525](https://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/common/class-functions.php#L525), [https://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/order/class-cart-page.php#L159](https://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/order/class-cart-page.php#L159)\n\n* **CVE-2026-146632**, wpallimport WP All Export – User Export Add-On, The plugin is vulnerable to remote code execution via user meta parameters due to missing sanitization, escaping, or binding before interpolation into eval'd PHP.\n  [https://nvd.nist.gov/vuln/detail/CVE-2026-146632](https://nvd.nist.gov/vuln/detail/CVE-2026-146632), [https://plugins.trac.wordpress.org/browser/export-wp-users-xml-csv/tags/1.0.4/libraries/XmlExportUser.php#L636](https://plugins.trac.wordpress.org/browser/export-wp-users-xml-csv/tags/1.0.4/libraries/XmlExportUser.php#L636), [https://plugins.trac.wordpress.org/browser/export-wp-users-xml-csv/tags/1.0.4/libraries/XmlExportUser.php#L643](https://plugins.trac.wordpress.org/browser/export-wp-users-xml-csv/tags/1.0.4/libraries/XmlExportUser.php#L643)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li>\n<p><strong>CVE-2026-83529</strong>, rustaurius Front End Users, The plugin is vulnerable to privilege escalation via account takeover due to improper validation of a user's identity prior to updating their details.\n  <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-83529\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/front-end-only-users/tags/3.2.35/Functions/Prepare_Data_For_Insertion.php#L160\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/front-end-only-users/tags/3.2.35/Functions/Prepare_Data_For_Insertion.php#L43\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-149544</strong>, pixarlabs Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder &amp; Template Kits, The plugin is vulnerable to arbitrary file upload via the real_mimes function due to insufficient file type validation.\n  <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149544\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/master-addons/tags/3.2.7/inc/admin/templates/kits/class-importer.php#L1372\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/master-addons/tags/3.2.7/inc/admin/templates/kits/class-importer.php#L1390\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-149698</strong>, krishaweb Post Type Transfer, The plugin is vulnerable to PHP Object Injection via deserialization of untrusted input.\n  <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149698\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/post-type-transfer/tags/1.7/admin/class-ptt-csv-importer.php#L110\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/post-type-transfer/tags/1.7/admin/class-ptt-csv-importer.php#L350\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-150449</strong>, shapedplugin Location Weather – WordPress Weather Forecast, Air Quality &amp; Weather Widget, The plugin is vulnerable to missing authorization due to omitted ownership checks and validation in a REST handler's delete branch.\n  <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-150449\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.3/includes/Blocks/Includes/Manage_Dynamic_CSS.php#L227\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.3/includes/Blocks/Includes/Manage_Dynamic_CSS.php#L53\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-146736</strong>, iqonicdesign KiviCare – Clinic &amp; Patient Management System (EHR), The plugin is vulnerable to generic SQL injection via the 'appointmentStartDate' parameter due to insufficient escaping and a lack of proper preparation on the query.\n  <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-146736\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/kivicare-clinic-management-system/tags/4.5.6/app/baseClasses/KCQueryBuilder.php#L620\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/kivicare-clinic-management-system/tags/4.5.6/app/baseClasses/KCQueryBuilder.php#L843\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-149586</strong>, trainingbusinesspros Groundhogg — AI CRM, Newsletters, and Marketing Automation, The plugin is vulnerable to authentication bypass leading to administrator account takeover because its REST endpoint accepts arbitrary meta keys without an allow-list or deny-list.\n  <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149586\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://github.com/groundhoggwp/groundhogg/commit/aa7063674b9cf7bc9a869cc05ce3267530a4b838\" rel=\"noopener noreferrer nofollow\">github.com</a>, <a href=\"https://plugins.trac.wordpress.org/browser/groundhogg/tags/4.14/api/v4/base-object-api.php#L970\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-149587</strong>, pixelyoursite PixelYourSite – Your smart PIXEL (TAG) &amp; API Manager, The plugin is vulnerable to unauthorized data modification due to a missing authorization check on a REST route that allows sensitive options to be copied into pending changes without filtering.\n  <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149587\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/pixelyoursite/tags/11.4.7.1/includes/export-import/class-site-profile-importer.php#L294\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/pixelyoursite/tags/11.4.8/includes/export-import/class-site-profile-importer.php#L294\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-141368</strong>, maartenbelmans Advanced Product Fields (Product Addons) for WooCommerce, The plugin is vulnerable to stored Cross-Site Scripting via an email-type field parameter due to insufficient input sanitization and output escaping.\n  <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-141368\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/classes/class-fields.php#L475\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/controllers/class-product-controller.php#L205\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-144258</strong>, wpxpo WowAddons – Product Addons and Product Options With Custom Fields, The plugin is vulnerable to stored Cross-Site Scripting via the 'prad_selection' parameter due to insufficient input sanitization and output escaping.\n  <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-144258\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/common/class-functions.php#L525\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/order/class-cart-page.php#L159\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-146632</strong>, wpallimport WP All Export – User Export Add-On, The plugin is vulnerable to remote code execution via user meta parameters due to missing sanitization, escaping, or binding before interpolation into eval'd PHP.\n  <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-146632\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/export-wp-users-xml-csv/tags/1.0.4/libraries/XmlExportUser.php#L636\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/export-wp-users-xml-csv/tags/1.0.4/libraries/XmlExportUser.php#L643\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-83529",
+   "aliases": [],
+   "title": "The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up t…",
+   "product": "rustaurius Front End Users",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-83529",
+    "https://plugins.trac.wordpress.org/browser/front-end-only-users/tags/3.2.35/Functions/Prepare_Data_For_Insertion.php#L160",
+    "https://plugins.trac.wordpress.org/browser/front-end-only-users/tags/3.2.35/Functions/Prepare_Data_For_Insertion.php#L43"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T06:20:38.480000Z",
+   "kev_date_added": null,
+   "match_text": "The Front End Users plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 3.2.35 This is due to the plugin not properly validating a user's identity prior to updating their details like change arbitrary users' email addresses and passwords, including administrators, and leverage that to gain access to their account. This makes it possible for unauthenticated attackers to change arbitrary user's email addresses, including administrators, and leverage that to reset the user's password and gain access to their account. This is further exploitable when the plugin's \"Include WP Users\" option is enabled, allowing the attacker to authenticate as the targeted WordPress user account via the overwritten password.\nrustaurius Front End Users",
+   "core_text": "rustaurius Front End Users"
+  },
+  {
+   "id": "CVE-2026-149544",
+   "aliases": [],
+   "title": "The Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template…",
+   "product": "pixarlabs Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149544",
+    "https://plugins.trac.wordpress.org/browser/master-addons/tags/3.2.7/inc/admin/templates/kits/class-importer.php#L1372",
+    "https://plugins.trac.wordpress.org/browser/master-addons/tags/3.2.7/inc/admin/templates/kits/class-importer.php#L1390"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T06:20:30.010000Z",
+   "kev_date_added": null,
+   "match_text": "The Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.8 via the real_mimes function. This is due to insufficient file type validation due to the real_mimes() filter callback unconditionally overriding extension and MIME type checks for any filename containing the substring 'main', registered globally rather than scoped to the plugin's own import action, without ever setting proper_filename to enforce a safe stored extension. This makes it possible for authenticated attackers, with author-level access and above, to upload files that may be executable, which makes remote code execution possible. An Author-level user can exploit this trivially by uploading any file whose name contains the substring 'main' (e.g., main.php) via the standard WordPress media uploader, with no additional configuration or user interaction required.\npixarlabs Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits",
+   "core_text": "pixarlabs Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits"
+  },
+  {
+   "id": "CVE-2026-149698",
+   "aliases": [],
+   "title": "The Post Type Transfer plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, …",
+   "product": "krishaweb Post Type Transfer",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149698",
+    "https://plugins.trac.wordpress.org/browser/post-type-transfer/tags/1.7/admin/class-ptt-csv-importer.php#L110",
+    "https://plugins.trac.wordpress.org/browser/post-type-transfer/tags/1.7/admin/class-ptt-csv-importer.php#L350"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T06:20:30.900000Z",
+   "kev_date_added": null,
+   "match_text": "The Post Type Transfer plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 1.7 via deserialization of untrusted input . This makes it possible for authenticated attackers, with contributor-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present. The required import nonce is emitted inside the import modal on every post-type list screen the authenticated user can access, meaning a Contributor can trivially obtain it without any additional precondition.\nkrishaweb Post Type Transfer",
+   "core_text": "krishaweb Post Type Transfer"
+  },
+  {
+   "id": "CVE-2026-150449",
+   "aliases": [],
+   "title": "The Location Weather plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 3.1.3…",
+   "product": "shapedplugin Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-150449",
+    "https://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.3/includes/Blocks/Includes/Manage_Dynamic_CSS.php#L227",
+    "https://plugins.trac.wordpress.org/browser/location-weather/tags/3.1.3/includes/Blocks/Includes/Manage_Dynamic_CSS.php#L53"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T06:20:32.297000Z",
+   "kev_date_added": null,
+   "match_text": "The Location Weather plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 3.1.3 This is due to the save_block_content_css() REST handler, registered on the spl-weather/v2/weather-save-block-css route, gating access only with a current_user_can('edit_posts') permission callback and then, in its empty-block_css (delete) branch, omitting both the is_numeric() validation and the current_user_can('edit_post', $post_id) ownership check that the save branch enforces. This makes it possible for authenticated attackers, with contributor-level access and above, to delete the _spl_weather_css and _spl_weather_fonts post meta and the generated dynamic CSS file of any post, including posts and pages they do not own, breaking the stored dynamic styling of other users' content.\nshapedplugin Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget",
+   "core_text": "shapedplugin Location Weather – WordPress Weather Forecast, Air Quality & Weather Widget"
+  },
+  {
+   "id": "CVE-2026-146736",
+   "aliases": [],
+   "title": "The KiviCare – Clinic & Patient Management System (EHR) plugin for WordPress is vulnerable to generic SQL Injection via …",
+   "product": "iqonicdesign KiviCare – Clinic & Patient Management System (EHR)",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146736",
+    "https://plugins.trac.wordpress.org/browser/kivicare-clinic-management-system/tags/4.5.6/app/baseClasses/KCQueryBuilder.php#L620",
+    "https://plugins.trac.wordpress.org/browser/kivicare-clinic-management-system/tags/4.5.6/app/baseClasses/KCQueryBuilder.php#L843"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T06:20:27.990000Z",
+   "kev_date_added": null,
+   "match_text": "The KiviCare – Clinic & Patient Management System (EHR) plugin for WordPress is vulnerable to generic SQL Injection via the 'appointmentStartDate' parameter in all versions up to, and including, 4.5.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. On a default WordPress installation without the KiviCare General settings page having been saved, patient self-registration is not enabled and exploitation requires an attacker to already possess a Patient-level (kiviCare_patient) or higher account. Exploitation by unauthenticated attackers requires that kiviCare's user_registration_shortcode_role_setting enables Patient (default-on after General settings are saved) OR WordPress 'Anyone can register' is on. On a default installation, where that is not configured, the vulnerability requires attackers with custom-level access and above.\niqonicdesign KiviCare – Clinic & Patient Management System (EHR)",
+   "core_text": "iqonicdesign KiviCare – Clinic & Patient Management System (EHR)"
+  },
+  {
+   "id": "CVE-2026-149586",
+   "aliases": [],
+   "title": "The Groundhogg — AI CRM, Newsletters, and Marketing Automation plugin for WordPress is vulnerable to Authentication Bypa…",
+   "product": "trainingbusinesspros Groundhogg — AI CRM, Newsletters, and Marketing Automation",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149586",
+    "https://github.com/groundhoggwp/groundhogg/commit/aa7063674b9cf7bc9a869cc05ce3267530a4b838",
+    "https://plugins.trac.wordpress.org/browser/groundhogg/tags/4.14/api/v4/base-object-api.php#L970"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T06:20:30.383000Z",
+   "kev_date_added": null,
+   "match_text": "The Groundhogg — AI CRM, Newsletters, and Marketing Automation plugin for WordPress is vulnerable to Authentication Bypass leading to Administrator Account Takeover in all versions up to, and including, 4.14 The vulnerability exists because the `/gh/v4/contacts/{ID}/meta` REST endpoint accepts arbitrary meta keys — including `user_id` — without an allow-list or deny-list, `Contact::handle_special_meta_keys()` does not reserve `user_id` as a protected column name, and the `Base_Object_With_Meta::__get()` fallback causes a `contactmeta` row named `user_id` to override the data-column value when that column is falsy; compounding this, `check_permissions_key()` binds the auto-login permissions key to the contact ID only and performs no WordPress user identity validation, so the key remains valid even after the contact's resolved user changes. This makes it possible for authenticated attackers with the `edit_contacts` capability — satisfied by Groundhogg's built-in `sales_rep`, `marketer`, and `sales_manager` roles — to escalate privileges by taking over an administrator account: the attacker writes a `user_id` contactmeta row pointing to an administrator, triggers an outgoing email containing `{auto_login_url}` to their own inbox to obtain the permissions key, flips the meta to the administrator's ID, then redeems the still-valid key via the `/auto-login/` endpoint, causing `template_redirect` to call `wp_set_auth_cookie` with the administrator's user ID and granting a fully auth",
+   "core_text": "trainingbusinesspros Groundhogg — AI CRM, Newsletters, and Marketing Automation"
+  },
+  {
+   "id": "CVE-2026-149587",
+   "aliases": [],
+   "title": "The PixelYourSite – Your smart PIXEL (TAG) & API Manager plugin for WordPress is vulnerable to unauthorized modification…",
+   "product": "pixelyoursite PixelYourSite – Your smart PIXEL (TAG) & API Manager",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149587",
+    "https://plugins.trac.wordpress.org/browser/pixelyoursite/tags/11.4.7.1/includes/export-import/class-site-profile-importer.php#L294",
+    "https://plugins.trac.wordpress.org/browser/pixelyoursite/tags/11.4.8/includes/export-import/class-site-profile-importer.php#L294"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T06:20:30.557000Z",
+   "kev_date_added": null,
+   "match_text": "The PixelYourSite – Your smart PIXEL (TAG) & API Manager plugin for WordPress is vulnerable to unauthorized modification of data due to a missing authorization check on the `pys-profile/v1/import` REST route in all versions up to, and including, 11.4.8. The `automatic_events` loop in `computeCoreChanges()` copies all attacker-supplied keys — including the sensitive `admin_permissions` option — into the pending change set without calling `SiteProfileConfig::isExcludedKey()`, unlike the parallel `values` path which correctly filters excluded keys; `writeModuleValues()` then persists the value raw via `updateOptions(array())`, bypassing the `sanitizeAdminPermissionsField()` check that would otherwise reject writes from users lacking `manage_options`. This makes it possible for authenticated attackers who hold the delegated `manage_pys` capability to overwrite `admin_permissions` and cause `manageAdminPermissions()` on the next `admin_init` to grant the `manage_pys`, `manage_pys_reports`, and `manage_pys_data_export` capabilities to arbitrary low-privileged roles such as Subscriber, thereby elevating those roles to full PixelYourSite administrator access. Exploitation requires that a site administrator has previously delegated the `manage_pys` capability to the attacker's lower-privileged role via the plugin's admin permissions setting, as the vulnerable endpoint is not accessible to default non-administrator roles.\npixelyoursite PixelYourSite – Your smart PIXEL (TAG) & API Manag",
+   "core_text": "pixelyoursite PixelYourSite – Your smart PIXEL (TAG) & API Manager"
+  },
+  {
+   "id": "CVE-2026-141368",
+   "aliases": [],
+   "title": "The Advanced Product Fields (Product Addons) for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scr…",
+   "product": "maartenbelmans Advanced Product Fields (Product Addons) for WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-141368",
+    "https://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/classes/class-fields.php#L475",
+    "https://plugins.trac.wordpress.org/browser/advanced-product-fields-for-woocommerce/tags/1.7.5/includes/controllers/class-product-controller.php#L205"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T06:20:25.180000Z",
+   "kev_date_added": null,
+   "match_text": "The Advanced Product Fields (Product Addons) for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wapf[field_<ID>] (email-type field)' parameter in all versions up to, and including, 1.7.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The percent-encoded payload bypasses wp_kses_post() at render time because WooCommerce calls rawurldecode() on stored order item meta before sanitization, converting the encoded markup into raw HTML that kses permits through as allowed div attributes.\nmaartenbelmans Advanced Product Fields (Product Addons) for WooCommerce",
+   "core_text": "maartenbelmans Advanced Product Fields (Product Addons) for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-144258",
+   "aliases": [],
+   "title": "The WowAddons – Product Addons and Product Options With Custom Fields plugin for WordPress is vulnerable to Stored Cross…",
+   "product": "wpxpo WowAddons – Product Addons and Product Options With Custom Fields",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-144258",
+    "https://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/common/class-functions.php#L525",
+    "https://plugins.trac.wordpress.org/browser/product-addons/tags/1.9.2/includes/order/class-cart-page.php#L159"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T06:20:26.070000Z",
+   "kev_date_added": null,
+   "match_text": "The WowAddons – Product Addons and Product Options With Custom Fields plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'prad_selection' parameter in all versions up to, and including, 1.9.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.\nwpxpo WowAddons – Product Addons and Product Options With Custom Fields",
+   "core_text": "wpxpo WowAddons – Product Addons and Product Options With Custom Fields"
+  },
+  {
+   "id": "CVE-2026-146632",
+   "aliases": [],
+   "title": "The WP All Export – User Export Add-On plugin for WordPress is vulnerable to Remote Code Execution in all versions up to…",
+   "product": "wpallimport WP All Export – User Export Add-On",
+   "severity": "high",
+   "cvss": 7.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146632",
+    "https://plugins.trac.wordpress.org/browser/export-wp-users-xml-csv/tags/1.0.4/libraries/XmlExportUser.php#L636",
+    "https://plugins.trac.wordpress.org/browser/export-wp-users-xml-csv/tags/1.0.4/libraries/XmlExportUser.php#L643"
+   ],
+   "summarised": true,
+   "published": "2026-12-15T06:20:27.810000Z",
+   "kev_date_added": null,
+   "match_text": "The WP All Export – User Export Add-On plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.0.4 via the 'user meta (nickname / description / first_name / last_name / display_name / user_url)' parameter parameter. This is due to missing sanitization, escaping, or binding of SQL-fetched user meta values before interpolation into eval()'d PHP via str_replace in prepare_data(). This makes it possible for authenticated attackers, with subscriber-level access and above, to execute code on the server. This is exploitable when an administrator has configured a user export template that uses a SQL custom field targeting an attacker-controllable user meta column (such as nickname, description, first_name, last_name, display_name, or user_url) with the PHP-function wrapper enabled, then runs, previews, or schedules the export — all standard, documented builder features requiring no premium product or non-default configuration. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.\nwpallimport WP All Export – User Export Add-On",
+   "core_text": "wpallimport WP All Export – User Export Add-On"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
