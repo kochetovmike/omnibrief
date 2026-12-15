@@ -1,14 +1,12 @@
 {
- "degraded_sources": [
-  "nvd"
- ],
- "included": 0,
- "last_run_utc": "2026-12-15T13:05:53.523129+00:00",
- "last_success_utc": "2026-12-15T13:05:53.523129+00:00",
+ "degraded_sources": [],
+ "included": 4,
+ "last_run_utc": "2026-12-15T14:05:24.087355+00:00",
+ "last_success_utc": "2026-12-15T14:05:24.087355+00:00",
  "llm": {
-  "vulns": "skipped"
+  "vulns": "ok"
  },
- "new_records": 0,
+ "new_records": 155,
  "publishers": {
   "atom": "ok",
   "telegram": "ok"
@@ -17,7 +15,7 @@
   "cisa-kev": "ok",
   "epss": "ok",
   "ghsa": "ok",
-  "nvd": "failed"
+  "nvd": "ok"
  },
- "status": "degraded"
+ "status": "ok"
 }
