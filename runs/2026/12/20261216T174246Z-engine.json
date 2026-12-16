@@ -1,0 +1,44 @@
+{
+ "due": {
+  "arxiv-ai": "skipped: done for this period",
+  "earthquakes": "skipped: not yet",
+  "safety-gate": "skipped: done for this period",
+  "space-weather": "skipped: not yet",
+  "tenders": "skipped: done for this period",
+  "vulns": "skipped: not yet",
+  "weather-at": "due: cadence"
+ },
+ "finished_utc": "2026-12-16T17:42:47.914635+00:00",
+ "llm_calls": 0,
+ "run_id": "20261216T174246Z",
+ "sinks": {
+  "artifact": "ok",
+  "jsonl_git": "ok"
+ },
+ "started_utc": "2026-12-16T17:42:46.188703+00:00",
+ "static": {
+  "arxiv-ai": "ok",
+  "earthquakes": "ok",
+  "safety-gate": "ok",
+  "space-weather": "ok",
+  "tenders": "ok",
+  "vulns": "ok",
+  "weather-at": "ok"
+ },
+ "status": "ok",
+ "topics": {
+  "weather-at": {
+   "counts": {
+    "emitted": 0,
+    "fetched": 1,
+    "new_or_updated": 1
+   },
+   "error": null,
+   "llm": "n/a",
+   "sources": {
+    "geosphere": "ok"
+   },
+   "status": "ok"
+  }
+ }
+}
