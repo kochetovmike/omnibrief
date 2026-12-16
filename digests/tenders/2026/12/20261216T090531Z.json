@@ -1,0 +1,2492 @@
+{
+ "topic": "tenders",
+ "run_id": "20261216T090531Z",
+ "created_utc": "2026-12-16T09:05:31.963542Z",
+ "title": "EU tenders: IT, data & cloud (AT/DE/CH) — 16 Dec 2026, 10:05 CET",
+ "summarised": true,
+ "markdown": "- **TED:873860-2026**, Beschaffungsamt des BMI, Germany, IT services for IT architecture management, estimated value 50,000,000.00 EUR, deadline 2027-01-25, [TED:873860-2026](https://ted.europa.eu/en/notice/-/detail/873860-2026)\n- **TED:874545-2026**, Hessische Zentrale für Datenverarbeitung, Germany, Support services for Linux system administration and container technologies across two lots, estimated value 35,076,600.00 EUR, deadline 2027-01-21, [TED:874545-2026](https://ted.europa.eu/en/notice/-/detail/874545-2026)\n- **TED:873944-2026**, Beschaffungsamt des BMI, Germany, IT services for IT architecture management, estimated value 32,000,000.00 EUR, deadline 2027-01-25, [TED:873944-2026](https://ted.europa.eu/en/notice/-/detail/873944-2026)\n- **TED:873341-2026**, BwFuhrparkService GmbH, Germany, Framework agreement for the setup and operation of a Security Operation Center, deadline 2027-01-18, [TED:873341-2026](https://ted.europa.eu/en/notice/-/detail/873341-2026)\n- **TED:874611-2026**, BIG direkt gesund, Germany, Managed Kubernetes services, deadline 2026-12-28, [TED:874611-2026](https://ted.europa.eu/en/notice/-/detail/874611-2026)\n- **TED:874361-2026**, Landeswohlfahrtsverband Hessen, Germany, Citrix installation, support, and operational services, deadline 2027-01-18, [TED:874361-2026](https://ted.europa.eu/en/notice/-/detail/874361-2026)\n- **TED:873277-2026**, Bundesamt für Naturschutz, Germany, Development of the funding information system for nature conservation and natural climate protection (FINK), deadline 2027-01-14, [TED:873277-2026](https://ted.europa.eu/en/notice/-/detail/873277-2026)\n- **TED:874658-2026**, Netz Niederösterreich GmbH, Austria, Framework agreement for development services in SAP Output, [TED:874658-2026](https://ted.europa.eu/en/notice/-/detail/874658-2026)\n- **TED:874272-2026**, Soluvia IT-Services GmbH, Germany, Introduction and operation of a billing platform for the supplier market role, [TED:874272-2026](https://ted.europa.eu/en/notice/-/detail/874272-2026)\n- **TED:873360-2026**, IT-Dienstleistungszentrum (IT-DLZ) Saarland, Germany, Procurement and introduction of Computer Aided Facility Management (CAFM) software, [TED:873360-2026](https://ted.europa.eu/en/notice/-/detail/873360-2026)\n- **TED:874021-2026**, Bezirk Oberbayern, Germany, Hardware Docker ANLEI, deadline 2027-01-18, [TED:874021-2026](https://ted.europa.eu/en/notice/-/detail/874021-2026)\n- **TED:874067-2026**, Landesbetrieb Information und Technik NRW, Germany, Framework agreement for x86 server hardware, deadline 2027-01-05, [TED:874067-2026](https://ted.europa.eu/en/notice/-/detail/874067-2026)\n- **TED:873486-2026**, Fraport AG, Germany, Delivery, implementation, migration, and operation of a counter-flow detection system at Terminal 1, [TED:873486-2026](https://ted.europa.eu/en/notice/-/detail/873486-2026)\n- **TED:874688-2026**, Kölner Verkehrs-Betriebe AG, Germany, Background system and passenger information forecast system for AFZS, [TED:874688-2026](https://ted.europa.eu/en/notice/-/detail/874688-2026)\n- **TED:873741-2026**, studierendenWERK BERLIN, Germany, Modernization of time management software, [TED:873741-2026](https://ted.europa.eu/en/notice/-/detail/873741-2026)\n- **TED:873490-2026**, Universität zu Köln, Germany, RDS maintenance services, deadline 2027-01-18, [TED:873490-2026](https://ted.europa.eu/en/notice/-/detail/873490-2026)\n- **TED:873822-2026**, Berliner Verkehrsbetriebe, Germany, Maintenance and further development of custom software for quality metrics and performance recording (LEA), [TED:873822-2026](https://ted.europa.eu/en/notice/-/detail/873822-2026)\n- **TED:874874-2026**, go.Rheinland GmbH, Germany, Creation of an overall system and operational readiness for the digital booking and access system, [TED:874874-2026](https://ted.europa.eu/en/notice/-/detail/874874-2026)\n- **TED:874656-2026**, Stadtverwaltung Cottbus, Germany, Gigabit expansion concession for Cottbus from 2027 to 2029, [TED:874656-2026](https://ted.europa.eu/en/notice/-/detail/874656-2026)\n- **TED:874785-2026**, Kliniken der Stadt Köln gGmbH, Germany, VMware licenses, [TED:874785-2026](https://ted.europa.eu/en/notice/-/detail/874785-2026)\n- **TED:874182-2026**, Gemeinsamer Bundesausschuss, Germany, Temporary provision of Acrobat licenses, deadline 2027-01-27, [TED:874182-2026](https://ted.europa.eu/en/notice/-/detail/874182-2026)\n- **TED:873750-2026**, Österreichische Post AG, Austria, SIEM/SOC software package and services, [TED:873750-2026](https://ted.europa.eu/en/notice/-/detail/873750-2026)\n- **TED:874739-2026**, Stadtwerke Karlsruhe Kommunale Dienste GmbH, Germany, XPhone licenses, [TED:874739-2026](https://ted.europa.eu/en/notice/-/detail/874739-2026)\n- **TED:873561-2026**, Carl von Ossietzky Universität Oldenburg, Germany, Porting of a numerical simulation model, [TED:873561-2026](https://ted.europa.eu/en/notice/-/detail/873561-2026)\n- **TED:873517-2026**, Zentraldienst der Polizei des Landes Brandenburg, Germany, External support for SAP basic operations, [TED:873517-2026](https://ted.europa.eu/en/notice/-/detail/873517-2026)\n- **TED:873866-2026**, Deutsche Rentenversicherung Berlin-Brandenburg, Germany, Ansible software support services, [TED:873866-2026](https://ted.europa.eu/en/notice/-/detail/873866-2026)\n- **TED:874556-2026**, Technisches Finanzamt Cottbus, Germany, Hardware and software leasing for BS2000 systems, [TED:874556-2026](https://ted.europa.eu/en/notice/-/detail/874556-2026)\n- **TED:873516-2026**, BWI GmbH, Germany, Legal publication subscriptions (Beck), [TED:873516-2026](https://ted.europa.eu/en/notice/-/detail/873516-2026)\n- **TED:873728-2026**, Werk-statt-Schule e.V., Germany, Digital advisory services within the DigiWohl project, [TED:873728-2026](https://ted.europa.eu/en/notice/-/detail/873728-2026)\n- **TED:873756-2026**, Rhein-Main-Verkehrsverbund GmbH, Germany, RMV combo ticket system (wallet, mobile, and print@home), [TED:873756-2026](https://ted.europa.eu/en/notice/-/detail/873756-2026)\n- **TED:874145-2026**, Bundesministerium für Inneres, Austria, Services related to the VIS Recast project, estimated value 145,417.50 EUR, [TED:874145-2026](https://ted.europa.eu/en/notice/-/detail/874145-2026)\n- **TED:874922-2026**, KfW Bankengruppe, Germany, Framework agreement for market data compliance and optimization consulting and clearing services, [TED:874922-2026](https://ted.europa.eu/en/notice/-/detail/874922-2026)\n- **TED:874455-2026**, Fraport AG, Germany, Cooperation agreement between baseline meter operators, deadline 2026-12-22, [TED:874455-2026](https://ted.europa.eu/en/notice/-/detail/874455-2026)\n- **TED:873474-2026**, Austrian Power Grid AG, Austria, Requirements engineering test system for IT services, [TED:873474-2026](https://ted.europa.eu/en/notice/-/detail/873474-2026)\n- **TED:873949-2026**, Zweckverband der Berufsbildenden Schulen Opladen, Germany, IT service provider maintenance services, [TED:873949-2026](https://ted.europa.eu/en/notice/-/detail/873949-2026)\n- **TED:873575-2026**, Stadt Burgdorf, Germany, Framework agreement for IT services for municipal schools, [TED:873575-2026](https://ted.europa.eu/en/notice/-/detail/873575-2026)\n- **TED:874490-2026**, Landkreis Breisgau-Hochschwarzwald, Germany, Innovation and transformation competencies building in SMEs (Zukunft.Raum.Schwarzwald), [TED:874490-2026](https://ted.europa.eu/en/notice/-/detail/874490-2026)\n- **TED:873236-2026**, GMH | Gebäudemanagement Hamburg GmbH, Germany, Greenhouse construction including structural engineering services, estimated value 6,275,000.00 EUR, [TED:873236-2026](https://ted.europa.eu/en/notice/-/detail/873236-2026)\n- **TED:873779-2026**, BG Klinikum Bergmannstrost Halle gGmbH, Germany, Automated systems for issuing and taking back work clothing, deadline 2027-01-08, [TED:873779-2026](https://ted.europa.eu/en/notice/-/detail/873779-2026)\n- **TED:873253-2026**, Stadtwerke Bad Vilbel GmbH, Germany, Charging infrastructure for battery-electric scheduled buses, [TED:873253-2026](https://ted.europa.eu/en/notice/-/detail/873253-2026)\n\n### Also new (51, not summarised)\n\n- **873230-2026** — Germany – Networking software package – 62-2026-938-EA Rahmenvereinbarung Cisco Enterpriseagreement — buyer: Stadt Regensburg; country: DEU; deadline: 2027-01-14+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/873230-2026)\n- **873134-2026** — Germany – IT services: consulting, software development, Internet and support – Rahmenvereinbarung Umsetzung Thüringen Road — buyer: Freistaat Thüringen vertreten durch das Thüringer Ministerium für Digitales und Infrastruktur; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/873134-2026)\n- **873128-2026** — Germany – Software package and information systems – Eviden Access Management — buyer: DRV Bund Einkaufsmanagement; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/873128-2026)\n- **873101-2026** — Germany – Industry specific software package – SV-KTR-261202-001, Software, Daten für Geschäftspartner-Compliance — buyer: Stadtwerke München GmbH; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/873101-2026)\n- **873088-2026** — Germany – Servers – KI-System KCCM — buyer: Universitätsmedizin Greifswald KöR; country: DEU; deadline: 2027-01-15+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/873088-2026)\n- **873061-2026** — Germany – Software package and information systems – Vollwartungsvertrag Brainlab Curve — buyer: Universitätsmedizin Frankfurt am Main; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/873061-2026)\n- **873019-2026** — Austria – Servers – SSN - Hersteller Boston — buyer: TU Graz ZID; country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/873019-2026)\n- **872865-2026** — Germany – Industry specific software package – Lizenzwandlung DAVID FS LNO SN nach LM\\_VA — buyer: Landesamt für Umwelt, Landwirtschaft und Geologie; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872865-2026)\n- **872835-2026** — Germany – World wide web \\(www\\) site design services – Website-Betreuung — buyer: NOW GmbH; country: DEU; deadline: 2027-01-19+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872835-2026)\n- **872824-2026** — Germany – Software package and information systems – Lieferung/Verlängerung von Atlassian Data Center Produkten — buyer: Deutscher Wetterdienst; country: DEU; deadline: 2027-01-15+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872824-2026)\n- **872818-2026** — Germany – Software package and information systems – Beschaffung Server- und Infrastrukturkomponenten im Auftrag der neu-itec GmbH — buyer: neu-itec GmbH; country: DEU; deadline: 2027-01-26+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872818-2026)\n- **872793-2026** — Austria – IT services: consulting, software development, Internet and support – Rahmenvereinbarung IT-Dienstleistungen Los 12: IT-Security Beratung Technik — buyer: Salzburg AG für Energie, Verkehr und Telekommunikation; country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872793-2026)\n- **872779-2026** — Austria – IT services: consulting, software development, Internet and support – Rahmenvereinbarung IT-Dienstleistungen Los 12: IT-Security Beratung Technik — buyer: Salzburg AG für Energie, Verkehr und Telekommunikation; country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872779-2026)\n- **872733-2026** — Germany – Software package and information systems – Rahmenvereinbarung Adobe ETLA — buyer: Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Vergabestelle IT; country: DEU; deadline: 2026-12-23+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872733-2026)\n- **872710-2026** — Germany – Training seminars – Bereitstellung einer KI-Kompetenzplattform sowie Durchführung von KI-Grundlagen- und KI-Aufbauqualifizierung — buyer: Neue Wege Kreis Bergstraße - Kommunales Jobcenter -; country: DEU; deadline: 2026-12-21+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872710-2026)\n- **872546-2026** — Austria – Custom software development services – Neuentwicklung der GIP 2.0 Clientsoftware \\(Open Source Webanwendung mit WebGIS auf Basis eines Server-APIs\\) für die Erfassung und Verwaltung von Verkehrsnetzen samt Wartung und Support – GIP 2.0 — buyer: Österreichisches Institut für Verkehrsdateninfrastruktur; country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872546-2026)\n- **872507-2026** — Austria – Servers – SSN - Hersteller Boston — buyer: TU Graz ZID; country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872507-2026)\n- **872468-2026** — Germany – IT services: consulting, software development, Internet and support – Thüringer Staatslotterie: Bereitstellung, der laufende Betrieb und Support einer IT-Plattform für eInstant Games — buyer: Thüringer Staatslotterie AöR; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872468-2026)\n- **872388-2026** — Austria – Software package and information systems – Beschaffung Fallwagenlogistik-Softwarelösung — buyer: Österreichische Gesundheitskasse - ÖGK; country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872388-2026)\n- **872361-2026** — Germany – IT services: consulting, software development, Internet and support – Konzeption, Entwicklung und Lieferung sowie Pflege und Support der Individualsoftware \"Integriertes Migrantenverwaltungssystem neu\" — buyer: Bayerisches Staatsministerium des Innern, für Sport und Integration \\(StMI\\); country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872361-2026)\n- **872339-2026** — Germany – Internet services – Nennslingen - Ausschreibung Wirtschaftlichkeitslückenmodell - 2.0 — buyer: Nennslingen; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872339-2026)\n- **872326-2026** — Germany – IT services: consulting, software development, Internet and support – Entwicklungsdienstleistung OutSystems — buyer: FITKO \\(Föderale IT-Kooperation\\) AöR; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872326-2026)\n- **872210-2026** — Germany – Software package and information systems – Matrix42 Lizenzen — buyer: IT des Bezirks Oberbayern GmbH; country: DEU; deadline: 2027-01-19+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872210-2026)\n- **872191-2026** — Germany – Software package and information systems – Mitarbeitendenportal \\(Intranet\\) — buyer: Nord Ost West Informationstechnik GmbH; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872191-2026)\n- **872185-2026** — Germany – IT services: consulting, software development, Internet and support – IT-Dienstleistungen für das IT-Architekturmanagement — buyer: Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI; country: DEU; deadline: 2027-01-25+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872185-2026)\n- **872132-2026** — Austria – Software-related services – Rahmenvereinbarung Beratungs- und Unterstützungsleistungen ISMS — buyer: Salzburg AG für Energie, Verkehr und Telekommunikation; country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872132-2026)\n- **872085-2026** — Germany – Training software package – Einführung und Betrieb eines zentralen Lernmanagementsystems — buyer: Stadt Dorsten; country: DEU; deadline: 2026-12-22+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872085-2026)\n- **872079-2026** — Austria – IT services: consulting, software development, Internet and support – LAB-2026-126, Zentrales OpenSource Datenbankservice — buyer: Bundesministerium für Wirtschaft, Energie und Tourismus; country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872079-2026)\n- **872027-2026** — Germany – Software programming and consultancy services – Tracking- und Temperaturmanagement — buyer: Universitätsklinikum Frankfurt; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872027-2026)\n- **872013-2026** — Germany – IT services: consulting, software development, Internet and support – Vertrag zur Überlassung des Quellcodes der radbox.nrw-Software — buyer: go.Rheinland GmbH; country: DEU, DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/872013-2026)\n- **871947-2026** — Germany – Computer network services – Beschaffung einer SaaS-basierten Planungslösung zur Ziel-, Maßnahmen- und Budgetplanung — buyer: Germany Trade and Invest Gesellschaft für Außenwirtschaft und Standortmarketing mbH; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871947-2026)\n- **871925-2026** — Germany – Support services for road transport – Vergabe von Dienstleistungen zur Fahrgastkontrolle, Prüftechnik und Abwicklung des erhöhten Beförderungsentgelts. Ziel ist eine funktionsfähige, diskriminierungsfreie und schnittstellenklare Gesamtleistung aus Kontrolle durch Fachpersonal und technischer beziehungsweise kaufmännischer Abwicklung der erhöhten Beförderungsentgelte \\(EBE/FN\\). — buyer: Münchner Verkehrs- und Tarifverbund GmbH; country: DEU; deadline: 2027-01-28+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871925-2026)\n- **871904-2026** — Germany – IT software package – SOC - Security Operations Center — buyer: Hamburger Energienetze GmbH; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871904-2026)\n- **871695-2026** — Germany – IT services: consulting, software development, Internet and support – Unterstützungsleistungen für Cloud-Prozesse und Cloud-Migration — buyer: Landesbetrieb Information und Technik NRW; country: DEU; deadline: 2027-01-15+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871695-2026)\n- **871574-2026** — Germany – Software support services – Verlängerung Veritas Lizenzen Justizbetrieb — buyer: Zentrale Vergabestelle im Bayerischen Landesamt für Steuern; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871574-2026)\n- **871524-2026** — Germany – Internet services – Bergen - Ausschreibung Wirtschaftlichkeitslückenmodell - 2.0 — buyer: Gemeinde Bergen \\(in der VG Nennslingen\\); country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871524-2026)\n- **871454-2026** — Germany – Software supply services – Einführung einer integrierten Finanzplanung in der SAP Analytics Cloud — buyer: Universitätsklinikum Frankfurt; country: DEU; deadline: 2027-01-15+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871454-2026)\n- **871306-2026** — Germany – Software package and information systems – Verlängerung Citrix Universal Hybrid Multi Cloud — buyer: München Klinik gGmbH; country: DEU; deadline: 2027-01-18+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871306-2026)\n- **871286-2026** — Germany – Software package and information systems – Microsoft Enterprise Agreement 2027-2029 — buyer: Stadt Bergisch Gladbach - FB 1-122-; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871286-2026)\n- **871241-2026** — Germany – Software-related services – Requirements Engineering für Fachanwendungen VIA, WISIA und WISIA Online — buyer: Bundesamt für Naturschutz; country: DEU; deadline: 2026-12-23+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871241-2026)\n- **871196-2026** — Germany – Network infrastructure – WAN 4.0 — buyer: Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Vergabestelle IT; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871196-2026)\n- **871103-2026** — Germany – Network equipment – Rahmenvertrag über die Beschaffung und den Service von Arista Komponenten — buyer: Deutsches Elektronen-Synchrotron DESY; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871103-2026)\n- **871088-2026** — Austria – Servers – SSN - Hersteller IBM — buyer: Stadt Wien \\(MA 01\\); country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871088-2026)\n- **871046-2026** — Germany – Library software package – Beschaffung von Lizenzen und Wartung für die Literaturverwaltungssoftware EndNote — buyer: Forschungszentrum Jülich GmbH; country: DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871046-2026)\n- **871005-2026** — Germany – IT services: consulting, software development, Internet and support – Rahmenvereinbarung Unterstützung für die Informationssicherheit — buyer: DRV Bund Einkaufsmanagement; country: DEU; deadline: 2027-01-28+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871005-2026)\n- **871000-2026** — Germany – Software package and information systems – Verlängerung Veeam Backup Lizenzen \\(Subskription 5 Jahre\\) — buyer: Universitätsklinikum Tübingen - Abt. D4; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/871000-2026)\n- **870995-2026** — Germany – System and support services – Externe Unterstützung technischer FAVIS Betrieb — buyer: Deutsche Bundesbank, Zentralbereich Beschaffungen; country: DEU; deadline: 2026-12-22+01:00 — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/870995-2026)\n- **870842-2026** — Austria – Publications – 26-018.528 Abruf Rahmenvereinbarung EBSCO Verlag LOS 1 für die Jahre 2027-2027 — buyer: Universität Wien; country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/870842-2026)\n- **870789-2026** — Germany – Provider services – Rahmenvereinbarung Umsetzung Thüringen Road — buyer: Freistaat Thüringen vertreten durch das Thüringer Ministerium für Digitales und Infrastruktur; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/870789-2026)\n- **870732-2026** — Germany – Software package and information systems – Atlassian Lizenzen — buyer: Zentrale Vergabestelle im Bayerischen Landesamt für Steuern; country: DEU — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/870732-2026)\n- **870625-2026** — Austria – Software package and information systems – Vmware — buyer: BMI - Sekt IV/Grp DDS/Abt 7; country: AUT — [ted.europa.eu](https://ted.europa.eu/en/notice/-/detail/870625-2026)\n\n*Source: © European Union, TED \\(Tenders Electronic Daily\\), CC BY 4.0. Summaries are machine-generated and modified. ([licence](https://creativecommons.org/licenses/by/4.0/)). Machine-generated by Omnibrief; [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). Always check the original.*",
+ "html": "<ul>\n<li><strong>TED:873860-2026</strong>, Beschaffungsamt des BMI, Germany, IT services for IT architecture management, estimated value 50,000,000.00 EUR, deadline 2027-01-25, <a href=\"https://ted.europa.eu/en/notice/-/detail/873860-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874545-2026</strong>, Hessische Zentrale für Datenverarbeitung, Germany, Support services for Linux system administration and container technologies across two lots, estimated value 35,076,600.00 EUR, deadline 2027-01-21, <a href=\"https://ted.europa.eu/en/notice/-/detail/874545-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873944-2026</strong>, Beschaffungsamt des BMI, Germany, IT services for IT architecture management, estimated value 32,000,000.00 EUR, deadline 2027-01-25, <a href=\"https://ted.europa.eu/en/notice/-/detail/873944-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873341-2026</strong>, BwFuhrparkService GmbH, Germany, Framework agreement for the setup and operation of a Security Operation Center, deadline 2027-01-18, <a href=\"https://ted.europa.eu/en/notice/-/detail/873341-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874611-2026</strong>, BIG direkt gesund, Germany, Managed Kubernetes services, deadline 2026-12-28, <a href=\"https://ted.europa.eu/en/notice/-/detail/874611-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874361-2026</strong>, Landeswohlfahrtsverband Hessen, Germany, Citrix installation, support, and operational services, deadline 2027-01-18, <a href=\"https://ted.europa.eu/en/notice/-/detail/874361-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873277-2026</strong>, Bundesamt für Naturschutz, Germany, Development of the funding information system for nature conservation and natural climate protection (FINK), deadline 2027-01-14, <a href=\"https://ted.europa.eu/en/notice/-/detail/873277-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874658-2026</strong>, Netz Niederösterreich GmbH, Austria, Framework agreement for development services in SAP Output, <a href=\"https://ted.europa.eu/en/notice/-/detail/874658-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874272-2026</strong>, Soluvia IT-Services GmbH, Germany, Introduction and operation of a billing platform for the supplier market role, <a href=\"https://ted.europa.eu/en/notice/-/detail/874272-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873360-2026</strong>, IT-Dienstleistungszentrum (IT-DLZ) Saarland, Germany, Procurement and introduction of Computer Aided Facility Management (CAFM) software, <a href=\"https://ted.europa.eu/en/notice/-/detail/873360-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874021-2026</strong>, Bezirk Oberbayern, Germany, Hardware Docker ANLEI, deadline 2027-01-18, <a href=\"https://ted.europa.eu/en/notice/-/detail/874021-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874067-2026</strong>, Landesbetrieb Information und Technik NRW, Germany, Framework agreement for x86 server hardware, deadline 2027-01-05, <a href=\"https://ted.europa.eu/en/notice/-/detail/874067-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873486-2026</strong>, Fraport AG, Germany, Delivery, implementation, migration, and operation of a counter-flow detection system at Terminal 1, <a href=\"https://ted.europa.eu/en/notice/-/detail/873486-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874688-2026</strong>, Kölner Verkehrs-Betriebe AG, Germany, Background system and passenger information forecast system for AFZS, <a href=\"https://ted.europa.eu/en/notice/-/detail/874688-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873741-2026</strong>, studierendenWERK BERLIN, Germany, Modernization of time management software, <a href=\"https://ted.europa.eu/en/notice/-/detail/873741-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873490-2026</strong>, Universität zu Köln, Germany, RDS maintenance services, deadline 2027-01-18, <a href=\"https://ted.europa.eu/en/notice/-/detail/873490-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873822-2026</strong>, Berliner Verkehrsbetriebe, Germany, Maintenance and further development of custom software for quality metrics and performance recording (LEA), <a href=\"https://ted.europa.eu/en/notice/-/detail/873822-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874874-2026</strong>, go.Rheinland GmbH, Germany, Creation of an overall system and operational readiness for the digital booking and access system, <a href=\"https://ted.europa.eu/en/notice/-/detail/874874-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874656-2026</strong>, Stadtverwaltung Cottbus, Germany, Gigabit expansion concession for Cottbus from 2027 to 2029, <a href=\"https://ted.europa.eu/en/notice/-/detail/874656-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874785-2026</strong>, Kliniken der Stadt Köln gGmbH, Germany, VMware licenses, <a href=\"https://ted.europa.eu/en/notice/-/detail/874785-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874182-2026</strong>, Gemeinsamer Bundesausschuss, Germany, Temporary provision of Acrobat licenses, deadline 2027-01-27, <a href=\"https://ted.europa.eu/en/notice/-/detail/874182-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873750-2026</strong>, Österreichische Post AG, Austria, SIEM/SOC software package and services, <a href=\"https://ted.europa.eu/en/notice/-/detail/873750-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874739-2026</strong>, Stadtwerke Karlsruhe Kommunale Dienste GmbH, Germany, XPhone licenses, <a href=\"https://ted.europa.eu/en/notice/-/detail/874739-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873561-2026</strong>, Carl von Ossietzky Universität Oldenburg, Germany, Porting of a numerical simulation model, <a href=\"https://ted.europa.eu/en/notice/-/detail/873561-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873517-2026</strong>, Zentraldienst der Polizei des Landes Brandenburg, Germany, External support for SAP basic operations, <a href=\"https://ted.europa.eu/en/notice/-/detail/873517-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873866-2026</strong>, Deutsche Rentenversicherung Berlin-Brandenburg, Germany, Ansible software support services, <a href=\"https://ted.europa.eu/en/notice/-/detail/873866-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874556-2026</strong>, Technisches Finanzamt Cottbus, Germany, Hardware and software leasing for BS2000 systems, <a href=\"https://ted.europa.eu/en/notice/-/detail/874556-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873516-2026</strong>, BWI GmbH, Germany, Legal publication subscriptions (Beck), <a href=\"https://ted.europa.eu/en/notice/-/detail/873516-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873728-2026</strong>, Werk-statt-Schule e.V., Germany, Digital advisory services within the DigiWohl project, <a href=\"https://ted.europa.eu/en/notice/-/detail/873728-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873756-2026</strong>, Rhein-Main-Verkehrsverbund GmbH, Germany, RMV combo ticket system (wallet, mobile, and print@home), <a href=\"https://ted.europa.eu/en/notice/-/detail/873756-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874145-2026</strong>, Bundesministerium für Inneres, Austria, Services related to the VIS Recast project, estimated value 145,417.50 EUR, <a href=\"https://ted.europa.eu/en/notice/-/detail/874145-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874922-2026</strong>, KfW Bankengruppe, Germany, Framework agreement for market data compliance and optimization consulting and clearing services, <a href=\"https://ted.europa.eu/en/notice/-/detail/874922-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874455-2026</strong>, Fraport AG, Germany, Cooperation agreement between baseline meter operators, deadline 2026-12-22, <a href=\"https://ted.europa.eu/en/notice/-/detail/874455-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873474-2026</strong>, Austrian Power Grid AG, Austria, Requirements engineering test system for IT services, <a href=\"https://ted.europa.eu/en/notice/-/detail/873474-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873949-2026</strong>, Zweckverband der Berufsbildenden Schulen Opladen, Germany, IT service provider maintenance services, <a href=\"https://ted.europa.eu/en/notice/-/detail/873949-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873575-2026</strong>, Stadt Burgdorf, Germany, Framework agreement for IT services for municipal schools, <a href=\"https://ted.europa.eu/en/notice/-/detail/873575-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:874490-2026</strong>, Landkreis Breisgau-Hochschwarzwald, Germany, Innovation and transformation competencies building in SMEs (Zukunft.Raum.Schwarzwald), <a href=\"https://ted.europa.eu/en/notice/-/detail/874490-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873236-2026</strong>, GMH | Gebäudemanagement Hamburg GmbH, Germany, Greenhouse construction including structural engineering services, estimated value 6,275,000.00 EUR, <a href=\"https://ted.europa.eu/en/notice/-/detail/873236-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873779-2026</strong>, BG Klinikum Bergmannstrost Halle gGmbH, Germany, Automated systems for issuing and taking back work clothing, deadline 2027-01-08, <a href=\"https://ted.europa.eu/en/notice/-/detail/873779-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>TED:873253-2026</strong>, Stadtwerke Bad Vilbel GmbH, Germany, Charging infrastructure for battery-electric scheduled buses, <a href=\"https://ted.europa.eu/en/notice/-/detail/873253-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n</ul>\n<h3>Also new (51, not summarised)</h3>\n<ul>\n<li><strong>873230-2026</strong> — Germany – Networking software package – 62-2026-938-EA Rahmenvereinbarung Cisco Enterpriseagreement — buyer: Stadt Regensburg; country: DEU; deadline: 2027-01-14+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/873230-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>873134-2026</strong> — Germany – IT services: consulting, software development, Internet and support – Rahmenvereinbarung Umsetzung Thüringen Road — buyer: Freistaat Thüringen vertreten durch das Thüringer Ministerium für Digitales und Infrastruktur; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/873134-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>873128-2026</strong> — Germany – Software package and information systems – Eviden Access Management — buyer: DRV Bund Einkaufsmanagement; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/873128-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>873101-2026</strong> — Germany – Industry specific software package – SV-KTR-261202-001, Software, Daten für Geschäftspartner-Compliance — buyer: Stadtwerke München GmbH; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/873101-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>873088-2026</strong> — Germany – Servers – KI-System KCCM — buyer: Universitätsmedizin Greifswald KöR; country: DEU; deadline: 2027-01-15+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/873088-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>873061-2026</strong> — Germany – Software package and information systems – Vollwartungsvertrag Brainlab Curve — buyer: Universitätsmedizin Frankfurt am Main; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/873061-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>873019-2026</strong> — Austria – Servers – SSN - Hersteller Boston — buyer: TU Graz ZID; country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/873019-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872865-2026</strong> — Germany – Industry specific software package – Lizenzwandlung DAVID FS LNO SN nach LM_VA — buyer: Landesamt für Umwelt, Landwirtschaft und Geologie; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/872865-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872835-2026</strong> — Germany – World wide web (www) site design services – Website-Betreuung — buyer: NOW GmbH; country: DEU; deadline: 2027-01-19+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/872835-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872824-2026</strong> — Germany – Software package and information systems – Lieferung/Verlängerung von Atlassian Data Center Produkten — buyer: Deutscher Wetterdienst; country: DEU; deadline: 2027-01-15+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/872824-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872818-2026</strong> — Germany – Software package and information systems – Beschaffung Server- und Infrastrukturkomponenten im Auftrag der neu-itec GmbH — buyer: neu-itec GmbH; country: DEU; deadline: 2027-01-26+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/872818-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872793-2026</strong> — Austria – IT services: consulting, software development, Internet and support – Rahmenvereinbarung IT-Dienstleistungen Los 12: IT-Security Beratung Technik — buyer: Salzburg AG für Energie, Verkehr und Telekommunikation; country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/872793-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872779-2026</strong> — Austria – IT services: consulting, software development, Internet and support – Rahmenvereinbarung IT-Dienstleistungen Los 12: IT-Security Beratung Technik — buyer: Salzburg AG für Energie, Verkehr und Telekommunikation; country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/872779-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872733-2026</strong> — Germany – Software package and information systems – Rahmenvereinbarung Adobe ETLA — buyer: Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Vergabestelle IT; country: DEU; deadline: 2026-12-23+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/872733-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872710-2026</strong> — Germany – Training seminars – Bereitstellung einer KI-Kompetenzplattform sowie Durchführung von KI-Grundlagen- und KI-Aufbauqualifizierung — buyer: Neue Wege Kreis Bergstraße - Kommunales Jobcenter -; country: DEU; deadline: 2026-12-21+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/872710-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872546-2026</strong> — Austria – Custom software development services – Neuentwicklung der GIP 2.0 Clientsoftware (Open Source Webanwendung mit WebGIS auf Basis eines Server-APIs) für die Erfassung und Verwaltung von Verkehrsnetzen samt Wartung und Support – GIP 2.0 — buyer: Österreichisches Institut für Verkehrsdateninfrastruktur; country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/872546-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872507-2026</strong> — Austria – Servers – SSN - Hersteller Boston — buyer: TU Graz ZID; country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/872507-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872468-2026</strong> — Germany – IT services: consulting, software development, Internet and support – Thüringer Staatslotterie: Bereitstellung, der laufende Betrieb und Support einer IT-Plattform für eInstant Games — buyer: Thüringer Staatslotterie AöR; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/872468-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872388-2026</strong> — Austria – Software package and information systems – Beschaffung Fallwagenlogistik-Softwarelösung — buyer: Österreichische Gesundheitskasse - ÖGK; country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/872388-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872361-2026</strong> — Germany – IT services: consulting, software development, Internet and support – Konzeption, Entwicklung und Lieferung sowie Pflege und Support der Individualsoftware \"Integriertes Migrantenverwaltungssystem neu\" — buyer: Bayerisches Staatsministerium des Innern, für Sport und Integration (StMI); country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/872361-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872339-2026</strong> — Germany – Internet services – Nennslingen - Ausschreibung Wirtschaftlichkeitslückenmodell - 2.0 — buyer: Nennslingen; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/872339-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872326-2026</strong> — Germany – IT services: consulting, software development, Internet and support – Entwicklungsdienstleistung OutSystems — buyer: FITKO (Föderale IT-Kooperation) AöR; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/872326-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872210-2026</strong> — Germany – Software package and information systems – Matrix42 Lizenzen — buyer: IT des Bezirks Oberbayern GmbH; country: DEU; deadline: 2027-01-19+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/872210-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872191-2026</strong> — Germany – Software package and information systems – Mitarbeitendenportal (Intranet) — buyer: Nord Ost West Informationstechnik GmbH; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/872191-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872185-2026</strong> — Germany – IT services: consulting, software development, Internet and support – IT-Dienstleistungen für das IT-Architekturmanagement — buyer: Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI; country: DEU; deadline: 2027-01-25+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/872185-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872132-2026</strong> — Austria – Software-related services – Rahmenvereinbarung Beratungs- und Unterstützungsleistungen ISMS — buyer: Salzburg AG für Energie, Verkehr und Telekommunikation; country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/872132-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872085-2026</strong> — Germany – Training software package – Einführung und Betrieb eines zentralen Lernmanagementsystems — buyer: Stadt Dorsten; country: DEU; deadline: 2026-12-22+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/872085-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872079-2026</strong> — Austria – IT services: consulting, software development, Internet and support – LAB-2026-126, Zentrales OpenSource Datenbankservice — buyer: Bundesministerium für Wirtschaft, Energie und Tourismus; country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/872079-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872027-2026</strong> — Germany – Software programming and consultancy services – Tracking- und Temperaturmanagement — buyer: Universitätsklinikum Frankfurt; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/872027-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>872013-2026</strong> — Germany – IT services: consulting, software development, Internet and support – Vertrag zur Überlassung des Quellcodes der radbox.nrw-Software — buyer: go.Rheinland GmbH; country: DEU, DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/872013-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871947-2026</strong> — Germany – Computer network services – Beschaffung einer SaaS-basierten Planungslösung zur Ziel-, Maßnahmen- und Budgetplanung — buyer: Germany Trade and Invest Gesellschaft für Außenwirtschaft und Standortmarketing mbH; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/871947-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871925-2026</strong> — Germany – Support services for road transport – Vergabe von Dienstleistungen zur Fahrgastkontrolle, Prüftechnik und Abwicklung des erhöhten Beförderungsentgelts. Ziel ist eine funktionsfähige, diskriminierungsfreie und schnittstellenklare Gesamtleistung aus Kontrolle durch Fachpersonal und technischer beziehungsweise kaufmännischer Abwicklung der erhöhten Beförderungsentgelte (EBE/FN). — buyer: Münchner Verkehrs- und Tarifverbund GmbH; country: DEU; deadline: 2027-01-28+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/871925-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871904-2026</strong> — Germany – IT software package – SOC - Security Operations Center — buyer: Hamburger Energienetze GmbH; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/871904-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871695-2026</strong> — Germany – IT services: consulting, software development, Internet and support – Unterstützungsleistungen für Cloud-Prozesse und Cloud-Migration — buyer: Landesbetrieb Information und Technik NRW; country: DEU; deadline: 2027-01-15+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/871695-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871574-2026</strong> — Germany – Software support services – Verlängerung Veritas Lizenzen Justizbetrieb — buyer: Zentrale Vergabestelle im Bayerischen Landesamt für Steuern; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/871574-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871524-2026</strong> — Germany – Internet services – Bergen - Ausschreibung Wirtschaftlichkeitslückenmodell - 2.0 — buyer: Gemeinde Bergen (in der VG Nennslingen); country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/871524-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871454-2026</strong> — Germany – Software supply services – Einführung einer integrierten Finanzplanung in der SAP Analytics Cloud — buyer: Universitätsklinikum Frankfurt; country: DEU; deadline: 2027-01-15+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/871454-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871306-2026</strong> — Germany – Software package and information systems – Verlängerung Citrix Universal Hybrid Multi Cloud — buyer: München Klinik gGmbH; country: DEU; deadline: 2027-01-18+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/871306-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871286-2026</strong> — Germany – Software package and information systems – Microsoft Enterprise Agreement 2027-2029 — buyer: Stadt Bergisch Gladbach - FB 1-122-; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/871286-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871241-2026</strong> — Germany – Software-related services – Requirements Engineering für Fachanwendungen VIA, WISIA und WISIA Online — buyer: Bundesamt für Naturschutz; country: DEU; deadline: 2026-12-23+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/871241-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871196-2026</strong> — Germany – Network infrastructure – WAN 4.0 — buyer: Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Vergabestelle IT; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/871196-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871103-2026</strong> — Germany – Network equipment – Rahmenvertrag über die Beschaffung und den Service von Arista Komponenten — buyer: Deutsches Elektronen-Synchrotron DESY; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/871103-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871088-2026</strong> — Austria – Servers – SSN - Hersteller IBM — buyer: Stadt Wien (MA 01); country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/871088-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871046-2026</strong> — Germany – Library software package – Beschaffung von Lizenzen und Wartung für die Literaturverwaltungssoftware EndNote — buyer: Forschungszentrum Jülich GmbH; country: DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/871046-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871005-2026</strong> — Germany – IT services: consulting, software development, Internet and support – Rahmenvereinbarung Unterstützung für die Informationssicherheit — buyer: DRV Bund Einkaufsmanagement; country: DEU; deadline: 2027-01-28+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/871005-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>871000-2026</strong> — Germany – Software package and information systems – Verlängerung Veeam Backup Lizenzen (Subskription 5 Jahre) — buyer: Universitätsklinikum Tübingen - Abt. D4; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/871000-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>870995-2026</strong> — Germany – System and support services – Externe Unterstützung technischer FAVIS Betrieb — buyer: Deutsche Bundesbank, Zentralbereich Beschaffungen; country: DEU; deadline: 2026-12-22+01:00 — <a href=\"https://ted.europa.eu/en/notice/-/detail/870995-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>870842-2026</strong> — Austria – Publications – 26-018.528 Abruf Rahmenvereinbarung EBSCO Verlag LOS 1 für die Jahre 2027-2027 — buyer: Universität Wien; country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/870842-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>870789-2026</strong> — Germany – Provider services – Rahmenvereinbarung Umsetzung Thüringen Road — buyer: Freistaat Thüringen vertreten durch das Thüringer Ministerium für Digitales und Infrastruktur; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/870789-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>870732-2026</strong> — Germany – Software package and information systems – Atlassian Lizenzen — buyer: Zentrale Vergabestelle im Bayerischen Landesamt für Steuern; country: DEU — <a href=\"https://ted.europa.eu/en/notice/-/detail/870732-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n<li><strong>870625-2026</strong> — Austria – Software package and information systems – Vmware — buyer: BMI - Sekt IV/Grp DDS/Abt 7; country: AUT — <a href=\"https://ted.europa.eu/en/notice/-/detail/870625-2026\" rel=\"noopener noreferrer nofollow\">ted.europa.eu</a></li>\n</ul>\n<p><em>Source: © European Union, TED (Tenders Electronic Daily), CC BY 4.0. Summaries are machine-generated and modified. (<a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"noopener noreferrer nofollow\">licence</a>). Machine-generated by Omnibrief; <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. Always check the original.</em></p>",
+ "items": [
+  {
+   "topic": "tenders",
+   "key": "TED:874922-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Financial consultancy, financial transaction processing and clearing-house services – Rahmenvertrag Beratung Marktdatencompliance und -optimierung",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874922-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "KfW Bankengruppe",
+    "country": "DEU",
+    "cpv": [
+     "66170000",
+     "66600000",
+     "72320000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874874-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Erstellung eines Gesamtsystems und Herbeiführung der Betriebsbereitschaft des digitalen B+R-Buchungs- und Zugangssystems für die Verbandsgebiete der Zweckverbände Nahverkehr Rheinland, jetzt Zweckverband go.Rheinland, und Nahverkehr Westfalen-Lippe (NWL)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874874-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "go.Rheinland GmbH",
+    "country": "DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-modif"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874785-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – VMware Lizenzen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874785-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Kliniken der Stadt Köln gGmbH",
+    "country": "DEU",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874739-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Communication software package – XPhone Lizenzen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874739-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Stadtwerke Karlsruhe Kommunale Dienste GmbH",
+    "country": "DEU",
+    "cpv": [
+     "48510000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874688-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software-related services – AFZS Hintergrundsystem / AFZS Prognosesystem Fahrgastinformationen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874688-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Kölner Verkehrs-Betriebe AG",
+    "country": "DEU",
+    "cpv": [
+     "72260000",
+     "75000000",
+     "72212462"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874658-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – IT services: consulting, software development, Internet and support – Rahmenvereinbarung über die Durchführung von Entwicklungsleistungen im SAP Output",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874658-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Netz Niederösterreich GmbH",
+    "country": "AUT",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874656-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Telephone and data transmission services – Stadt Cottbus VHVmöTw 228-2026 - Konzession Gigabitausbau Cottbus 2027 - 2029",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874656-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Stadtverwaltung Cottbus",
+    "country": "DEU",
+    "cpv": [
+     "64210000",
+     "32561000",
+     "32562000",
+     "72400000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874611-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – System and support services – Managed Kubernetes Services",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874611-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "BundesInnungskrankenkasse Gesundheit, kurz BIG direkt gesund",
+    "country": "DEU",
+    "cpv": [
+     "72250000"
+    ],
+    "deadline": "2026-12-28+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "9e4acc88e43aede7c87509ffd4ad168649d1faebdeff81313f64e587446bd64a",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874556-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Operating systems – Leasing von Hardware & Software für den BS2000",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874556-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Technisches Finanzamt Cottbus",
+    "country": "DEU",
+    "cpv": [
+     "48620000",
+     "72267000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874545-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Unterstützungsleistungen für die Linux-Systemadministration und Unterstützungsleistungen für Container-Technologien in zwei Losen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874545-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Land Hessen, vertreten durch die Hessische Zentrale für Datenverarbeitung",
+    "country": "DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": "2027-01-21+01:00",
+    "estimated_value": "35076600.00",
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "1038f4590b682077b30a77d97878ef06d521ab7e1423dc5355b62f5bda0028ad",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874490-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Business and management consultancy and related services – „Zukunft.Raum.Schwarzwald“ – Aufbau von Innovationsmethodenkompetenzen und Transformationskompetenzen in KMU",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874490-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Landkreis Breisgau-Hochschwarzwald",
+    "country": "DEU",
+    "cpv": [
+     "79400000",
+     "72000000",
+     "79410000",
+     "79411100"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874455-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Information technology services – Kooperationsvereinbarung zwischen grundzuständigen Messstellenbetreibern",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874455-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Fraport AG",
+    "country": "DEU",
+    "cpv": [
+     "72222300",
+     "38551000"
+    ],
+    "deadline": "2026-12-22+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "533d1097714831e2c08583268e3701cb52d977fe42b6a7a0e0e6c0430b6fc8ca",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874361-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Computer network services – Citrix Installation, Support und Betrieb Vertrag für den LWV Hessen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874361-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Landeswohlfahrtsverband Hessen - Zentrale Vergabestelle",
+    "country": "DEU",
+    "cpv": [
+     "72700000",
+     "72000000"
+    ],
+    "deadline": "2027-01-18+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "011a42bad12edddc081f85bacac17b75f1a3dd3315393b4c0c10582cec0de711",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874272-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software supply services – Einführung und Betrieb einer Billing-Plattform für die Marktrolle Lieferant",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874272-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Soluvia IT-Services GmbH",
+    "country": "DEU",
+    "cpv": [
+     "72268000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874182-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Zeitliche Überlassung von Acrobat Lizenzen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874182-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Gemeinsamer Bundesausschuss",
+    "country": "DEU",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": "2027-01-27+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "3f3f2b9a6c51bf91ac3a84718de43939ed1f3d3e2d5be5b23de6b21c468b7d80",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874145-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – IT services: consulting, software development, Internet and support – Dienstleistungen im Rahmen des Projektes VIS Recast",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874145-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Bundesministerium für Inneres",
+    "country": "AUT",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": null,
+    "estimated_value": "145417.50",
+    "notice_type": "can-standard"
+   },
+   "material_hash": "7f7ac65f28b34516306a7f36e33ff798325cbe2a6fc8e22e3c654b9030d9186d",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874067-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Servers – Rahmenvereinbarung über x86-Serverhardware",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874067-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Landesbetrieb Information und Technik NRW",
+    "country": "DEU",
+    "cpv": [
+     "48820000"
+    ],
+    "deadline": "2027-01-05+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "0244c0cd2f088194994848d65c257e99a6c0ad674453892e3bd8a0df4b28a2e9",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:874021-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Servers – Hardware Docker ANLEI",
+   "url": "https://ted.europa.eu/en/notice/-/detail/874021-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Bezirk Oberbayern",
+    "country": "DEU",
+    "cpv": [
+     "48820000",
+     "48781000",
+     "72220000",
+     "80533100"
+    ],
+    "deadline": "2027-01-18+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "011a42bad12edddc081f85bacac17b75f1a3dd3315393b4c0c10582cec0de711",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873949-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software maintenance and repair services – 2026-0185, IT-Dienstleister Zweckverband der berufsbildenden Schulen Opladen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873949-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Zweckverband der Berufsbildenden Schulen Opladen",
+    "country": "DEU",
+    "cpv": [
+     "72267000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873944-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – IT-Dienstleistungen für das IT-Architekturmanagement",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873944-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
+    "country": "DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": "2027-01-25+01:00",
+    "estimated_value": "32000000.00",
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "854116a870e8b87c41313f03d0730c0154bca2837a7dcd6903cac105556c9142",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873866-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Unterstützungsleistungen Software Ansible (DL 2026-25)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873866-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Deutsche Rentenversicherung Berlin-Brandenburg",
+    "country": "DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873860-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – IT-Dienstleistungen für das IT-Architekturmanagement",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873860-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
+    "country": "DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": "2027-01-25+01:00",
+    "estimated_value": "50000000.00",
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "56f2ea7efd7d1bfd698365345231dea34a29b715c20104848f487d1808c6474e",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873822-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Wartung und Weiterentwicklung einer Individualsoftware für die Erhebung von Qualitätskennzahlen (QKZ) und Leistungserfassung und Auswertung Omnibus und Straßenbahn (LEA)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873822-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Berliner Verkehrsbetriebe, Bereich Einkauf/Materialwirtschaft",
+    "country": "DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "veat"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873779-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Miscellaneous special-purpose machinery – Automatisierte Systeme zur Ausgabe und Rücknahme von Berufskleidung",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873779-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "BG Klinikum Bergmannstrost Halle gGmbH",
+    "country": "DEU",
+    "cpv": [
+     "42990000",
+     "48000000",
+     "51540000",
+     "50530000"
+    ],
+    "deadline": "2027-01-08+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "bac24e78669cc6ee37afb18b025a9f77b70760bb9dde838a6493cc0ddfdfe571",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873756-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software development services – RMV-KombiTicketsystem (Wallet, Mobil und Print@Home)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873756-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Rhein-Main-Verkehrsverbund GmbH",
+    "country": "DEU",
+    "cpv": [
+     "72262000",
+     "72268000",
+     "72263000",
+     "72261000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873750-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – Software package and information systems – RV_SIEM_SOC_NTS_11102022",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873750-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Österreichische Post AG",
+    "country": "AUT",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873741-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Time accounting or human resources software development services – studierendenWERK BERLIN, Modernisierung Zeitwirtschaft",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873741-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "studierendenWERK BERLIN",
+    "country": "DEU",
+    "cpv": [
+     "72212450",
+     "72260000",
+     "72263000",
+     "72268000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873728-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software development services – Werk-statt-Schule e.V. - Digitale Beratungsangebote im Projekt DigiWohl",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873728-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Werk-statt-Schule e.V.",
+    "country": "DEU",
+    "cpv": [
+     "72262000",
+     "72263000",
+     "72221000",
+     "80533100",
+     "92111250"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "pin-only"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873575-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Rahmenvertrag IT-Dienstleistungen für die Schulen der Stadt Burgdorf",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873575-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Stadt Burgdorf",
+    "country": "DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873561-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Custom software development services – Portierung eines numerischen Simulationsmodells",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873561-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Carl von Ossietzky Universität Oldenburg",
+    "country": "DEU",
+    "cpv": [
+     "72230000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "veat"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873517-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software-related services – Externe Unterstützung Support SAP Basisbetrieb für das SAP-System der Polizei Land BB",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873517-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Zentraldienst der Polizei des Landes Brandenburg",
+    "country": "DEU",
+    "cpv": [
+     "72260000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873516-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – 1733-MB-Juristische Fachpublikation (Beck)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873516-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "BWI GmbH",
+    "country": "DEU",
+    "cpv": [
+     "48000000",
+     "48100000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873490-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Maintenance and repair of computer peripherals – Universität zu Köln - RDS-Wartung",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873490-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Universität zu Köln, Abteilung 64 - Einkauf",
+    "country": "DEU",
+    "cpv": [
+     "50323000",
+     "72000000"
+    ],
+    "deadline": "2027-01-18+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "011a42bad12edddc081f85bacac17b75f1a3dd3315393b4c0c10582cec0de711",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873486-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Air traffic control software development services – Lieferung, Implementierung, Migration und Betrieb einer technischen Überwachungstechnologie zur Absicherung der Passagierausgänge A & B im Terminal 1 (Gegenlaufdetektionssystem - GDS)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873486-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Fraport AG",
+    "country": "DEU",
+    "cpv": [
+     "72212121",
+     "35120000",
+     "35125000",
+     "32323500",
+     "72263000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873474-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – IT services: consulting, software development, Internet and support – PRÜFSYSTEM für „IT-Dienstleistungen 2022_2 REQUIREMENTS ENGINEERING“",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873474-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Austrian Power Grid AG",
+    "country": "AUT",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873360-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Facilities management software package – Beschaffung und Einführung einer CAFM-Software (Computer Aided Facility Management) für das Saarland",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873360-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Das Saarland, Bedarfsstelle: Ministerium für Inneres, Bauen und Sport, vertr. d.d. Ministerium für Wirtschaft, Innovation, Digitales und Energie, vertr. d.d. IT-Dienstleistungszentrum (IT-DLZ)",
+    "country": "DEU",
+    "cpv": [
+     "48421000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873341-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Information systems or technology strategic review and planning services – Vergabeverfahren über eine Rahmenvereinbarung für den Aufbau und Betrieb eines Security Operation Centers",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873341-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "BwFuhrparkService GmbH",
+    "country": "DEU",
+    "cpv": [
+     "72222000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873277-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Custom software development services – Entwicklung des Förderinformationssystems Naturschutz und Natürlicher Klimaschutz (FINK)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873277-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Bundesamt für Naturschutz",
+    "country": "DEU",
+    "cpv": [
+     "72230000",
+     "72310000",
+     "72319000"
+    ],
+    "deadline": "2027-01-14+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "6467f17e49a31bd48195dc8a88a83c579989e8bb2d77dd8533dd15a37cce4b1d",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873253-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Chargers – Ladeinfrastruktur für batterieelektrische Linienbusse",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873253-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Stadtwerke Bad Vilbel GmbH",
+    "country": "DEU",
+    "cpv": [
+     "31158000",
+     "31682000",
+     "45315300",
+     "31170000",
+     "31214000",
+     "44320000",
+     "48000000",
+     "45310000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873236-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Structural steelworks – Ohnhorststraße 18 - Gewächshausbau",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873236-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "GMH | Gebäudemanagement Hamburg GmbH",
+    "country": "DEU",
+    "cpv": [
+     "45223210",
+     "41000000",
+     "44000000",
+     "48000000",
+     "45300000",
+     "45232460",
+     "45311000",
+     "45441000"
+    ],
+    "deadline": null,
+    "estimated_value": "6275000.00",
+    "notice_type": "can-standard"
+   },
+   "material_hash": "5fe591bc00b80500e5533c121c3548bee7e4fffe813c25665abbad10c7c93d81",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873230-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Networking software package – 62-2026-938-EA Rahmenvereinbarung Cisco Enterpriseagreement",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873230-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Stadt Regensburg",
+    "country": "DEU",
+    "cpv": [
+     "48210000",
+     "48000000"
+    ],
+    "deadline": "2027-01-14+01:00",
+    "estimated_value": "1260500.00",
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "e3225d331d845edd620c4bb4ef4ae01ce14463e0735326c4387ddce0a44fbd51",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873134-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Rahmenvereinbarung Umsetzung Thüringen Road",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873134-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Freistaat Thüringen vertreten durch das Thüringer Ministerium für Digitales und Infrastruktur",
+    "country": "DEU",
+    "cpv": [
+     "72000000",
+     "72200000",
+     "72212517",
+     "72212900",
+     "72220000",
+     "72222000",
+     "72224000",
+     "72224100"
+    ],
+    "deadline": null,
+    "estimated_value": "1",
+    "notice_type": "can-standard"
+   },
+   "material_hash": "4309e3e9bce6e1e479197f97ddf341cd30379b11d60d971aa267aad9a718ee2d",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873128-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Eviden Access Management",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873128-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "DRV Bund Einkaufsmanagement",
+    "country": "DEU",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873101-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Industry specific software package – SV-KTR-261202-001, Software, Daten für Geschäftspartner-Compliance",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873101-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Stadtwerke München GmbH",
+    "country": "DEU",
+    "cpv": [
+     "48100000",
+     "72260000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873088-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Servers – KI-System KCCM",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873088-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Universitätsmedizin Greifswald KöR",
+    "country": "DEU",
+    "cpv": [
+     "48820000"
+    ],
+    "deadline": "2027-01-15+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "127fb849dc94f7deff7ba8f24e4ac515f25ed51e1ce588271f789a27d42da233",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873061-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Vollwartungsvertrag Brainlab Curve",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873061-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Universitätsmedizin Frankfurt am Main",
+    "country": "DEU",
+    "cpv": [
+     "48000000",
+     "50421000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:873019-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – Servers – SSN - Hersteller Boston",
+   "url": "https://ted.europa.eu/en/notice/-/detail/873019-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "TU Graz ZID",
+    "country": "AUT",
+    "cpv": [
+     "48820000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872865-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Industry specific software package – Lizenzwandlung DAVID FS LNO SN nach LM_VA",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872865-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Landesamt für Umwelt, Landwirtschaft und Geologie",
+    "country": "DEU",
+    "cpv": [
+     "48100000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872835-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – World wide web (www) site design services – Website-Betreuung",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872835-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "NOW GmbH",
+    "country": "DEU",
+    "cpv": [
+     "72413000",
+     "72422000"
+    ],
+    "deadline": "2027-01-19+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "acc6f94d7c7f4b6152aa8cedf6d04c4cdd9213823639c797fc6d6b4c6c51b6dd",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872824-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Lieferung/Verlängerung von Atlassian Data Center Produkten",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872824-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Deutscher Wetterdienst",
+    "country": "DEU",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": "2027-01-15+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "127fb849dc94f7deff7ba8f24e4ac515f25ed51e1ce588271f789a27d42da233",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872818-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Beschaffung Server- und Infrastrukturkomponenten im Auftrag der neu-itec GmbH",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872818-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "neu-itec GmbH",
+    "country": "DEU",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": "2027-01-26+01:00",
+    "estimated_value": "2525200.00",
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "0a32a4e578862c421eb91bf5f2f8e9b7f17e2927b60793ea1f1f7ef93d9f40fb",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872793-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – IT services: consulting, software development, Internet and support – Rahmenvereinbarung IT-Dienstleistungen Los 12: IT-Security Beratung Technik",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872793-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Salzburg AG für Energie, Verkehr und Telekommunikation",
+    "country": "AUT",
+    "cpv": [
+     "72000000",
+     "72200000",
+     "72260000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872779-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – IT services: consulting, software development, Internet and support – Rahmenvereinbarung IT-Dienstleistungen Los 12: IT-Security Beratung Technik",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872779-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Salzburg AG für Energie, Verkehr und Telekommunikation",
+    "country": "AUT",
+    "cpv": [
+     "72000000",
+     "72200000",
+     "72260000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872733-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Rahmenvereinbarung Adobe ETLA",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872733-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Vergabestelle IT",
+    "country": "DEU",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": "2026-12-23+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "d28442945df397917cc1510aea47579df49d9b6a7d48a38ec66a57a6b7a280ac",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872710-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Training seminars – Bereitstellung einer KI-Kompetenzplattform sowie Durchführung von KI-Grundlagen- und KI-Aufbauqualifizierung",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872710-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Neue Wege Kreis Bergstraße - Kommunales Jobcenter -",
+    "country": "DEU",
+    "cpv": [
+     "80522000",
+     "72268000"
+    ],
+    "deadline": "2026-12-21+01:00",
+    "estimated_value": "59100.00",
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "61ea0244c1298ad6739c11d5614f051728bc3fee6c7b3f94622ff0f163f706b2",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872546-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – Custom software development services – Neuentwicklung der GIP 2.0 Clientsoftware (Open Source Webanwendung mit WebGIS auf Basis eines Server-APIs) für die Erfassung und Verwaltung von Verkehrsnetzen samt Wartung und Support – GIP 2.0",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872546-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Österreichisches Institut für Verkehrsdateninfrastruktur",
+    "country": "AUT",
+    "cpv": [
+     "72230000"
+    ],
+    "deadline": null,
+    "estimated_value": "1",
+    "notice_type": "can-standard"
+   },
+   "material_hash": "4309e3e9bce6e1e479197f97ddf341cd30379b11d60d971aa267aad9a718ee2d",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872507-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – Servers – SSN - Hersteller Boston",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872507-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "TU Graz ZID",
+    "country": "AUT",
+    "cpv": [
+     "48820000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872468-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Thüringer Staatslotterie: Bereitstellung, der laufende Betrieb und Support einer IT-Plattform für eInstant Games",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872468-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Thüringer Staatslotterie AöR",
+    "country": "DEU",
+    "cpv": [
+     "72000000",
+     "92351000",
+     "48000000",
+     "92351100",
+     "48911000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872388-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – Software package and information systems – Beschaffung Fallwagenlogistik-Softwarelösung",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872388-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Österreichische Gesundheitskasse - ÖGK",
+    "country": "AUT",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "veat"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872361-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Konzeption, Entwicklung und Lieferung sowie Pflege und Support der Individualsoftware \"Integriertes Migrantenverwaltungssystem neu\"",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872361-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Bayerisches Staatsministerium des Innern, für Sport und Integration (StMI)",
+    "country": "DEU",
+    "cpv": [
+     "72000000",
+     "72230000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-modif"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872339-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Internet services – Nennslingen - Ausschreibung Wirtschaftlichkeitslückenmodell - 2.0",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872339-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Nennslingen",
+    "country": "DEU",
+    "cpv": [
+     "72400000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872326-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Entwicklungsdienstleistung OutSystems",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872326-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "FITKO (Föderale IT-Kooperation) AöR",
+    "country": "DEU",
+    "cpv": [
+     "72000000",
+     "72200000",
+     "72230000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872210-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Matrix42 Lizenzen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872210-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "IT des Bezirks Oberbayern GmbH",
+    "country": "DEU",
+    "cpv": [
+     "48000000",
+     "48517000"
+    ],
+    "deadline": "2027-01-19+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "acc6f94d7c7f4b6152aa8cedf6d04c4cdd9213823639c797fc6d6b4c6c51b6dd",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872191-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Mitarbeitendenportal (Intranet)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872191-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Nord Ost West Informationstechnik GmbH",
+    "country": "DEU",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872185-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – IT-Dienstleistungen für das IT-Architekturmanagement",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872185-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI",
+    "country": "DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": "2027-01-25+01:00",
+    "estimated_value": "36000000.00",
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "8fe0f67279ea5d2c4253f02c7ed682146a4d218cb83fc607cf433ed563912fc8",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872132-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – Software-related services – Rahmenvereinbarung Beratungs- und Unterstützungsleistungen ISMS",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872132-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Salzburg AG für Energie, Verkehr und Telekommunikation",
+    "country": "AUT",
+    "cpv": [
+     "72260000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872085-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Training software package – Einführung und Betrieb eines zentralen Lernmanagementsystems",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872085-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Stadt Dorsten",
+    "country": "DEU",
+    "cpv": [
+     "48931000"
+    ],
+    "deadline": "2026-12-22+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "533d1097714831e2c08583268e3701cb52d977fe42b6a7a0e0e6c0430b6fc8ca",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872079-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – IT services: consulting, software development, Internet and support – LAB-2026-126, Zentrales OpenSource Datenbankservice",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872079-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Bundesministerium für Wirtschaft, Energie und Tourismus",
+    "country": "AUT",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872027-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software programming and consultancy services – Tracking- und Temperaturmanagement",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872027-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Universitätsklinikum Frankfurt",
+    "country": "DEU",
+    "cpv": [
+     "72200000",
+     "38424000",
+     "38931000",
+     "48180000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:872013-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Vertrag zur Überlassung des Quellcodes der radbox.nrw-Software",
+   "url": "https://ted.europa.eu/en/notice/-/detail/872013-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "go.Rheinland GmbH",
+    "country": "DEU, DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871947-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Computer network services – Beschaffung einer SaaS-basierten Planungslösung zur Ziel-, Maßnahmen- und Budgetplanung",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871947-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Germany Trade and Invest Gesellschaft für Außenwirtschaft und Standortmarketing mbH",
+    "country": "DEU",
+    "cpv": [
+     "72700000",
+     "72260000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871925-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Support services for road transport – Vergabe von Dienstleistungen zur Fahrgastkontrolle, Prüftechnik und Abwicklung des erhöhten Beförderungsentgelts. Ziel ist eine funktionsfähige, diskriminierungsfreie und schnittstellenklare Gesamtleistung aus Kontrolle durch Fachpersonal und technischer beziehungsweise kaufmännischer Abwicklung der erhöhten Beförderungsentgelte (EBE/FN).",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871925-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Münchner Verkehrs- und Tarifverbund GmbH",
+    "country": "DEU",
+    "cpv": [
+     "63712000",
+     "79940000",
+     "72260000"
+    ],
+    "deadline": "2027-01-28+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "a05e9c41d5bbad7af0e85b4015f5ec58773713d1c640b4265a3b3191f4c6523d",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871904-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT software package – SOC - Security Operations Center",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871904-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Hamburger Energienetze GmbH",
+    "country": "DEU",
+    "cpv": [
+     "48517000",
+     "48731000",
+     "48732000",
+     "48760000",
+     "48761000",
+     "48781000",
+     "48900000",
+     "72000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871695-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Unterstützungsleistungen für Cloud-Prozesse und Cloud-Migration",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871695-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Landesbetrieb Information und Technik NRW",
+    "country": "DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": "2027-01-15+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "127fb849dc94f7deff7ba8f24e4ac515f25ed51e1ce588271f789a27d42da233",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871574-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software support services – Verlängerung Veritas Lizenzen Justizbetrieb",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871574-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern",
+    "country": "DEU",
+    "cpv": [
+     "72261000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871524-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Internet services – Bergen - Ausschreibung Wirtschaftlichkeitslückenmodell - 2.0",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871524-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Gemeinde Bergen (in der VG Nennslingen)",
+    "country": "DEU",
+    "cpv": [
+     "72400000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871454-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software supply services – Einführung einer integrierten Finanzplanung in der SAP Analytics Cloud",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871454-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Universitätsklinikum Frankfurt",
+    "country": "DEU",
+    "cpv": [
+     "72268000",
+     "72263000"
+    ],
+    "deadline": "2027-01-15+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "127fb849dc94f7deff7ba8f24e4ac515f25ed51e1ce588271f789a27d42da233",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871306-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Verlängerung Citrix Universal Hybrid Multi Cloud",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871306-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "München Klinik gGmbH",
+    "country": "DEU",
+    "cpv": [
+     "48000000",
+     "72268000"
+    ],
+    "deadline": "2027-01-18+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "011a42bad12edddc081f85bacac17b75f1a3dd3315393b4c0c10582cec0de711",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871286-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Microsoft Enterprise Agreement 2027-2029",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871286-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Stadt Bergisch Gladbach - FB 1-122-",
+    "country": "DEU",
+    "cpv": [
+     "48000000",
+     "48300000",
+     "48620000",
+     "72268000",
+     "72267100"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871241-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software-related services – Requirements Engineering für Fachanwendungen VIA, WISIA und WISIA Online",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871241-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Bundesamt für Naturschutz",
+    "country": "DEU",
+    "cpv": [
+     "72260000"
+    ],
+    "deadline": "2026-12-23+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "d28442945df397917cc1510aea47579df49d9b6a7d48a38ec66a57a6b7a280ac",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871196-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Network infrastructure – WAN 4.0",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871196-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Land Niedersachsen vertreten durch IT.Niedersachsen FG 24 - Zentrale Vergabestelle IT",
+    "country": "DEU",
+    "cpv": [
+     "32424000",
+     "32400000",
+     "32413100",
+     "32421000",
+     "32422000",
+     "50312300",
+     "51611100",
+     "64210000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871103-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Network equipment – Rahmenvertrag über die Beschaffung und den Service von Arista Komponenten",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871103-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Deutsches Elektronen-Synchrotron DESY",
+    "country": "DEU",
+    "cpv": [
+     "32420000",
+     "32422000",
+     "32413100",
+     "32424000",
+     "50312300",
+     "72315100"
+    ],
+    "deadline": null,
+    "estimated_value": "7800000.00",
+    "notice_type": "can-standard"
+   },
+   "material_hash": "4f0dce582df5d24801519a7379cb3cf5b48dca77a27fc3df4cd81448f61a743b",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871088-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – Servers – SSN - Hersteller IBM",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871088-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Stadt Wien (MA 01)",
+    "country": "AUT",
+    "cpv": [
+     "48820000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871046-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Library software package – Beschaffung von Lizenzen und Wartung für die Literaturverwaltungssoftware EndNote",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871046-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Forschungszentrum Jülich GmbH",
+    "country": "DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU, DEU",
+    "cpv": [
+     "48160000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871005-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – IT services: consulting, software development, Internet and support – Rahmenvereinbarung Unterstützung für die Informationssicherheit",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871005-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "DRV Bund Einkaufsmanagement",
+    "country": "DEU",
+    "cpv": [
+     "72000000"
+    ],
+    "deadline": "2027-01-28+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "a05e9c41d5bbad7af0e85b4015f5ec58773713d1c640b4265a3b3191f4c6523d",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:871000-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Verlängerung Veeam Backup Lizenzen (Subskription 5 Jahre)",
+   "url": "https://ted.europa.eu/en/notice/-/detail/871000-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Universitätsklinikum Tübingen - Abt. D4",
+    "country": "DEU",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:870995-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – System and support services – Externe Unterstützung technischer FAVIS Betrieb",
+   "url": "https://ted.europa.eu/en/notice/-/detail/870995-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Deutsche Bundesbank, Zentralbereich Beschaffungen",
+    "country": "DEU",
+    "cpv": [
+     "72250000"
+    ],
+    "deadline": "2026-12-22+01:00",
+    "estimated_value": null,
+    "notice_type": "cn-standard"
+   },
+   "material_hash": "533d1097714831e2c08583268e3701cb52d977fe42b6a7a0e0e6c0430b6fc8ca",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:870842-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – Publications – 26-018.528 Abruf Rahmenvereinbarung EBSCO Verlag LOS 1 für die Jahre 2027-2027",
+   "url": "https://ted.europa.eu/en/notice/-/detail/870842-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Universität Wien",
+    "country": "AUT",
+    "cpv": [
+     "22120000",
+     "22200000",
+     "22211000",
+     "79980000",
+     "72320000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:870789-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Provider services – Rahmenvereinbarung Umsetzung Thüringen Road",
+   "url": "https://ted.europa.eu/en/notice/-/detail/870789-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Freistaat Thüringen vertreten durch das Thüringer Ministerium für Digitales und Infrastruktur",
+    "country": "DEU",
+    "cpv": [
+     "72410000",
+     "72224000",
+     "72224100",
+     "72227000",
+     "72250000",
+     "72260000"
+    ],
+    "deadline": null,
+    "estimated_value": "1",
+    "notice_type": "can-standard"
+   },
+   "material_hash": "4309e3e9bce6e1e479197f97ddf341cd30379b11d60d971aa267aad9a718ee2d",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:870732-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Germany – Software package and information systems – Atlassian Lizenzen",
+   "url": "https://ted.europa.eu/en/notice/-/detail/870732-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern",
+    "country": "DEU",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  },
+  {
+   "topic": "tenders",
+   "key": "TED:870625-2026",
+   "source_ids": [
+    "ted_search"
+   ],
+   "title": "Austria – Software package and information systems – Vmware",
+   "url": "https://ted.europa.eu/en/notice/-/detail/870625-2026",
+   "published": "2026-12-16T00:00:00Z",
+   "updated": null,
+   "summary": null,
+   "severity": null,
+   "geo": null,
+   "fields": {
+    "buyer": "BMI - Sekt IV/Grp DDS/Abt 7",
+    "country": "AUT",
+    "cpv": [
+     "48000000"
+    ],
+    "deadline": null,
+    "estimated_value": null,
+    "notice_type": "can-standard"
+   },
+   "material_hash": "71a959e404f6bb875e330ca5c471a6670643ba465b4101c5e6d389d1c5ca71af",
+   "status": "new"
+  }
+ ]
+}
