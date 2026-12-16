@@ -1,21 +1,23 @@
 {
- "degraded_sources": [],
+ "degraded_sources": [
+  "epss"
+ ],
  "included": 0,
- "last_run_utc": "2026-12-16T02:05:33.678786+00:00",
- "last_success_utc": "2026-12-16T02:05:33.678786+00:00",
+ "last_run_utc": "2026-12-16T03:05:32.768347+00:00",
+ "last_success_utc": "2026-12-16T03:05:32.768347+00:00",
  "llm": {
   "vulns": "skipped"
  },
- "new_records": 565,
+ "new_records": 515,
  "publishers": {
   "atom": "ok",
   "telegram": "ok"
  },
  "sources": {
   "cisa-kev": "ok",
-  "epss": "ok",
+  "epss": "failed",
   "ghsa": "ok",
   "nvd": "ok"
  },
- "status": "ok"
+ "status": "degraded"
 }
