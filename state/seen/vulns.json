@@ -2972,7 +2972,7 @@
   "first_seen": "2026-11-26T12:05:21.862566Z",
   "kev": true,
   "last_material_change": "2026-12-15T18:05:26.508087Z",
-  "last_seen": "2026-12-16T01:05:19.282823Z",
+  "last_seen": "2026-12-16T02:05:19.547288Z",
   "patched": [],
   "severity": "critical"
  },
@@ -11335,7 +11335,7 @@
   "first_seen": "2026-12-15T18:05:26.508087Z",
   "kev": true,
   "last_material_change": "2026-12-15T18:05:26.508087Z",
-  "last_seen": "2026-12-16T01:05:19.282823Z",
+  "last_seen": "2026-12-16T02:05:19.547288Z",
   "patched": [],
   "severity": null
  },
@@ -12607,7 +12607,7 @@
   "first_seen": "2026-12-15T21:05:23.127625Z",
   "kev": false,
   "last_material_change": "2026-12-15T21:05:23.127625Z",
-  "last_seen": "2026-12-16T01:05:19.282823Z",
+  "last_seen": "2026-12-16T02:05:19.547288Z",
   "patched": [],
   "severity": "high"
  },
@@ -12616,7 +12616,7 @@
   "first_seen": "2026-12-15T21:05:23.127625Z",
   "kev": false,
   "last_material_change": "2026-12-15T21:05:23.127625Z",
-  "last_seen": "2026-12-16T01:05:19.282823Z",
+  "last_seen": "2026-12-16T02:05:19.547288Z",
   "patched": [],
   "severity": "high"
  },
@@ -12625,7 +12625,7 @@
   "first_seen": "2026-12-15T21:05:23.127625Z",
   "kev": false,
   "last_material_change": "2026-12-15T21:05:23.127625Z",
-  "last_seen": "2026-12-16T01:05:19.282823Z",
+  "last_seen": "2026-12-16T02:05:19.547288Z",
   "patched": [],
   "severity": "high"
  },
