@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u6ij",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.5 earthquake — 22 km NNE of Sincik, Turkey",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij",
+  "published": "2026-12-16T10:45:38.117000Z",
+  "updated": "2026-12-16T11:08:19.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 38.2096,
+   "lon": 38.7375,
+   "depth_km": 10.0
+  },
+  "fields": {
+   "magnitude": 4.5,
+   "mag_type": "mwr",
+   "place": "22 km NNE of Sincik, Turkey",
+   "country": "Turkey",
+   "depth_km": 10,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "02b4137898987b694d9ae88f429b8814a48381a9c5a85a3800f16d757169a938",
+  "status": "new"
+ }
+]
