@@ -1,0 +1,169 @@
+{
+ "topic": "vulns",
+ "run_id": "20261216T040518Z",
+ "created_utc": "2026-12-16T04:05:18.122553Z",
+ "title": "Vulnerability digest — 16 Dec 2026, 05:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2026-133408**, wedevs ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce, allows Privilege Escalation via Administrator Account Takeover in versions up to and including 2.0.1 due to missing ownership or role checks and improper handling of the `email` parameter. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-133408](https://nvd.nist.gov/vuln/detail/CVE-2026-133408), [https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/API/ContactsController.php#L177](https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/API/ContactsController.php#L177), [https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/API/ContactsController.php#L295](https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/API/ContactsController.php#L295)\n- **CVE-2026-133331**, teamfunnelkit FunnelKit Payment Gateway for Stripe WooCommerce, is vulnerable to Stored Cross-Site Scripting in all versions up to and including 1.17.0 via the 'error[message]' parameter due to insufficient input sanitization and output escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-133331](https://nvd.nist.gov/vuln/detail/CVE-2026-133331), [https://plugins.trac.wordpress.org/browser/funnelkit-stripe-woo-payment-gateway/tags/1.16.0.1/includes/abstract-payment-gateway.php#L3465](https://plugins.trac.wordpress.org/browser/funnelkit-stripe-woo-payment-gateway/tags/1.16.0.1/includes/abstract-payment-gateway.php#L3465), [https://plugins.trac.wordpress.org/browser/funnelkit-stripe-woo-payment-gateway/tags/1.16.0.1/includes/ajax.php#L247](https://plugins.trac.wordpress.org/browser/funnelkit-stripe-woo-payment-gateway/tags/1.16.0.1/includes/ajax.php#L247)\n- **CVE-2026-136595**, wedevs ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce, is vulnerable to Stored Cross-Site Scripting in versions up to and including 2.0.1 via the mapped email field parameter due to insufficient input sanitization and output escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-136595](https://nvd.nist.gov/vuln/detail/CVE-2026-136595), [https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/functions.php#L634](https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/functions.php#L634), [https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/modules/crm/includes/ContactForms/CF7.php#L114](https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/modules/crm/includes/ContactForms/CF7.php#L114)\n- **CVE-2026-142484**, john-dagelmore GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI, is vulnerable to Stored Cross-Site Scripting in versions up to and including 2.35 via the 'translations' parameter due to insufficient input sanitization and output escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-142484](https://nvd.nist.gov/vuln/detail/CVE-2026-142484), [https://plugins.trac.wordpress.org/browser/gptranslate/tags/2.35/gptranslate.php#L2213](https://plugins.trac.wordpress.org/browser/gptranslate/tags/2.35/gptranslate.php#L2213), [https://plugins.trac.wordpress.org/browser/gptranslate/tags/2.35/gptranslate.php#L4088](https://plugins.trac.wordpress.org/browser/gptranslate/tags/2.35/gptranslate.php#L4088)\n- **CVE-2026-145549**, wpswings Event Tickets Manager for WooCommerce, is vulnerable to Stored Cross-Site Scripting in versions up to and including 1.6.2 via event ticket fields due to insufficient input sanitization and output escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-145549](https://nvd.nist.gov/vuln/detail/CVE-2026-145549), [https://plugins.trac.wordpress.org/browser/event-tickets-manager-for-woocommerce/tags/1.6.2/public/class-event-tickets-manager-for-woocommerce-public.php#L297](https://plugins.trac.wordpress.org/browser/event-tickets-manager-for-woocommerce/tags/1.6.2/public/class-event-tickets-manager-for-woocommerce-public.php#L297), [https://plugins.trac.wordpress.org/browser/event-tickets-manager-for-woocommerce/tags/1.6.2/public/class-event-tickets-manager-for-woocommerce-public.php#L408](https://plugins.trac.wordpress.org/browser/event-tickets-manager-for-woocommerce/tags/1.6.2/public/class-event-tickets-manager-for-woocommerce-public.php#L408)\n- **CVE-2026-146672**, webtoffee WebToffee eCommerce Marketing Automation – Email marketing, Popups, Email customizer, is vulnerable to Stored Cross-Site Scripting in versions up to and including 2.1.8 via the 'billing_address.first_name' parameter due to insufficient input sanitization and output escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-146672](https://nvd.nist.gov/vuln/detail/CVE-2026-146672), [https://plugins.trac.wordpress.org/browser/decorator-woocommerce-email-customizer/tags/2.1.8/includes/classes/rp-decorator-preview.class.php#L108](https://plugins.trac.wordpress.org/browser/decorator-woocommerce-email-customizer/tags/2.1.8/includes/classes/rp-decorator-preview.class.php#L108), [https://plugins.trac.wordpress.org/browser/decorator-woocommerce-email-customizer/tags/2.1.8/includes/classes/rp-decorator-preview.class.php#L1217](https://plugins.trac.wordpress.org/browser/decorator-woocommerce-email-customizer/tags/2.1.8/includes/classes/rp-decorator-preview.class.php#L1217)\n- **CVE-2026-151961**, kpumuk CodeColorer, is vulnerable to Stored Cross-Site Scripting in versions up to and including 0.12.1 via the 'comment' parameter due to insufficient input sanitization and output escaping. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-151961](https://nvd.nist.gov/vuln/detail/CVE-2026-151961), [https://github.com/kpumuk/codecolorer/pull/95](https://github.com/kpumuk/codecolorer/pull/95), [https://plugins.trac.wordpress.org/browser/codecolorer/tags/0.12.1/codecolorer-core.php#L170](https://plugins.trac.wordpress.org/browser/codecolorer/tags/0.12.1/codecolorer-core.php#L170)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-133408</strong>, wedevs ERP: Complete HR, Accounting &amp; CRM Suite Built for WooCommerce, allows Privilege Escalation via Administrator Account Takeover in versions up to and including 2.0.1 due to missing ownership or role checks and improper handling of the <code>email</code> parameter. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133408\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/API/ContactsController.php#L177\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/API/ContactsController.php#L295\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-133331</strong>, teamfunnelkit FunnelKit Payment Gateway for Stripe WooCommerce, is vulnerable to Stored Cross-Site Scripting in all versions up to and including 1.17.0 via the 'error[message]' parameter due to insufficient input sanitization and output escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133331\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/funnelkit-stripe-woo-payment-gateway/tags/1.16.0.1/includes/abstract-payment-gateway.php#L3465\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/funnelkit-stripe-woo-payment-gateway/tags/1.16.0.1/includes/ajax.php#L247\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-136595</strong>, wedevs ERP: Complete HR, Accounting &amp; CRM Suite Built for WooCommerce, is vulnerable to Stored Cross-Site Scripting in versions up to and including 2.0.1 via the mapped email field parameter due to insufficient input sanitization and output escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136595\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/functions.php#L634\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/modules/crm/includes/ContactForms/CF7.php#L114\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-142484</strong>, john-dagelmore GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI, is vulnerable to Stored Cross-Site Scripting in versions up to and including 2.35 via the 'translations' parameter due to insufficient input sanitization and output escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142484\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/gptranslate/tags/2.35/gptranslate.php#L2213\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/gptranslate/tags/2.35/gptranslate.php#L4088\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-145549</strong>, wpswings Event Tickets Manager for WooCommerce, is vulnerable to Stored Cross-Site Scripting in versions up to and including 1.6.2 via event ticket fields due to insufficient input sanitization and output escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-145549\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/event-tickets-manager-for-woocommerce/tags/1.6.2/public/class-event-tickets-manager-for-woocommerce-public.php#L297\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/event-tickets-manager-for-woocommerce/tags/1.6.2/public/class-event-tickets-manager-for-woocommerce-public.php#L408\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-146672</strong>, webtoffee WebToffee eCommerce Marketing Automation – Email marketing, Popups, Email customizer, is vulnerable to Stored Cross-Site Scripting in versions up to and including 2.1.8 via the 'billing_address.first_name' parameter due to insufficient input sanitization and output escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-146672\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://plugins.trac.wordpress.org/browser/decorator-woocommerce-email-customizer/tags/2.1.8/includes/classes/rp-decorator-preview.class.php#L108\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a>, <a href=\"https://plugins.trac.wordpress.org/browser/decorator-woocommerce-email-customizer/tags/2.1.8/includes/classes/rp-decorator-preview.class.php#L1217\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-151961</strong>, kpumuk CodeColorer, is vulnerable to Stored Cross-Site Scripting in versions up to and including 0.12.1 via the 'comment' parameter due to insufficient input sanitization and output escaping. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-151961\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://github.com/kpumuk/codecolorer/pull/95\" rel=\"noopener noreferrer nofollow\">github.com</a>, <a href=\"https://plugins.trac.wordpress.org/browser/codecolorer/tags/0.12.1/codecolorer-core.php#L170\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-133408",
+   "aliases": [],
+   "title": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Privilege Escal…",
+   "product": "wedevs ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133408",
+    "https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/API/ContactsController.php#L177",
+    "https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/API/ContactsController.php#L295"
+   ],
+   "summarised": true,
+   "published": "2026-12-16T03:17:49.713000Z",
+   "kev_date_added": null,
+   "match_text": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 2.0.1 The `create_contact` handler registered on the `POST /erp/v1/crm/contacts` REST endpoint performs no ownership or role check on the attacker-supplied `id` parameter — only a bare `erp_crm_add_contact` capability check — and, unlike its `update_contact` counterpart, does not strip `email` from the data passed to `erp_insert_people()`, which performs an upsert that silently loads any existing people record whose `id` matches and resolves that record's linked WordPress user via `wp_parse_args`. This makes it possible for authenticated attackers with CRM Agent-level access (or any role carrying the `erp_crm_add_contact` capability) to overwrite the account email address of any WordPress user tied to an ERP people record — including the site Administrator — via `wp_update_user()`, and then complete WordPress's standard password-reset flow to that attacker-controlled address to fully take over the Administrator account. Note that although the schema marks `id` as readonly, `WP_REST_Request` still surfaces raw JSON body parameters, so the readonly designation provides no actual enforcement barrier. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.\nwedevs ERP: Complete HR, ",
+   "core_text": "wedevs ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-133331",
+   "aliases": [],
+   "title": "The FunnelKit Payment Gateway for Stripe WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting v…",
+   "product": "teamfunnelkit FunnelKit Payment Gateway for Stripe WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-133331",
+    "https://plugins.trac.wordpress.org/browser/funnelkit-stripe-woo-payment-gateway/tags/1.16.0.1/includes/abstract-payment-gateway.php#L3465",
+    "https://plugins.trac.wordpress.org/browser/funnelkit-stripe-woo-payment-gateway/tags/1.16.0.1/includes/ajax.php#L247"
+   ],
+   "summarised": true,
+   "published": "2026-12-16T03:17:49.330000Z",
+   "kev_date_added": null,
+   "match_text": "The FunnelKit Payment Gateway for Stripe WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'error[message]' parameter in all versions up to, and including, 1.17.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The endpoint is gated by a nonce that is publicly emitted to anonymous visitors on the checkout page and an order ownership check that an attacker can satisfy for a guest order they themselves placed, making the full exploit chain accessible to any unauthenticated visitor when guest checkout and the Stripe card gateway are enabled.\nteamfunnelkit FunnelKit Payment Gateway for Stripe WooCommerce",
+   "core_text": "teamfunnelkit FunnelKit Payment Gateway for Stripe WooCommerce"
+  },
+  {
+   "id": "CVE-2026-136595",
+   "aliases": [],
+   "title": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Si…",
+   "product": "wedevs ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136595",
+    "https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/includes/functions.php#L634",
+    "https://plugins.trac.wordpress.org/browser/erp/tags/2.0.0/modules/crm/includes/ContactForms/CF7.php#L114"
+   ],
+   "summarised": true,
+   "published": "2026-12-16T03:17:49.910000Z",
+   "kev_date_added": null,
+   "match_text": "The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'mapped email field (e.g. your-email)' parameter in all versions up to, and including, 2.0.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the site to have a Contact Form 7 form configured with the ERP CRM integration mapping the email field to contact records, which is a documented, UI-driven setup supported by the plugin.\nwedevs ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce",
+   "core_text": "wedevs ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-142484",
+   "aliases": [],
+   "title": "The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is v…",
+   "product": "john-dagelmore GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142484",
+    "https://plugins.trac.wordpress.org/browser/gptranslate/tags/2.35/gptranslate.php#L2213",
+    "https://plugins.trac.wordpress.org/browser/gptranslate/tags/2.35/gptranslate.php#L4088"
+   ],
+   "summarised": true,
+   "published": "2026-12-16T03:17:50.100000Z",
+   "kev_date_added": null,
+   "match_text": "The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'translations' parameter in all versions up to, and including, 2.35 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The REST endpoint's permission callback relies solely on an API secret and wp_rest nonce that the plugin prints in inline JavaScript on every frontend page load, making both values freely available to unauthenticated visitors and rendering the auth gate ineffective.\njohn-dagelmore GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI",
+   "core_text": "john-dagelmore GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI"
+  },
+  {
+   "id": "CVE-2026-145549",
+   "aliases": [],
+   "title": "The Event Tickets Manager for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via event ti…",
+   "product": "wpswings Event Tickets Manager for WooCommerce",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-145549",
+    "https://plugins.trac.wordpress.org/browser/event-tickets-manager-for-woocommerce/tags/1.6.2/public/class-event-tickets-manager-for-woocommerce-public.php#L297",
+    "https://plugins.trac.wordpress.org/browser/event-tickets-manager-for-woocommerce/tags/1.6.2/public/class-event-tickets-manager-for-woocommerce-public.php#L408"
+   ],
+   "summarised": true,
+   "published": "2026-12-16T03:17:50.287000Z",
+   "kev_date_added": null,
+   "match_text": "The Event Tickets Manager for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via event ticket fields (any wps_etmfw_* parameter accepted by wps_etmfw_cart_item_data) in versions up to, and including, 1.6.2. This is due to insufficient input sanitization and output escaping on attacker-supplied values written to order item meta by wps_etmfw_create_order_line_item(): sanitize_text_field() strips bare <tag> sequences but preserves '< tag>' (space after '<') and HTML entities, and the public wps_etwmfw_atc_nonce that gates the save is emitted to every visitor on the event product page. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user, such as an administrator or shop manager, accesses an injected order on the WooCommerce admin order edit screen.\nwpswings Event Tickets Manager for WooCommerce",
+   "core_text": "wpswings Event Tickets Manager for WooCommerce"
+  },
+  {
+   "id": "CVE-2026-146672",
+   "aliases": [],
+   "title": "The WebToffee eCommerce Marketing Automation – Email marketing, Popups, Email customizer plugin for WordPress is vulnera…",
+   "product": "webtoffee WebToffee eCommerce Marketing Automation – Email marketing, Popups, Email customizer",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146672",
+    "https://plugins.trac.wordpress.org/browser/decorator-woocommerce-email-customizer/tags/2.1.8/includes/classes/rp-decorator-preview.class.php#L108",
+    "https://plugins.trac.wordpress.org/browser/decorator-woocommerce-email-customizer/tags/2.1.8/includes/classes/rp-decorator-preview.class.php#L1217"
+   ],
+   "summarised": true,
+   "published": "2026-12-16T03:17:50.477000Z",
+   "kev_date_added": null,
+   "match_text": "The WebToffee eCommerce Marketing Automation – Email marketing, Popups, Email customizer plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_address.first_name' parameter in all versions up to, and including, 2.1.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the WooCommerce New Order email type to be configured as Plain text (a non-default setting), as the HTML email type renders the stored entity-encoded payload as inert text rather than live markup.\nwebtoffee WebToffee eCommerce Marketing Automation – Email marketing, Popups, Email customizer",
+   "core_text": "webtoffee WebToffee eCommerce Marketing Automation – Email marketing, Popups, Email customizer"
+  },
+  {
+   "id": "CVE-2026-151961",
+   "aliases": [],
+   "title": "The CodeColorer plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all ver…",
+   "product": "kpumuk CodeColorer",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-151961",
+    "https://github.com/kpumuk/codecolorer/pull/95",
+    "https://plugins.trac.wordpress.org/browser/codecolorer/tags/0.12.1/codecolorer-core.php#L170"
+   ],
+   "summarised": true,
+   "published": "2026-12-16T03:17:55.550000Z",
+   "kev_date_added": null,
+   "match_text": "The CodeColorer plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 0.12.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires comment auto-approval to be enabled (or the attacker to have a previously approved comment) and a page carrying a Latest Comments block configured for Full comment display, as the plugin's display-time sanitizer is registered only on the comment_text filter and does not execute when content is retrieved via get_comment_text() — the render path used by that block.\nkpumuk CodeColorer",
+   "core_text": "kpumuk CodeColorer"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
