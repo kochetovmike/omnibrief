@@ -1,0 +1,198 @@
+{
+ "topic": "vulns",
+ "run_id": "20261217T220535Z",
+ "created_utc": "2026-12-17T22:05:35.831948Z",
+ "title": "Vulnerability digest — 17 Dec 2026, 23:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2024-37152** (Updated - fix released: go:github.com/argoproj/argo-cd/v2@2.10.12, go:github.com/argoproj/argo-cd/v2@2.11.3, go:github.com/argoproj/argo-cd/v2@2.9.17), Argo Project Argo CD, This vulnerability allows unauthorized access to sensitive settings exposed by the /api/v1/settings endpoint without authentication. Fix is available in versions 2.9.17, 2.10.12, and 2.11.3. Links: [https://nvd.nist.gov/vuln/detail/CVE-2024-37152](https://nvd.nist.gov/vuln/detail/CVE-2024-37152), [https://github.com/argoproj/argo-cd/security/advisories/GHSA-87p9-x75h-p4j2](https://github.com/argoproj/argo-cd/security/advisories/GHSA-87p9-x75h-p4j2), [https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-155243**, Google Chrome, A use-after-free vulnerability in XML allows a remote attacker to execute arbitrary code inside the sandbox using a crafted HTML page. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-155243](https://nvd.nist.gov/vuln/detail/CVE-2026-155243), [https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html), [https://issues.chromium.org/issues/573566109](https://issues.chromium.org/issues/573566109)\n- **CVE-2026-155249**, Google Chrome, A buffer overflow in Media allows a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-155249](https://nvd.nist.gov/vuln/detail/CVE-2026-155249), [https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html), [https://issues.chromium.org/issues/589800522](https://issues.chromium.org/issues/589800522)\n- **CVE-2026-155253**, Google Chrome, A use-after-free flaw in Browser permits a remote attacker to execute arbitrary code outside the sandbox through social engineering and a crafted Chrome extension. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-155253](https://nvd.nist.gov/vuln/detail/CVE-2026-155253), [https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html), [https://issues.chromium.org/issues/591440936](https://issues.chromium.org/issues/591440936)\n- **CVE-2026-155254**, Google Chrome, A use-after-free issue in Layout enables a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-155254](https://nvd.nist.gov/vuln/detail/CVE-2026-155254), [https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html), [https://issues.chromium.org/issues/591885428](https://issues.chromium.org/issues/591885428)\n- **CVE-2026-155247**, Google Chrome, A use-after-free vulnerability in Prerender lets a remote attacker who has compromised the renderer process potentially execute arbitrary code outside the sandbox via a crafted HTML page. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-155247](https://nvd.nist.gov/vuln/detail/CVE-2026-155247), [https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html), [https://issues.chromium.org/issues/588924711](https://issues.chromium.org/issues/588924711)\n- **CVE-2026-155248**, Google Chrome, A use-after-free flaw in FileSystem allows a remote attacker who has compromised the renderer process to execute arbitrary code outside the sandbox using a crafted HTML page. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-155248](https://nvd.nist.gov/vuln/detail/CVE-2026-155248), [https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html), [https://issues.chromium.org/issues/589455408](https://issues.chromium.org/issues/589455408)\n- **CVE-2026-155255**, Google Chrome, A non-equivalent data transformation issue in TrustedWebActivities on Android lets a local attacker potentially execute arbitrary code outside the sandbox via a co-installed app. Links: [https://nvd.nist.gov/vuln/detail/CVE-2026-155255](https://nvd.nist.gov/vuln/detail/CVE-2026-155255), [https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html), [https://issues.chromium.org/issues/595879738](https://issues.chromium.org/issues/595879738)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2024-37152</strong> (Updated - fix released: go:github.com/argoproj/argo-cd/v2@2.10.12, go:github.com/argoproj/argo-cd/v2@2.11.3, go:github.com/argoproj/argo-cd/v2@2.9.17), Argo Project Argo CD, This vulnerability allows unauthorized access to sensitive settings exposed by the /api/v1/settings endpoint without authentication. Fix is available in versions 2.9.17, 2.10.12, and 2.11.3. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2024-37152\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://github.com/argoproj/argo-cd/security/advisories/GHSA-87p9-x75h-p4j2\" rel=\"noopener noreferrer nofollow\">github.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-155243</strong>, Google Chrome, A use-after-free vulnerability in XML allows a remote attacker to execute arbitrary code inside the sandbox using a crafted HTML page. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155243\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html\" rel=\"noopener noreferrer nofollow\">chromereleases.googleblog.com</a>, <a href=\"https://issues.chromium.org/issues/573566109\" rel=\"noopener noreferrer nofollow\">issues.chromium.org</a></li>\n<li><strong>CVE-2026-155249</strong>, Google Chrome, A buffer overflow in Media allows a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155249\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html\" rel=\"noopener noreferrer nofollow\">chromereleases.googleblog.com</a>, <a href=\"https://issues.chromium.org/issues/589800522\" rel=\"noopener noreferrer nofollow\">issues.chromium.org</a></li>\n<li><strong>CVE-2026-155253</strong>, Google Chrome, A use-after-free flaw in Browser permits a remote attacker to execute arbitrary code outside the sandbox through social engineering and a crafted Chrome extension. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155253\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html\" rel=\"noopener noreferrer nofollow\">chromereleases.googleblog.com</a>, <a href=\"https://issues.chromium.org/issues/591440936\" rel=\"noopener noreferrer nofollow\">issues.chromium.org</a></li>\n<li><strong>CVE-2026-155254</strong>, Google Chrome, A use-after-free issue in Layout enables a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155254\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html\" rel=\"noopener noreferrer nofollow\">chromereleases.googleblog.com</a>, <a href=\"https://issues.chromium.org/issues/591885428\" rel=\"noopener noreferrer nofollow\">issues.chromium.org</a></li>\n<li><strong>CVE-2026-155247</strong>, Google Chrome, A use-after-free vulnerability in Prerender lets a remote attacker who has compromised the renderer process potentially execute arbitrary code outside the sandbox via a crafted HTML page. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155247\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html\" rel=\"noopener noreferrer nofollow\">chromereleases.googleblog.com</a>, <a href=\"https://issues.chromium.org/issues/588924711\" rel=\"noopener noreferrer nofollow\">issues.chromium.org</a></li>\n<li><strong>CVE-2026-155248</strong>, Google Chrome, A use-after-free flaw in FileSystem allows a remote attacker who has compromised the renderer process to execute arbitrary code outside the sandbox using a crafted HTML page. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155248\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html\" rel=\"noopener noreferrer nofollow\">chromereleases.googleblog.com</a>, <a href=\"https://issues.chromium.org/issues/589455408\" rel=\"noopener noreferrer nofollow\">issues.chromium.org</a></li>\n<li><strong>CVE-2026-155255</strong>, Google Chrome, A non-equivalent data transformation issue in TrustedWebActivities on Android lets a local attacker potentially execute arbitrary code outside the sandbox via a co-installed app. Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155255\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html\" rel=\"noopener noreferrer nofollow\">chromereleases.googleblog.com</a>, <a href=\"https://issues.chromium.org/issues/595879738\" rel=\"noopener noreferrer nofollow\">issues.chromium.org</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2024-37152",
+   "aliases": [
+    "GHSA-87p9-x75h-p4j2"
+   ],
+   "title": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "product": "Argo Project Argo CD",
+   "severity": "medium",
+   "cvss": 5.3,
+   "kev": true,
+   "epss_percentile": 0.97397,
+   "status": "updated",
+   "changes": [
+    "fix released: go:github.com/argoproj/argo-cd/v2@2.10.12, go:github.com/argoproj/argo-cd/v2@2.11.3, go:github.com/argoproj/argo-cd/v2@2.9.17"
+   ],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+    "https://github.com/argoproj/argo-cd/security/advisories/GHSA-87p9-x75h-p4j2",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": "2024-06-06T21:27:43Z",
+   "kev_date_added": "2026-12-16",
+   "match_text": "Argo Project Argo CD Improper Authentication Vulnerability\n# Summary\nThe CVE allows unauthorized access to the sensitive settings exposed by  /api/v1/settings endpoint without authentication. \n\n# Details\n## **Unauthenticated Access:**\n\n### Endpoint: /api/v1/settings\nDescription: This endpoint is accessible without any form of authentication as expected. All sensitive settings are hidden except `passwordPattern`. \n\nPatches\nA patch for this vulnerability has been released in the following Argo CD versions:\n\nv2.11.3\nv2.10.12\nv2.9.17\n\n\n# Impact\n## Unauthenticated Access:\n\n* Type: Unauthorized Information Disclosure.\n* Affected Parties: All users and administrators of the Argo CD instance.\n* Potential Risks: Exposure of sensitive configuration data, including but not limited to deployment settings, security configurations, and internal network information.\nArgo Project Argo CD\ngo:github.com/argoproj/argo-cd/v2\ngo github.com/argoproj/argo-cd/v2\ngo github.com/argoproj/argo-cd/v2\ngo github.com/argoproj/argo-cd/v2",
+   "core_text": "Argo Project Argo CD\ngo:github.com/argoproj/argo-cd/v2\ngo github.com/argoproj/argo-cd/v2\ngo github.com/argoproj/argo-cd/v2\ngo github.com/argoproj/argo-cd/v2\nArgo Project Argo CD Improper Authentication Vulnerability"
+  },
+  {
+   "id": "CVE-2026-155243",
+   "aliases": [],
+   "title": "Use after free in XML in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code insid…",
+   "product": "Google Chrome",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155243",
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "https://issues.chromium.org/issues/573566109"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T20:18:35.100000Z",
+   "kev_date_added": null,
+   "match_text": "Use after free in XML in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)\nGoogle Chrome",
+   "core_text": "Google Chrome"
+  },
+  {
+   "id": "CVE-2026-155249",
+   "aliases": [],
+   "title": "Buffer overflow in Media in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code in…",
+   "product": "Google Chrome",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155249",
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "https://issues.chromium.org/issues/589800522"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T20:18:35.907000Z",
+   "kev_date_added": null,
+   "match_text": "Buffer overflow in Media in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)\nGoogle Chrome",
+   "core_text": "Google Chrome"
+  },
+  {
+   "id": "CVE-2026-155253",
+   "aliases": [],
+   "title": "Use after free in Browser in Google Chrome prior to 159.0.8154.112 allowed a remote attacker leveraging social engineeri…",
+   "product": "Google Chrome",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155253",
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "https://issues.chromium.org/issues/591440936"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T20:18:36.523000Z",
+   "kev_date_added": null,
+   "match_text": "Use after free in Browser in Google Chrome prior to 159.0.8154.112 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)\nGoogle Chrome",
+   "core_text": "Google Chrome"
+  },
+  {
+   "id": "CVE-2026-155254",
+   "aliases": [],
+   "title": "Use after free in Layout in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to potentially execute arbit…",
+   "product": "Google Chrome",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155254",
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "https://issues.chromium.org/issues/591885428"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T20:18:36.653000Z",
+   "kev_date_added": null,
+   "match_text": "Use after free in Layout in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)\nGoogle Chrome",
+   "core_text": "Google Chrome"
+  },
+  {
+   "id": "CVE-2026-155247",
+   "aliases": [],
+   "title": "Use after free in Prerender in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the r…",
+   "product": "Google Chrome",
+   "severity": "high",
+   "cvss": 8.3,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155247",
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "https://issues.chromium.org/issues/588924711"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T20:18:35.647000Z",
+   "kev_date_added": null,
+   "match_text": "Use after free in Prerender in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)\nGoogle Chrome",
+   "core_text": "Google Chrome"
+  },
+  {
+   "id": "CVE-2026-155248",
+   "aliases": [],
+   "title": "Use after free in FileSystem in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the …",
+   "product": "Google Chrome",
+   "severity": "high",
+   "cvss": 8.3,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155248",
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "https://issues.chromium.org/issues/589455408"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T20:18:35.787000Z",
+   "kev_date_added": null,
+   "match_text": "Use after free in FileSystem in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)\nGoogle Chrome",
+   "core_text": "Google Chrome"
+  },
+  {
+   "id": "CVE-2026-155255",
+   "aliases": [],
+   "title": "Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android prior to 159.0.8154.112 allowe…",
+   "product": "Google Chrome",
+   "severity": "high",
+   "cvss": 7.4,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155255",
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "https://issues.chromium.org/issues/595879738"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T20:18:36.773000Z",
+   "kev_date_added": null,
+   "match_text": "Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android prior to 159.0.8154.112 allowed a local attacker to potentially execute arbitrary code outside the sandbox via a co-installed app. (Chromium security severity: High)\nGoogle Chrome",
+   "core_text": "Google Chrome"
+  }
+ ],
+ "sources": [
+  "cisa_kev",
+  "epss",
+  "ghsa",
+  "nvd"
+ ],
+ "deliveries": {}
+}
