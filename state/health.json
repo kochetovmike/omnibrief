@@ -1,12 +1,12 @@
 {
  "degraded_sources": [],
- "included": 26,
- "last_run_utc": "2026-12-17T16:05:50.361081+00:00",
- "last_success_utc": "2026-12-17T16:05:50.361081+00:00",
+ "included": 1,
+ "last_run_utc": "2026-12-17T17:05:31.104489+00:00",
+ "last_success_utc": "2026-12-17T17:05:31.104489+00:00",
  "llm": {
-  "vulns": "fallback"
+  "vulns": "ok"
  },
- "new_records": 419,
+ "new_records": 448,
  "publishers": {
   "atom": "ok",
   "telegram": "ok"
@@ -17,5 +17,5 @@
   "ghsa": "ok",
   "nvd": "ok"
  },
- "status": "degraded"
+ "status": "ok"
 }
