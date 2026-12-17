@@ -1,0 +1,599 @@
+{
+ "topic": "vulns",
+ "run_id": "20261217T160516Z",
+ "created_utc": "2026-12-17T16:05:16.398867Z",
+ "title": "Vulnerability digest — 17 Dec 2026, 17:05 CET",
+ "summarised": false,
+ "markdown": "*Un-summarised digest: the summariser was unavailable for this run, so this lists the records without prose.*\n\n- **CVE-2026-136716** (actively exploited, high 8.1, EPSS 99th pct, updated) — Drupal core allows site takeover via the installer in unusual or incomplete install states — fix released: composer:drupal/core@10.6.23, composer:drupal/core@11.3.23, composer:drupal/core@11.4.14, composer:drupal/core@11.5.0-rc1, composer:drupal/core@12.0.0-rc1 — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-136716) · [www.drupal.org](https://www.drupal.org/sa-core-2026-019) · [www.cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716)\n- **CVE-2026-110683** (critical 9.8) — The RSVPMaker plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalat… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-110683) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/rsvpmaker/tags/12.2.4/rsvpmaker-api-endpoints.php#L1940) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/rsvpmaker/tags/12.2.4/rsvpmaker-api-endpoints.php#L1946)\n- **CVE-2026-151070** (critical 9.3) — MySQL string escaping bypass with the gb18030 charset can lead to SQL injection. The MySQL native driver \\(mysqlnd\\) does… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-151070) · [github.com](https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph)\n- **CVE-2026-128988** (critical 9.2) — Shell escaping bypass with legacy charsets can lead to command injection. escapeshellcmd\\(\\), escapeshellarg\\(\\) and the es… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-128988) · [github.com](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)\n- **CVE-2026-150630** (critical 9.2) — PHP Apache module memory corruption after an included script is aborted. PHP running as an Apache module \\(apache2handle… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-150630) · [github.com](https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r)\n- **CVE-2026-150691** (critical 9.2) — JIT memory corruption after a process is terminated during a compilation. While the OPcache JIT compiles a function or … — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-150691) · [github.com](https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m)\n- **CVE-2026-151113** (critical 9.2) — PHP Apache module use-after-free during internal redirects. PHP running as an Apache module \\(apache2handler\\) can start … — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-151113) · [github.com](https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q)\n- **CVE-2026-89433** (high 8.8) — The Dokan Pro plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 5.3.5 via… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-89433) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/changeset?reponame=&old=3811403%40dokan-lite&new=3811403%40dokan-lite) · [www.wordfence.com](https://www.wordfence.com/threat-intel/vulnerabilities/id/2363cff0-fe75-40eb-ab71-f4fde36a6071?source=cve)\n- **CVE-2026-135013** (high 8.8) — Improper Control of Filename for Include/Require Statement in PHP Program \\('PHP Remote File Inclusion'\\) vulnerability in… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-135013) · [patchstack.com](https://patchstack.com/database/wordpress/plugin/geo-my-wp/vulnerability/wordpress-geo-my-wordpress-plugin-4-5-5-8-local-file-inclusion-vulnerability?_s_id=cve)\n- **CVE-2024-8928** (high 8.7) — Temporary files left behind by aborted requests can fill the disk. PHP stores uploaded files and buffered request bodie… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2024-8928) · [github.com](https://github.com/php/php-src/security/advisories/GHSA-626f-5vcj-8h2p)\n- **CVE-2026-150185** (high 8.7) — Stale multibyte state in shell escaping can hang requests on ZTS builds. On thread-safe \\(ZTS\\) builds, escapeshellarg\\(\\) … — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-150185) · [github.com](https://github.com/php/php-src/security/advisories/GHSA-m3cg-vcm6-v2vc)\n- **CVE-2026-150739** (high 8.2) — Unbounded loop in DateTimeZone::getTransitions\\(\\) can lead to denial of service. DateTimeZone::getTransitions\\(\\) and time… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-150739) · [github.com](https://github.com/php/php-src/security/advisories/GHSA-2cjx-4p9f-p5vq)\n- **CVE-2026-155002** (high 8.2) — MongoDB Compass does not properly neutralize special substitution characters that may appear in the host portion of a co… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-155002) · [jira.mongodb.org](https://jira.mongodb.org/browse/COMPASS-11374)\n- **CVE-2026-152856** (high 8.1) — The InstaWP Connect – 1-click WP Staging &amp; Migration plugin for WordPress is vulnerable to Authentication Bypass Leading… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-152856) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/instawp-connect/tags/0.1.4.4/includes/apis/class-instawp-rest-api.php#L668) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/instawp-connect/tags/0.1.4.4/includes/class-instawp-hooks.php#L200)\n- **CVE-2026-123126** (high 8.0) — The Export WordPress Pages to Static HTML &amp; PDF — Static Site Export plugin for WordPress is vulnerable to Arbitrary Fil… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-123126) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/export-wp-page-to-static-html/tags/6.0.8.1/includes/class-exporter.php#L1393) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/export-wp-page-to-static-html/tags/6.0.8.1/includes/class-exporter.php#L1440)\n- **CVE-2026-147781** (high 7.5) — The MP3 Audio Player – Music Player, Podcast Player &amp; Radio by Sonaar plugin for WordPress is vulnerable to Directory Tr… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-147781) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/mp3-music-player-by-sonaar/tags/5.17.1/includes/class-sonaar-music-widget.php#L3075) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/mp3-music-player-by-sonaar/tags/5.17.1/includes/class-sonaar-music-widget.php#L4494)\n- **CVE-2026-152858** (high 7.5) — The Events Made Easy plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 3.3… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-152858) · [github.com](https://github.com/liedekef/events-made-easy/commit/bfc298d65c6501d9cdbf27f4cdf6bed05acef019) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/events-made-easy/tags/3.3.15/includes/eme-events.php#L229)\n- **CVE-2026-152857** (high 7.5) — The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Directory Traversal in all versions … — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-152857) · [downloads.wordpress.org](https://downloads.wordpress.org/plugin/vikappointments.1.2.25.zip) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.24/admin/models/file.php#L256)\n- **CVE-2026-153384** (high 7.5) — In affected versions of Octopus Server with Microsoft Entra ID SCIM provisioning enabled, the SCIM API accepted any user… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-153384) · [advisories.octopus.com](https://advisories.octopus.com/post/2026/sa2026-35)\n- **CVE-2026-125299** (high 7.5) — The Houzez theme for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 4.4.4 via des… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-125299) · [themeforest.net](https://themeforest.net/item/houzez-real-estate-wordpress-theme/15752549) · [www.wordfence.com](https://www.wordfence.com/threat-intel/vulnerabilities/id/3644a387-5f38-4b06-8530-76c8fe797859?source=cve)\n- **CVE-2026-132205** (high 7.2) — The YITH WooCommerce Subscription plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing\\_add… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-132205) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/yith-woocommerce-subscription/tags/4.23.0/includes/admin/class-ywsbs-subscription-list-table.php#L133) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/yith-woocommerce-subscription/tags/4.23.0/includes/class-ywsbs-subscription-order.php#L87)\n- **CVE-2026-131860** (high 7.2) — The PeproDev Ultimate Invoice plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing\\_email' … — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-131860) · [github.com](https://github.com/peprodev/ultimate-invoice/releases/tag/v3.2.53) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/pepro-ultimate-invoice/tags/3.2.50/include/admin/class-column.php#L146)\n- **CVE-2026-141422** (high 7.2) — The Product Delivery Date for WooCommerce – Lite plugin for WordPress is vulnerable to Stored Cross-Site Scripting via t… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-141422) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/product-delivery-date-for-woocommerce-lite/tags/4.0.0/class-prdd-lite-woocommerce.php#L189) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/product-delivery-date-for-woocommerce-lite/tags/4.0.0/class-prdd-lite-woocommerce.php#L192)\n- **CVE-2026-151956** (high 7.2) — The Responsive Thumbnail Slider plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'url' paramete… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-151956) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/wp-responsive-thumbnail-slider/tags/1.1.54/wp-responsive-images-thumbnail-slider.php#L3619) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/wp-responsive-thumbnail-slider/tags/1.1.54/wp-responsive-images-thumbnail-slider.php#L3725)\n- **CVE-2026-124075** (high 7.2) — The Country and State Selection Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scriptin… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-124075) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/gforms-addon-for-country-and-state-selection/tags/1.2/includes/class-gf-cws-admin-fields.php#L254) · [plugins.trac.wordpress.org](https://plugins.trac.wordpress.org/browser/gforms-addon-for-country-and-state-selection/tags/1.2/includes/class-gf-cws-admin-fields.php#L51)\n- **CVE-2026-155025** (high 7.0) — Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in the DSO-based command intercept implementation in sr… — [nvd.nist.gov](https://nvd.nist.gov/vuln/detail/CVE-2026-155025) · [github.com](https://github.com/sudo-project/sudo/blob/v1.9.17p2/src/exec_intercept.c#L189-L219) · [github.com](https://github.com/sudo-project/sudo/commit/508b5673d73d3caece10ccc3ab46297e34337763)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<p><em>Un-summarised digest: the summariser was unavailable for this run, so this lists the records without prose.</em></p>\n<ul>\n<li><strong>CVE-2026-136716</strong> (actively exploited, high 8.1, EPSS 99th pct, updated) — Drupal core allows site takeover via the installer in unusual or incomplete install states — fix released: composer:drupal/core@10.6.23, composer:drupal/core@11.3.23, composer:drupal/core@11.4.14, composer:drupal/core@11.5.0-rc1, composer:drupal/core@12.0.0-rc1 — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-136716\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://www.drupal.org/sa-core-2026-019\" rel=\"noopener noreferrer nofollow\">www.drupal.org</a> · <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-110683</strong> (critical 9.8) — The RSVPMaker plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalat… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-110683\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/rsvpmaker/tags/12.2.4/rsvpmaker-api-endpoints.php#L1940\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/rsvpmaker/tags/12.2.4/rsvpmaker-api-endpoints.php#L1946\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-151070</strong> (critical 9.3) — MySQL string escaping bypass with the gb18030 charset can lead to SQL injection. The MySQL native driver (mysqlnd) does… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-151070\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-128988</strong> (critical 9.2) — Shell escaping bypass with legacy charsets can lead to command injection. escapeshellcmd(), escapeshellarg() and the es… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-128988\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-150630</strong> (critical 9.2) — PHP Apache module memory corruption after an included script is aborted. PHP running as an Apache module (apache2handle… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-150630\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-150691</strong> (critical 9.2) — JIT memory corruption after a process is terminated during a compilation. While the OPcache JIT compiles a function or … — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-150691\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-151113</strong> (critical 9.2) — PHP Apache module use-after-free during internal redirects. PHP running as an Apache module (apache2handler) can start … — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-151113\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-89433</strong> (high 8.8) — The Dokan Pro plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 5.3.5 via… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-89433\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/changeset?reponame=&amp;old=3811403%40dokan-lite&amp;new=3811403%40dokan-lite\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://www.wordfence.com/threat-intel/vulnerabilities/id/2363cff0-fe75-40eb-ab71-f4fde36a6071?source=cve\" rel=\"noopener noreferrer nofollow\">www.wordfence.com</a></li>\n<li><strong>CVE-2026-135013</strong> (high 8.8) — Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-135013\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://patchstack.com/database/wordpress/plugin/geo-my-wp/vulnerability/wordpress-geo-my-wordpress-plugin-4-5-5-8-local-file-inclusion-vulnerability?_s_id=cve\" rel=\"noopener noreferrer nofollow\">patchstack.com</a></li>\n<li><strong>CVE-2024-8928</strong> (high 8.7) — Temporary files left behind by aborted requests can fill the disk. PHP stores uploaded files and buffered request bodie… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2024-8928\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/php/php-src/security/advisories/GHSA-626f-5vcj-8h2p\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-150185</strong> (high 8.7) — Stale multibyte state in shell escaping can hang requests on ZTS builds. On thread-safe (ZTS) builds, escapeshellarg() … — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-150185\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/php/php-src/security/advisories/GHSA-m3cg-vcm6-v2vc\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-150739</strong> (high 8.2) — Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service. DateTimeZone::getTransitions() and time… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-150739\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/php/php-src/security/advisories/GHSA-2cjx-4p9f-p5vq\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n<li><strong>CVE-2026-155002</strong> (high 8.2) — MongoDB Compass does not properly neutralize special substitution characters that may appear in the host portion of a co… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155002\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://jira.mongodb.org/browse/COMPASS-11374\" rel=\"noopener noreferrer nofollow\">jira.mongodb.org</a></li>\n<li><strong>CVE-2026-152856</strong> (high 8.1) — The InstaWP Connect – 1-click WP Staging &amp; Migration plugin for WordPress is vulnerable to Authentication Bypass Leading… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-152856\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/instawp-connect/tags/0.1.4.4/includes/apis/class-instawp-rest-api.php#L668\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/instawp-connect/tags/0.1.4.4/includes/class-instawp-hooks.php#L200\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-123126</strong> (high 8.0) — The Export WordPress Pages to Static HTML &amp; PDF — Static Site Export plugin for WordPress is vulnerable to Arbitrary Fil… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-123126\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/export-wp-page-to-static-html/tags/6.0.8.1/includes/class-exporter.php#L1393\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/export-wp-page-to-static-html/tags/6.0.8.1/includes/class-exporter.php#L1440\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-147781</strong> (high 7.5) — The MP3 Audio Player – Music Player, Podcast Player &amp; Radio by Sonaar plugin for WordPress is vulnerable to Directory Tr… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147781\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/mp3-music-player-by-sonaar/tags/5.17.1/includes/class-sonaar-music-widget.php#L3075\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/mp3-music-player-by-sonaar/tags/5.17.1/includes/class-sonaar-music-widget.php#L4494\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-152858</strong> (high 7.5) — The Events Made Easy plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 3.3… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-152858\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/liedekef/events-made-easy/commit/bfc298d65c6501d9cdbf27f4cdf6bed05acef019\" rel=\"noopener noreferrer nofollow\">github.com</a> · <a href=\"https://plugins.trac.wordpress.org/browser/events-made-easy/tags/3.3.15/includes/eme-events.php#L229\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-152857</strong> (high 7.5) — The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Directory Traversal in all versions … — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-152857\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://downloads.wordpress.org/plugin/vikappointments.1.2.25.zip\" rel=\"noopener noreferrer nofollow\">downloads.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.24/admin/models/file.php#L256\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-153384</strong> (high 7.5) — In affected versions of Octopus Server with Microsoft Entra ID SCIM provisioning enabled, the SCIM API accepted any user… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-153384\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://advisories.octopus.com/post/2026/sa2026-35\" rel=\"noopener noreferrer nofollow\">advisories.octopus.com</a></li>\n<li><strong>CVE-2026-125299</strong> (high 7.5) — The Houzez theme for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 4.4.4 via des… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-125299\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://themeforest.net/item/houzez-real-estate-wordpress-theme/15752549\" rel=\"noopener noreferrer nofollow\">themeforest.net</a> · <a href=\"https://www.wordfence.com/threat-intel/vulnerabilities/id/3644a387-5f38-4b06-8530-76c8fe797859?source=cve\" rel=\"noopener noreferrer nofollow\">www.wordfence.com</a></li>\n<li><strong>CVE-2026-132205</strong> (high 7.2) — The YITH WooCommerce Subscription plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_add… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-132205\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/yith-woocommerce-subscription/tags/4.23.0/includes/admin/class-ywsbs-subscription-list-table.php#L133\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/yith-woocommerce-subscription/tags/4.23.0/includes/class-ywsbs-subscription-order.php#L87\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-131860</strong> (high 7.2) — The PeproDev Ultimate Invoice plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_email' … — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-131860\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/peprodev/ultimate-invoice/releases/tag/v3.2.53\" rel=\"noopener noreferrer nofollow\">github.com</a> · <a href=\"https://plugins.trac.wordpress.org/browser/pepro-ultimate-invoice/tags/3.2.50/include/admin/class-column.php#L146\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-141422</strong> (high 7.2) — The Product Delivery Date for WooCommerce – Lite plugin for WordPress is vulnerable to Stored Cross-Site Scripting via t… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-141422\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/product-delivery-date-for-woocommerce-lite/tags/4.0.0/class-prdd-lite-woocommerce.php#L189\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/product-delivery-date-for-woocommerce-lite/tags/4.0.0/class-prdd-lite-woocommerce.php#L192\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-151956</strong> (high 7.2) — The Responsive Thumbnail Slider plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'url' paramete… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-151956\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/wp-responsive-thumbnail-slider/tags/1.1.54/wp-responsive-images-thumbnail-slider.php#L3619\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/wp-responsive-thumbnail-slider/tags/1.1.54/wp-responsive-images-thumbnail-slider.php#L3725\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-124075</strong> (high 7.2) — The Country and State Selection Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scriptin… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-124075\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://plugins.trac.wordpress.org/browser/gforms-addon-for-country-and-state-selection/tags/1.2/includes/class-gf-cws-admin-fields.php#L254\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a> · <a href=\"https://plugins.trac.wordpress.org/browser/gforms-addon-for-country-and-state-selection/tags/1.2/includes/class-gf-cws-admin-fields.php#L51\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><strong>CVE-2026-155025</strong> (high 7.0) — Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in the DSO-based command intercept implementation in sr… — <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155025\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a> · <a href=\"https://github.com/sudo-project/sudo/blob/v1.9.17p2/src/exec_intercept.c#L189-L219\" rel=\"noopener noreferrer nofollow\">github.com</a> · <a href=\"https://github.com/sudo-project/sudo/commit/508b5673d73d3caece10ccc3ab46297e34337763\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-136716",
+   "aliases": [
+    "GHSA-qqvx-wc6h-6prm"
+   ],
+   "title": "Drupal core allows site takeover via the installer in unusual or incomplete install states",
+   "product": "composer:drupal/core",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": true,
+   "epss_percentile": 0.99073,
+   "status": "updated",
+   "changes": [
+    "fix released: composer:drupal/core@10.6.23, composer:drupal/core@11.3.23, composer:drupal/core@11.4.14, composer:drupal/core@11.5.0-rc1, composer:drupal/core@12.0.0-rc1"
+   ],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+    "https://www.drupal.org/sa-core-2026-019",
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716"
+   ],
+   "summarised": true,
+   "published": "2026-11-26T03:30:27Z",
+   "kev_date_added": "2026-11-27",
+   "match_text": "Drupal core allows site takeover via the installer in unusual or incomplete install states\nImproper Check for Unusual or Exceptional Conditions vulnerability in Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to before 10.6.23, from 11.0.0 to before 11.3.23, from 11.4.0 to before 11.4.14. Additional vulnerable versions for 11.5.x and 12.0.x and corresponding patched versions are added.\n\nRefer to https://www.drupal.org/sa-core-2026-019 for more details.\ncomposer:drupal/core\ncomposer drupal/core\ncomposer drupal/core\ncomposer drupal/core\ncomposer drupal/core\ncomposer drupal/core",
+   "core_text": "composer:drupal/core\ncomposer drupal/core\ncomposer drupal/core\ncomposer drupal/core\ncomposer drupal/core\ncomposer drupal/core\nDrupal core allows site takeover via the installer in unusual or incomplete install states"
+  },
+  {
+   "id": "CVE-2026-110683",
+   "aliases": [],
+   "title": "The RSVPMaker plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalat…",
+   "product": "davidfcarr RSVPMaker",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": 0.6812,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-110683",
+    "https://plugins.trac.wordpress.org/browser/rsvpmaker/tags/12.2.4/rsvpmaker-api-endpoints.php#L1940",
+    "https://plugins.trac.wordpress.org/browser/rsvpmaker/tags/12.2.4/rsvpmaker-api-endpoints.php#L1946"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:21:18.517000Z",
+   "kev_date_added": null,
+   "match_text": "The RSVPMaker plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalation due to a missing capability check in all versions up to, and including, 12.3.7 This makes it possible for unauthenticated attackers to update arbitrary options on the WordPress site. This can be leveraged to update the default role for registration to administrator and enable user registration for attackers to gain administrative user access to a vulnerable site.\ndavidfcarr RSVPMaker",
+   "core_text": "davidfcarr RSVPMaker"
+  },
+  {
+   "id": "CVE-2026-151070",
+   "aliases": [
+    "GHSA-2pc2-jj6q-5rph"
+   ],
+   "title": "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection.\n\nThe MySQL native driver (mysqlnd) does…",
+   "product": "PHP Group PHP",
+   "severity": "critical",
+   "cvss": 9.3,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-151070",
+    "https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:24:38.317000Z",
+   "kev_date_added": null,
+   "match_text": "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection.\n\nThe MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is not followed by a valid continuation, so the MySQL server can combine it with the backslash that PHP adds in front of a following quote. On a connection that uses the gb18030 character set, an attacker who controls a string that is escaped with mysqli_real_escape_string() or PDO::quote(), or bound to a PDO_MySQL emulated prepared statement (the default), can end the string literal and inject SQL, which can expose or modify data in the database. Statements prepared on the server and other connection character sets are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.\nPHP Group PHP",
+   "core_text": "PHP Group PHP"
+  },
+  {
+   "id": "CVE-2026-128988",
+   "aliases": [
+    "GHSA-8w5p-3fr7-83xp"
+   ],
+   "title": "Shell escaping bypass with legacy charsets can lead to command injection.\n\nescapeshellcmd(), escapeshellarg() and the es…",
+   "product": "PHP Group PHP",
+   "severity": "critical",
+   "cvss": 9.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-128988",
+    "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:22:23.507000Z",
+   "kev_date_added": null,
+   "match_text": "Shell escaping bypass with legacy charsets can lead to command injection.\n\nescapeshellcmd(), escapeshellarg() and the escaping of the fifth argument of mail() copy the bytes of a multibyte character, as determined by the LC_CTYPE locale, without checking them for shell metacharacters, and assume that the shell uses the same charset. With a charset whose trail bytes include ASCII, such as GBK, GB18030, Big5 or Shift_JIS, selected with setlocale(), inherited by a locale-aware /bin/sh such as bash, or used as a double-byte Windows ANSI code page, a metacharacter or the closing quote can remain unescaped. An attacker who controls data escaped this way for a shell command can execute arbitrary commands with the privileges of the PHP process.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.\nPHP Group PHP",
+   "core_text": "PHP Group PHP"
+  },
+  {
+   "id": "CVE-2026-150630",
+   "aliases": [
+    "GHSA-q3c8-9r63-7m6r"
+   ],
+   "title": "PHP Apache module memory corruption after an included script is aborted.\n\nPHP running as an Apache module (apache2handle…",
+   "product": "PHP Group PHP",
+   "severity": "critical",
+   "cvss": 9.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-150630",
+    "https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:24:30.570000Z",
+   "kev_date_added": null,
+   "match_text": "PHP Apache module memory corruption after an included script is aborted.\n\nPHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose process memory or execute arbitrary code with the privileges of the Apache worker. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.\nPHP Group PHP",
+   "core_text": "PHP Group PHP"
+  },
+  {
+   "id": "CVE-2026-150691",
+   "aliases": [
+    "GHSA-72xx-jh52-448m"
+   ],
+   "title": "JIT memory corruption after a process is terminated during a compilation.\n\nWhile the OPcache JIT compiles a function or …",
+   "product": "PHP Group PHP",
+   "severity": "critical",
+   "cvss": 9.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-150691",
+    "https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:24:30.927000Z",
+   "kev_date_added": null,
+   "match_text": "JIT memory corruption after a process is terminated during a compilation.\n\nWhile the OPcache JIT compiles a function or a trace at run time, it stores pointers to memory of the compiling process in shared memory. If that process is terminated before the compilation finishes, other PHP processes sharing the OPcache instance, as with PHP-FPM or the Apache module, use the stale pointers in their own compilations. They crash until PHP is restarted, or corrupt memory, which may allow remote code execution. The JIT has to be enabled, which is not the default, and an attacker cannot cause the termination directly. It can follow from an unrelated crash on a threaded server or from request_terminate_timeout in PHP-FPM.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.\nPHP Group PHP",
+   "core_text": "PHP Group PHP"
+  },
+  {
+   "id": "CVE-2026-151113",
+   "aliases": [
+    "GHSA-6mvj-rw88-vq2q"
+   ],
+   "title": "PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start …",
+   "product": "PHP Group PHP",
+   "severity": "critical",
+   "cvss": 9.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-151113",
+    "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:24:39.093000Z",
+   "kev_date_added": null,
+   "match_text": "PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.\nPHP Group PHP",
+   "core_text": "PHP Group PHP"
+  },
+  {
+   "id": "CVE-2026-89433",
+   "aliases": [],
+   "title": "The Dokan Pro plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 5.3.5 via…",
+   "product": "dokaninc Dokan: AI Powered WooCommerce Multivendor Marketplace Solution – Build Your Own Amazon, eBay, Etsy",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": 0.68662,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-89433",
+    "https://plugins.trac.wordpress.org/changeset?reponame=&old=3811403%40dokan-lite&new=3811403%40dokan-lite",
+    "https://www.wordfence.com/threat-intel/vulnerabilities/id/2363cff0-fe75-40eb-ab71-f4fde36a6071?source=cve"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:26:27.860000Z",
+   "kev_date_added": null,
+   "match_text": "The Dokan Pro plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 5.3.5 via deserialization of untrusted input . This makes it possible for authenticated attackers, with subscriber-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site.  This vulnerability requires the Legacy Product Editor setting to be enabled, which is a non-default configuration; notably, Dokan Pro itself bundles a Guzzle dependency containing `FileCookieJar` with a `__destruct()` method that invokes `file_put_contents()` with attacker-controlled arguments, providing a viable POP chain for arbitrary file write and remote code execution without requiring any additional plugin.\ndokaninc Dokan: AI Powered WooCommerce Multivendor Marketplace Solution – Build Your Own Amazon, eBay, Etsy\nwedevs Dokan Pro",
+   "core_text": "dokaninc Dokan: AI Powered WooCommerce Multivendor Marketplace Solution – Build Your Own Amazon, eBay, Etsy\nwedevs Dokan Pro"
+  },
+  {
+   "id": "CVE-2026-135013",
+   "aliases": [],
+   "title": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in…",
+   "product": "Eyal Fitoussi GEO my WordPress",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-135013",
+    "https://patchstack.com/database/wordpress/plugin/geo-my-wp/vulnerability/wordpress-geo-my-wordpress-plugin-4-5-5-8-local-file-inclusion-vulnerability?_s_id=cve"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:23:08.980000Z",
+   "kev_date_added": null,
+   "match_text": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in Eyal Fitoussi GEO my WordPress geo-my-wp allows PHP Local File Inclusion.This issue affects GEO my WordPress: from n/a before 4.5.5.8.\nEyal Fitoussi GEO my WordPress",
+   "core_text": "Eyal Fitoussi GEO my WordPress"
+  },
+  {
+   "id": "CVE-2024-8928",
+   "aliases": [
+    "GHSA-626f-5vcj-8h2p"
+   ],
+   "title": "Temporary files left behind by aborted requests can fill the disk.\n\nPHP stores uploaded files and buffered request bodie…",
+   "product": "PHP Group PHP",
+   "severity": "high",
+   "cvss": 8.7,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2024-8928",
+    "https://github.com/php/php-src/security/advisories/GHSA-626f-5vcj-8h2p"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:21:11.203000Z",
+   "kev_date_added": null,
+   "match_text": "Temporary files left behind by aborted requests can fill the disk.\n\nPHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown when request startup fails, for example when parsing a multipart request exceeds memory_limit after its file parts have been written, so these files are never removed. An unauthenticated remote attacker can repeat such a request and exhaust disk space or inodes in the upload or system temporary directory. Uploads require file_uploads, which is enabled by default. Temporary files are also left behind when the hard timeout or the hard memory limit terminates the PHP process.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.\nPHP Group PHP",
+   "core_text": "PHP Group PHP"
+  },
+  {
+   "id": "CVE-2026-150185",
+   "aliases": [
+    "GHSA-m3cg-vcm6-v2vc"
+   ],
+   "title": "Stale multibyte state in shell escaping can hang requests on ZTS builds.\n\nOn thread-safe (ZTS) builds, escapeshellarg() …",
+   "product": "PHP Group PHP",
+   "severity": "high",
+   "cvss": 8.7,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-150185",
+    "https://github.com/php/php-src/security/advisories/GHSA-m3cg-vcm6-v2vc"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:24:05.700000Z",
+   "kev_date_added": null,
+   "match_text": "Stale multibyte state in shell escaping can hang requests on ZTS builds.\n\nOn thread-safe (ZTS) builds, escapeshellarg() and escapeshellcmd() keep the multibyte conversion state of the worker thread between calls and requests. An argument that ends in an incomplete multibyte character, escaped after the application selected a multibyte locale such as GBK, GB18030, Big5 or Shift_JIS with setlocale(), leaves that state pending. Once the locale is restored at the end of the request, the next call to either function on the same thread can hang. An attacker who controls such an argument can hang the worker threads one by one until the server is restarted. Non-thread-safe builds with glibc are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.\nPHP Group PHP",
+   "core_text": "PHP Group PHP"
+  },
+  {
+   "id": "CVE-2026-150739",
+   "aliases": [
+    "GHSA-2cjx-4p9f-p5vq"
+   ],
+   "title": "Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service.\n\nDateTimeZone::getTransitions() and time…",
+   "product": "PHP Group PHP",
+   "severity": "high",
+   "cvss": 8.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-150739",
+    "https://github.com/php/php-src/security/advisories/GHSA-2cjx-4p9f-p5vq"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:24:31.440000Z",
+   "kev_date_added": null,
+   "match_text": "Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service.\n\nDateTimeZone::getTransitions() and timezone_transitions_get() compute the daylight saving transitions of a time zone year by year up to the requested end timestamp, without limiting the number of years. An application that passes a request-controlled timestamp to them for a time zone with a daylight saving rule allows an attacker to keep a PHP worker at full CPU load for hours or indefinitely, or to make it allocate memory until the hard memory limit terminates the process, which on thread-safe builds ends every request the process serves. Calls without arguments are not affected. Only availability is affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.\nPHP Group PHP",
+   "core_text": "PHP Group PHP"
+  },
+  {
+   "id": "CVE-2026-155002",
+   "aliases": [],
+   "title": "MongoDB Compass does not properly neutralize special substitution characters that may appear in the host portion of a co…",
+   "product": "MongoDB Compass",
+   "severity": "high",
+   "cvss": 8.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155002",
+    "https://jira.mongodb.org/browse/COMPASS-11374"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:26:13.237000Z",
+   "kev_date_added": null,
+   "match_text": "MongoDB Compass does not properly neutralize special substitution characters that may appear in the host portion of a connection URL before that URL is rebuilt for use. As a result, the connection options actually applied can differ from the ones the application's connection-option policy check inspected. A party who induces a user to open a specially crafted connection link can silently turn on connection options that the policy check would otherwise flag and prompt about, which may result in unintended disclosure or modification of the data exchanged with the connected deployment. No privileges are required, but user interaction is necessary.\nMongoDB Compass",
+   "core_text": "MongoDB Compass"
+  },
+  {
+   "id": "CVE-2026-152856",
+   "aliases": [],
+   "title": "The InstaWP Connect – 1-click WP Staging & Migration plugin for WordPress is vulnerable to Authentication Bypass Leading…",
+   "product": "instawp InstaWP Connect – 1-click WP Staging & Migration",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": false,
+   "epss_percentile": 0.71228,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152856",
+    "https://plugins.trac.wordpress.org/browser/instawp-connect/tags/0.1.4.4/includes/apis/class-instawp-rest-api.php#L668",
+    "https://plugins.trac.wordpress.org/browser/instawp-connect/tags/0.1.4.4/includes/class-instawp-hooks.php#L200"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:24:51.283000Z",
+   "kev_date_added": null,
+   "match_text": "The InstaWP Connect – 1-click WP Staging & Migration plugin for WordPress is vulnerable to Authentication Bypass Leading to Privilege Escalation via Account Takeover in all versions up to, and including, 0.1.4.7. This is due to the `handle_auto_login_request()` function storing only the one-time code and timestamp in the `instawp_login_code` option without binding the code to the username it was issued for, so the handler validates code equality and the 30-second freshness window but never verifies that the attacker-supplied `s` parameter corresponds to the account the code was originally minted for. This makes it possible for unauthenticated attackers to gain a fully authenticated session as any existing WordPress account — including an Administrator — by substituting an arbitrary base64-encoded username into the `s` parameter while presenting a currently valid login code, ultimately achieving account takeover via `wp_set_auth_cookie()`. Exploitation requires possession of a valid `instawp_login_code` within its 30-second window, a condition readily satisfied by any party who legitimately requested an auto-login URL through the InstaWP SaaS for a lower-privileged account they control. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.\ninstawp InstaWP Connect – 1-click WP Staging & Migration",
+   "core_text": "instawp InstaWP Connect – 1-click WP Staging & Migration"
+  },
+  {
+   "id": "CVE-2026-123126",
+   "aliases": [],
+   "title": "The Export WordPress Pages to Static HTML & PDF — Static Site Export plugin for WordPress is vulnerable to Arbitrary Fil…",
+   "product": "recorp Export WordPress Pages to Static HTML & PDF — Static Site Export",
+   "severity": "high",
+   "cvss": 8.0,
+   "kev": false,
+   "epss_percentile": 0.66475,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-123126",
+    "https://plugins.trac.wordpress.org/browser/export-wp-page-to-static-html/tags/6.0.8.1/includes/class-exporter.php#L1393",
+    "https://plugins.trac.wordpress.org/browser/export-wp-page-to-static-html/tags/6.0.8.1/includes/class-exporter.php#L1440"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:22:07.177000Z",
+   "kev_date_added": null,
+   "match_text": "The Export WordPress Pages to Static HTML & PDF — Static Site Export plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 6.0.8.1 via the `download_asset()` function. This is due to a raw strpos-based same-origin check that is bypassed by userinfo URLs, combined with wp_remote_get resolving to the attacker host and no extension allow-list before writing the fetched response to disk. This makes it possible for authenticated attackers, with subscriber-level access and above, to upload arbitrary files and execute code on the server. This requires an Administrator to trigger an export of a post containing the attacker's planted comment\nrecorp Export WordPress Pages to Static HTML & PDF — Static Site Export",
+   "core_text": "recorp Export WordPress Pages to Static HTML & PDF — Static Site Export"
+  },
+  {
+   "id": "CVE-2026-147781",
+   "aliases": [],
+   "title": "The MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar plugin for WordPress is vulnerable to Directory Tr…",
+   "product": "sonaar MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": 0.83375,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147781",
+    "https://plugins.trac.wordpress.org/browser/mp3-music-player-by-sonaar/tags/5.17.1/includes/class-sonaar-music-widget.php#L3075",
+    "https://plugins.trac.wordpress.org/browser/mp3-music-player-by-sonaar/tags/5.17.1/includes/class-sonaar-music-widget.php#L4494"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:23:53.263000Z",
+   "kev_date_added": null,
+   "match_text": "The MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 5.17.3 via the 'import_file' parameter parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information. The host blocklist introduced in version 5.17.1 to prevent SSRF via private IP ranges is bypassed by supplying a protocol-relative path such as //etc/passwd, because wp_parse_url() parses the first path segment as the host, which is neither a private IP address nor the literal string localhost.\nsonaar MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar",
+   "core_text": "sonaar MP3 Audio Player – Music Player, Podcast Player & Radio by Sonaar"
+  },
+  {
+   "id": "CVE-2026-152858",
+   "aliases": [],
+   "title": "The Events Made Easy plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 3.3…",
+   "product": "liedekef Events Made Easy",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": 0.83196,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152858",
+    "https://github.com/liedekef/events-made-easy/commit/bfc298d65c6501d9cdbf27f4cdf6bed05acef019",
+    "https://plugins.trac.wordpress.org/browser/events-made-easy/tags/3.3.15/includes/eme-events.php#L229"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:24:51.833000Z",
+   "kev_date_added": null,
+   "match_text": "The Events Made Easy plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 3.3.15 via the 'event_properties[booking_attach_ids]' parameter parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information. This is only exploitable when the non-default guest event submission option is enabled, as the vulnerable AJAX endpoint requires that setting to be active in order to accept unauthenticated submissions.\nliedekef Events Made Easy",
+   "core_text": "liedekef Events Made Easy"
+  },
+  {
+   "id": "CVE-2026-152857",
+   "aliases": [],
+   "title": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Directory Traversal in all versions …",
+   "product": "e4jvikwp VikAppointments Services Booking Calendar",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": 0.80308,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152857",
+    "https://downloads.wordpress.org/plugin/vikappointments.1.2.25.zip",
+    "https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.24/admin/models/file.php#L256"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:24:51.577000Z",
+   "kev_date_added": null,
+   "match_text": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 1.2.24 via the 'cid[0]' parameter parameter. This makes it possible for unauthenticated attackers to read the contents of arbitrary files on the server, which can contain sensitive information. The bypass is possible because the plugin defaults the application client to 'administrator' when vik_ajax_client is absent and derives its authorization hook name from the request's 'option' parameter; supplying an empty 'option' value causes the dispatcher to invoke a hook for which no listener is registered, silently skipping the only access control gate.\ne4jvikwp VikAppointments Services Booking Calendar",
+   "core_text": "e4jvikwp VikAppointments Services Booking Calendar"
+  },
+  {
+   "id": "CVE-2026-153384",
+   "aliases": [],
+   "title": "In affected versions of Octopus Server with Microsoft Entra ID SCIM provisioning enabled, the SCIM API accepted any user…",
+   "product": "Octopus Deploy Octopus Server",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": 0.52518,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-153384",
+    "https://advisories.octopus.com/post/2026/sa2026-35"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:25:39.627000Z",
+   "kev_date_added": null,
+   "match_text": "In affected versions of Octopus Server with Microsoft Entra ID SCIM provisioning enabled, the SCIM API accepted any user's API key. A user with no permissions could set the SCIM externalId on their own account to another person's Entra ID object ID. That person's first Entra ID sign-in then landed in the user's account, with their Entra ID groups and any teams mapped to them. Fixed versions require the UserEdit permission to call the SCIM API.\nOctopus Deploy Octopus Server",
+   "core_text": "Octopus Deploy Octopus Server"
+  },
+  {
+   "id": "CVE-2026-125299",
+   "aliases": [],
+   "title": "The Houzez theme for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 4.4.4 via des…",
+   "product": "favethemes Houzez",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": 0.47444,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-125299",
+    "https://themeforest.net/item/houzez-real-estate-wordpress-theme/15752549",
+    "https://www.wordfence.com/threat-intel/vulnerabilities/id/3644a387-5f38-4b06-8530-76c8fe797859?source=cve"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:22:18Z",
+   "kev_date_added": null,
+   "match_text": "The Houzez theme for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 4.4.4 via deserialization of untrusted input . This makes it possible for authenticated attackers, with subscriber-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present. The payload is stored via the wp_ajax_houzez_save_search AJAX action, accessible to any Subscriber-level user, and deserialization is triggered unauthenticated on the next wp-cron tick when the houzez_check_new_listing_action_hook scheduled event fires.\nfavethemes Houzez",
+   "core_text": "favethemes Houzez"
+  },
+  {
+   "id": "CVE-2026-132205",
+   "aliases": [],
+   "title": "The YITH WooCommerce Subscription plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_add…",
+   "product": "yithemes YITH WooCommerce Subscription",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": 0.55702,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-132205",
+    "https://plugins.trac.wordpress.org/browser/yith-woocommerce-subscription/tags/4.23.0/includes/admin/class-ywsbs-subscription-list-table.php#L133",
+    "https://plugins.trac.wordpress.org/browser/yith-woocommerce-subscription/tags/4.23.0/includes/class-ywsbs-subscription-order.php#L87"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:22:38.157000Z",
+   "kev_date_added": null,
+   "match_text": "The YITH WooCommerce Subscription plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_address.first_name / billing_address.last_name' parameter in all versions up to, and including, 4.24.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The storage path is fully unauthenticated: a single anonymous POST to the public WooCommerce Store API checkout endpoint is sufficient to plant the payload, as the plugin creates the subscription post during the same guest checkout request before any payment is processed.\nyithemes YITH WooCommerce Subscription",
+   "core_text": "yithemes YITH WooCommerce Subscription"
+  },
+  {
+   "id": "CVE-2026-131860",
+   "aliases": [],
+   "title": "The PeproDev Ultimate Invoice plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_email' …",
+   "product": "peprodev PeproDev Ultimate Invoice",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": 0.48776,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-131860",
+    "https://github.com/peprodev/ultimate-invoice/releases/tag/v3.2.53",
+    "https://plugins.trac.wordpress.org/browser/pepro-ultimate-invoice/tags/3.2.50/include/admin/class-column.php#L146"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:22:37.670000Z",
+   "kev_date_added": null,
+   "match_text": "The PeproDev Ultimate Invoice plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_email' parameter in all versions up to, and including, 3.2.50 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Because WooCommerce's sanitize_email() and is_email() permit characters valid in an email local part — including single quotes, backticks, and braces — a crafted payload survives validation and is persisted verbatim to the order record via unauthenticated guest checkout, which is enabled by default.\npeprodev PeproDev Ultimate Invoice",
+   "core_text": "peprodev PeproDev Ultimate Invoice"
+  },
+  {
+   "id": "CVE-2026-141422",
+   "aliases": [],
+   "title": "The Product Delivery Date for WooCommerce – Lite plugin for WordPress is vulnerable to Stored Cross-Site Scripting via t…",
+   "product": "tychesoftwares Product Delivery Date for WooCommerce – Lite",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": 0.3797,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-141422",
+    "https://plugins.trac.wordpress.org/browser/product-delivery-date-for-woocommerce-lite/tags/4.0.0/class-prdd-lite-woocommerce.php#L189",
+    "https://plugins.trac.wordpress.org/browser/product-delivery-date-for-woocommerce-lite/tags/4.0.0/class-prdd-lite-woocommerce.php#L192"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:23:21.800000Z",
+   "kev_date_added": null,
+   "match_text": "The Product Delivery Date for WooCommerce – Lite plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'delivery_calender_lite' parameter in all versions up to, and including, 4.0.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.\ntychesoftwares Product Delivery Date for WooCommerce – Lite",
+   "core_text": "tychesoftwares Product Delivery Date for WooCommerce – Lite"
+  },
+  {
+   "id": "CVE-2026-151956",
+   "aliases": [],
+   "title": "The Responsive Thumbnail Slider plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'url' paramete…",
+   "product": "nik00726 Responsive Thumbnail Slider",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": 0.36715,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-151956",
+    "https://plugins.trac.wordpress.org/browser/wp-responsive-thumbnail-slider/tags/1.1.54/wp-responsive-images-thumbnail-slider.php#L3619",
+    "https://plugins.trac.wordpress.org/browser/wp-responsive-thumbnail-slider/tags/1.1.54/wp-responsive-images-thumbnail-slider.php#L3725"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:24:42.223000Z",
+   "kev_date_added": null,
+   "match_text": "The Responsive Thumbnail Slider plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'url' parameter in all versions up to, and including, 1.1.55 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires that the attacker's comments are published without administrator review, and that the site uses a block theme rendering the core/comment-template block so that both the static marker comment and the payload-URL comment appear within a single block's rendered output.\nnik00726 Responsive Thumbnail Slider",
+   "core_text": "nik00726 Responsive Thumbnail Slider"
+  },
+  {
+   "id": "CVE-2026-124075",
+   "aliases": [],
+   "title": "The Country and State Selection Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scriptin…",
+   "product": "coder426 Country and State Selection Addon for Gravity Forms",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": 0.36714,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-124075",
+    "https://plugins.trac.wordpress.org/browser/gforms-addon-for-country-and-state-selection/tags/1.2/includes/class-gf-cws-admin-fields.php#L254",
+    "https://plugins.trac.wordpress.org/browser/gforms-addon-for-country-and-state-selection/tags/1.2/includes/class-gf-cws-admin-fields.php#L51"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:22:07.817000Z",
+   "kev_date_added": null,
+   "match_text": "The Country and State Selection Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'input_<id>.1 and input_<id>.2' parameter in all versions up to, and including, 1.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.\ncoder426 Country and State Selection Addon for Gravity Forms",
+   "core_text": "coder426 Country and State Selection Addon for Gravity Forms"
+  },
+  {
+   "id": "CVE-2026-155025",
+   "aliases": [],
+   "title": "Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in the DSO-based command intercept implementation in sr…",
+   "product": "sudo-project sudo",
+   "severity": "high",
+   "cvss": 7.0,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155025",
+    "https://github.com/sudo-project/sudo/blob/v1.9.17p2/src/exec_intercept.c#L189-L219",
+    "https://github.com/sudo-project/sudo/commit/508b5673d73d3caece10ccc3ab46297e34337763"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T15:26:17.117000Z",
+   "kev_date_added": null,
+   "match_text": "Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in the DSO-based command intercept implementation in src/exec_intercept.c. Local users running commands under intercept or log_subcmds policies can skip the InterceptHello exchange to trigger use-after-free and double free, corrupting heap memory and crashing sudo.\nsudo-project sudo",
+   "core_text": "sudo-project sudo"
+  }
+ ],
+ "sources": [
+  "cisa_kev",
+  "epss",
+  "ghsa",
+  "nvd"
+ ],
+ "deliveries": {}
+}
