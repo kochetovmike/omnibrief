@@ -1,0 +1,286 @@
+{
+ "topic": "vulns",
+ "run_id": "20261218T230522Z",
+ "created_utc": "2026-12-18T23:05:22.792921Z",
+ "title": "Vulnerability digest — 19 Dec 2026, 00:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2026-143945** (Updated - fix released: npm:node@26.15.1), npm:node, A use-after-free vulnerability in the V8 JSON parser allows malformed input to corrupt process memory.\n  Fix: npm:node@26.15.1.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-143945), [OpenJSF](https://cna.openjsf.org/security-advisories.html), [Node.js Advisory](https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability)\n- **CVE-2026-152079**, Acronis Acronis Backup, The cPanel & WHM plugin contains an OS command injection vulnerability that allows for local privilege escalation.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-152079), [Acronis Advisory](https://security-advisory.acronis.com/advisories/SEC-12778), [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-155117**, Mitel MiCollab, The NuPoint Unified Messaging (NPM) component contains an untrusted search path vulnerability that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155117), [Mitel Advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015), [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-155112**, Mitel MiCollab, The Audio, Web and Video Conferencing (AWV) component contains an OS command injection vulnerability that could allow an authenticated attacker to achieve remote code execution due to insufficient parameter sanitization.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155112), [Mitel Advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015), [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-146857**, Mitel MiCollab, The Audio, Web and Video Conferencing (AWV) component contains a SQL injection vulnerability that could allow an authenticated remote administrator to execute arbitrary operating system commands.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-146857), [Mitel Advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015), [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-146859**, Mitel MiCollab, The Audio, Web and Video Conferencing (AWV) component contains an OS command injection vulnerability that could allow an authenticated remote administrator to achieve remote code execution.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-146859), [Mitel Advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015), [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-146868**, Mitel MiCollab and MiVoice, The MiCollab Client Service component contains an unrestricted file upload vulnerability that could allow an authenticated remote attacker to achieve arbitrary code execution in the context of the web server.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-146868), [Mitel Advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015), [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-146879**, Mitel MiCollab, The Audio, Web and Video Conferencing (AWV) component contains a use of hard-coded credentials vulnerability that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-146879), [Mitel Advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015), [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-146888**, Mitel MiCollab, An OS command injection vulnerability exists that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient input validation.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-146888), [Mitel Advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015), [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-155111**, Mitel MiCollab, The Audio, Web and Video Conferencing (AWV) component contains an insecure default resource initialization vulnerability that could allow an unauthenticated attacker to execute pre-staged malicious content and achieve arbitrary code execution.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155111), [Mitel Advisory](https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015), [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-152070**, Acronis Acronis Backup, The cPanel & WHM plugin contains an improper authorization vulnerability in system log collection that allows for local privilege escalation.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-152070), [Acronis Advisory](https://security-advisory.acronis.com/advisories/SEC-12765), [CISA BOD 26-04](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk)\n- **CVE-2026-155918**, sudo-project sudo, A privilege escalation vulnerability exists in Sudo that allows local users to bypass site Defaults settings due to how failed SSSD cn=defaults queries are handled.\n  Links: [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-155918), [GitHub Source 1](https://github.com/sudo-project/sudo/blob/v1.9.17p2/plugins/sudoers/sssd.c#L759-L774), [GitHub Source 2](https://github.com/sudo-project/sudo/blob/v1.9.17p2/plugins/sudoers/sudoers.c#L247-L254)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-143945</strong> (Updated - fix released: npm:node@26.15.1), npm:node, A use-after-free vulnerability in the V8 JSON parser allows malformed input to corrupt process memory.\n  Fix: npm:node@26.15.1.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-143945\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://cna.openjsf.org/security-advisories.html\" rel=\"noopener noreferrer nofollow\">cna.openjsf.org</a>, <a href=\"https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability\" rel=\"noopener noreferrer nofollow\">nodejs.org</a></li>\n<li><strong>CVE-2026-152079</strong>, Acronis Acronis Backup, The cPanel &amp; WHM plugin contains an OS command injection vulnerability that allows for local privilege escalation.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-152079\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://security-advisory.acronis.com/advisories/SEC-12778\" rel=\"noopener noreferrer nofollow\">security-advisory.acronis.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-155117</strong>, Mitel MiCollab, The NuPoint Unified Messaging (NPM) component contains an untrusted search path vulnerability that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155117\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\" rel=\"noopener noreferrer nofollow\">www.mitel.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-155112</strong>, Mitel MiCollab, The Audio, Web and Video Conferencing (AWV) component contains an OS command injection vulnerability that could allow an authenticated attacker to achieve remote code execution due to insufficient parameter sanitization.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155112\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\" rel=\"noopener noreferrer nofollow\">www.mitel.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-146857</strong>, Mitel MiCollab, The Audio, Web and Video Conferencing (AWV) component contains a SQL injection vulnerability that could allow an authenticated remote administrator to execute arbitrary operating system commands.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-146857\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\" rel=\"noopener noreferrer nofollow\">www.mitel.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-146859</strong>, Mitel MiCollab, The Audio, Web and Video Conferencing (AWV) component contains an OS command injection vulnerability that could allow an authenticated remote administrator to achieve remote code execution.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-146859\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\" rel=\"noopener noreferrer nofollow\">www.mitel.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-146868</strong>, Mitel MiCollab and MiVoice, The MiCollab Client Service component contains an unrestricted file upload vulnerability that could allow an authenticated remote attacker to achieve arbitrary code execution in the context of the web server.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-146868\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\" rel=\"noopener noreferrer nofollow\">www.mitel.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-146879</strong>, Mitel MiCollab, The Audio, Web and Video Conferencing (AWV) component contains a use of hard-coded credentials vulnerability that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-146879\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\" rel=\"noopener noreferrer nofollow\">www.mitel.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-146888</strong>, Mitel MiCollab, An OS command injection vulnerability exists that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient input validation.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-146888\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\" rel=\"noopener noreferrer nofollow\">www.mitel.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-155111</strong>, Mitel MiCollab, The Audio, Web and Video Conferencing (AWV) component contains an insecure default resource initialization vulnerability that could allow an unauthenticated attacker to execute pre-staged malicious content and achieve arbitrary code execution.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155111\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015\" rel=\"noopener noreferrer nofollow\">www.mitel.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-152070</strong>, Acronis Acronis Backup, The cPanel &amp; WHM plugin contains an improper authorization vulnerability in system log collection that allows for local privilege escalation.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-152070\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://security-advisory.acronis.com/advisories/SEC-12765\" rel=\"noopener noreferrer nofollow\">security-advisory.acronis.com</a>, <a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk\" rel=\"noopener noreferrer nofollow\">www.cisa.gov</a></li>\n<li><strong>CVE-2026-155918</strong>, sudo-project sudo, A privilege escalation vulnerability exists in Sudo that allows local users to bypass site Defaults settings due to how failed SSSD cn=defaults queries are handled.\n  Links: <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-155918\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a>, <a href=\"https://github.com/sudo-project/sudo/blob/v1.9.17p2/plugins/sudoers/sssd.c#L759-L774\" rel=\"noopener noreferrer nofollow\">github.com</a>, <a href=\"https://github.com/sudo-project/sudo/blob/v1.9.17p2/plugins/sudoers/sudoers.c#L247-L254\" rel=\"noopener noreferrer nofollow\">github.com</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-152079",
+   "aliases": [],
+   "title": "Acronis Backup OS Command Injection Vulnerability",
+   "product": "Acronis Acronis Backup",
+   "severity": null,
+   "cvss": null,
+   "kev": true,
+   "epss_percentile": 0.59009,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+    "https://security-advisory.acronis.com/advisories/SEC-12778",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": null,
+   "kev_date_added": "2026-12-18",
+   "match_text": "Acronis Backup OS Command Injection Vulnerability\nAcronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.\nAcronis Acronis Backup",
+   "core_text": "Acronis Acronis Backup\nAcronis Backup OS Command Injection Vulnerability"
+  },
+  {
+   "id": "CVE-2026-152070",
+   "aliases": [],
+   "title": "Acronis Backup Improper Authorization Vulnerability",
+   "product": "Acronis Acronis Backup",
+   "severity": null,
+   "cvss": null,
+   "kev": true,
+   "epss_percentile": 0.03416,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+    "https://security-advisory.acronis.com/advisories/SEC-12765",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": null,
+   "kev_date_added": "2026-12-18",
+   "match_text": "Acronis Backup Improper Authorization Vulnerability\nAcronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.\nAcronis Acronis Backup",
+   "core_text": "Acronis Acronis Backup\nAcronis Backup Improper Authorization Vulnerability"
+  },
+  {
+   "id": "CVE-2026-146857",
+   "aliases": [],
+   "title": "Mitel MiCollab SQL Injection Vulnerability",
+   "product": "Mitel MiCollab",
+   "severity": null,
+   "cvss": null,
+   "kev": true,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+    "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": null,
+   "kev_date_added": "2026-12-18",
+   "match_text": "Mitel MiCollab SQL Injection Vulnerability\nMitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.\nMitel MiCollab",
+   "core_text": "Mitel MiCollab\nMitel MiCollab SQL Injection Vulnerability"
+  },
+  {
+   "id": "CVE-2026-146859",
+   "aliases": [],
+   "title": "Mitel MiCollab OS Command Injection Vulnerability",
+   "product": "Mitel MiCollab",
+   "severity": null,
+   "cvss": null,
+   "kev": true,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+    "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": null,
+   "kev_date_added": "2026-12-18",
+   "match_text": "Mitel MiCollab OS Command Injection Vulnerability\nMitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.\nMitel MiCollab",
+   "core_text": "Mitel MiCollab\nMitel MiCollab OS Command Injection Vulnerability"
+  },
+  {
+   "id": "CVE-2026-146868",
+   "aliases": [],
+   "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "product": "Mitel MiCollab and MiVoice",
+   "severity": null,
+   "cvss": null,
+   "kev": true,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+    "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": null,
+   "kev_date_added": "2026-12-18",
+   "match_text": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability\nMitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.\nMitel MiCollab and MiVoice",
+   "core_text": "Mitel MiCollab and MiVoice\nMitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability"
+  },
+  {
+   "id": "CVE-2026-146879",
+   "aliases": [],
+   "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "product": "Mitel MiCollab",
+   "severity": null,
+   "cvss": null,
+   "kev": true,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+    "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": null,
+   "kev_date_added": "2026-12-18",
+   "match_text": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability\nMitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.\nMitel MiCollab",
+   "core_text": "Mitel MiCollab\nMitel MiCollab Use of Hard-coded Credentials Vulnerability"
+  },
+  {
+   "id": "CVE-2026-146888",
+   "aliases": [],
+   "title": "Mitel MiCollab OS Command Injection Vulnerability",
+   "product": "Mitel MiCollab",
+   "severity": null,
+   "cvss": null,
+   "kev": true,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+    "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": null,
+   "kev_date_added": "2026-12-18",
+   "match_text": "Mitel MiCollab OS Command Injection Vulnerability\nMitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.\nMitel MiCollab",
+   "core_text": "Mitel MiCollab\nMitel MiCollab OS Command Injection Vulnerability"
+  },
+  {
+   "id": "CVE-2026-155111",
+   "aliases": [],
+   "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "product": "Mitel MiCollab",
+   "severity": null,
+   "cvss": null,
+   "kev": true,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+    "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": null,
+   "kev_date_added": "2026-12-18",
+   "match_text": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability\nMitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.\nMitel MiCollab",
+   "core_text": "Mitel MiCollab\nMitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability"
+  },
+  {
+   "id": "CVE-2026-155112",
+   "aliases": [],
+   "title": "Mitel MiCollab OS Command Injection Vulnerability",
+   "product": "Mitel MiCollab",
+   "severity": null,
+   "cvss": null,
+   "kev": true,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+    "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": null,
+   "kev_date_added": "2026-12-18",
+   "match_text": "Mitel MiCollab OS Command Injection Vulnerability\nMitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.\nMitel MiCollab",
+   "core_text": "Mitel MiCollab\nMitel MiCollab OS Command Injection Vulnerability"
+  },
+  {
+   "id": "CVE-2026-155117",
+   "aliases": [],
+   "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "product": "Mitel MiCollab",
+   "severity": null,
+   "cvss": null,
+   "kev": true,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+    "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+    "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk"
+   ],
+   "summarised": true,
+   "published": null,
+   "kev_date_added": "2026-12-18",
+   "match_text": "Mitel MiCollab Untrusted Search Path Vulnerability\nMitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.\nMitel MiCollab",
+   "core_text": "Mitel MiCollab\nMitel MiCollab Untrusted Search Path Vulnerability"
+  },
+  {
+   "id": "CVE-2026-143945",
+   "aliases": [
+    "GHSA-x786-6gw9-p85p"
+   ],
+   "title": "Node.js: V8's JSON parser has a use-after-free",
+   "product": "npm:node",
+   "severity": "critical",
+   "cvss": 9.8,
+   "kev": false,
+   "epss_percentile": 0.70363,
+   "status": "updated",
+   "changes": [
+    "fix released: npm:node@26.15.1"
+   ],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-143945",
+    "https://cna.openjsf.org/security-advisories.html",
+    "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+   ],
+   "summarised": true,
+   "published": "2026-12-17T21:34:47Z",
+   "kev_date_added": null,
+   "match_text": "Node.js: V8's JSON parser has a use-after-free\nA use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A remote, unauthenticated attacker who can send JSON to an application, for example through a request body parsed with JSON.parse() or a framework JSON body parser, can crash the process and, as demonstrated to the project, execute arbitrary code. This vulnerability affects Node.js 26.x.\nnpm:node\nnpm node",
+   "core_text": "npm:node\nnpm node\nNode.js: V8's JSON parser has a use-after-free"
+  },
+  {
+   "id": "CVE-2026-155918",
+   "aliases": [],
+   "title": "Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerability that allows local users to bypass site Default…",
+   "product": "sudo-project sudo",
+   "severity": "high",
+   "cvss": 7.0,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-155918",
+    "https://github.com/sudo-project/sudo/blob/v1.9.17p2/plugins/sudoers/sssd.c#L759-L774",
+    "https://github.com/sudo-project/sudo/blob/v1.9.17p2/plugins/sudoers/sudoers.c#L247-L254"
+   ],
+   "summarised": true,
+   "published": "2026-12-18T21:18:28.660000Z",
+   "kev_date_added": null,
+   "match_text": "Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerability that allows local users to bypass site Defaults settings because sudo_sss_getdefs() treats failed SSSD cn=defaults queries as non-fatal. Users with an SSSD sudo rule can freeze their sudo process via the cgroup v2 freezer until sssd_sudo drops the connection, losing runas_default and running commands as root.\nsudo-project sudo",
+   "core_text": "sudo-project sudo"
+  }
+ ],
+ "sources": [
+  "cisa_kev",
+  "epss",
+  "ghsa",
+  "nvd"
+ ],
+ "deliveries": {}
+}
