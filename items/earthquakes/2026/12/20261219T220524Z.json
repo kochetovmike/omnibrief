@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u7bh",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.2 earthquake — 18 km WNW of Kalkan, Turkey",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bh",
+  "published": "2026-12-19T20:43:15.855000Z",
+  "updated": "2026-12-19T21:21:47.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 36.3339,
+   "lon": 29.2311,
+   "depth_km": 42.7
+  },
+  "fields": {
+   "magnitude": 4.2,
+   "mag_type": "mb",
+   "place": "18 km WNW of Kalkan, Turkey",
+   "country": "Turkey",
+   "depth_km": 42.7,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "817b2f483833f719938a45ff9cc1b144bd4c7a382584f5cc74556ee89a5fc603",
+  "status": "new"
+ }
+]
