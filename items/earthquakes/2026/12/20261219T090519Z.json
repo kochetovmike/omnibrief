@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u78k",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.4 earthquake — 29 km ENE of Palekastro, Greece",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78k",
+  "published": "2026-12-19T06:16:59.489000Z",
+  "updated": "2026-12-19T08:48:52.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 35.2683,
+   "lon": 26.5693,
+   "depth_km": 10.0
+  },
+  "fields": {
+   "magnitude": 4.4,
+   "mag_type": "mb",
+   "place": "29 km ENE of Palekastro, Greece",
+   "country": "Greece",
+   "depth_km": 10,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "ba9e59ab55474c2879c266f56088594786f4ff67c2d6b4db11005cabedef674b",
+  "status": "new"
+ }
+]
