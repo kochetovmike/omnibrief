@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u79f",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.6 earthquake — 43 km SE of Astypálaia, Greece",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
+  "published": "2026-12-19T08:30:45.439000Z",
+  "updated": "2026-12-19T09:24:16.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 36.2756,
+   "lon": 26.6955,
+   "depth_km": 127.872
+  },
+  "fields": {
+   "magnitude": 4.6,
+   "mag_type": "mb",
+   "place": "43 km SE of Astypálaia, Greece",
+   "country": "Greece",
+   "depth_km": 127.872,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "fabc1ae72bce0dd02d72a565a7426cf7473e166aa9020b26a541db9be8d32994",
+  "status": "new"
+ }
+]
