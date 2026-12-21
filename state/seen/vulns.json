@@ -644,7 +644,7 @@
   "first_seen": "2026-12-21T22:05:25.769889Z",
   "kev": false,
   "last_material_change": "2026-12-21T22:05:25.769889Z",
-  "last_seen": "2026-12-21T22:05:25.769889Z",
+  "last_seen": "2026-12-21T23:05:22.672947Z",
   "patched": [],
   "severity": "high"
  },
@@ -13137,7 +13137,7 @@
   "first_seen": "2026-12-21T22:05:25.769889Z",
   "kev": false,
   "last_material_change": "2026-12-21T22:05:25.769889Z",
-  "last_seen": "2026-12-21T22:05:25.769889Z",
+  "last_seen": "2026-12-21T23:05:22.672947Z",
   "patched": [],
   "severity": "high"
  },
@@ -13821,7 +13821,7 @@
   "first_seen": "2026-12-21T20:05:37.728660Z",
   "kev": false,
   "last_material_change": "2026-12-21T20:05:37.728660Z",
-  "last_seen": "2026-12-21T22:05:25.769889Z",
+  "last_seen": "2026-12-21T23:05:22.672947Z",
   "patched": [],
   "severity": "high"
  },
@@ -14064,7 +14064,7 @@
   "first_seen": "2026-12-21T20:05:37.728660Z",
   "kev": false,
   "last_material_change": "2026-12-21T20:05:37.728660Z",
-  "last_seen": "2026-12-21T22:05:25.769889Z",
+  "last_seen": "2026-12-21T23:05:22.672947Z",
   "patched": [],
   "severity": "high"
  },
@@ -15568,7 +15568,7 @@
   "first_seen": "2026-12-21T20:05:37.728660Z",
   "kev": false,
   "last_material_change": "2026-12-21T20:05:37.728660Z",
-  "last_seen": "2026-12-21T22:05:25.769889Z",
+  "last_seen": "2026-12-21T23:05:22.672947Z",
   "patched": [],
   "severity": "high"
  },
@@ -15865,7 +15865,7 @@
   "first_seen": "2026-12-21T20:05:37.728660Z",
   "kev": false,
   "last_material_change": "2026-12-21T20:05:37.728660Z",
-  "last_seen": "2026-12-21T22:05:25.769889Z",
+  "last_seen": "2026-12-21T23:05:22.672947Z",
   "patched": [],
   "severity": "critical"
  },
@@ -15892,7 +15892,7 @@
   "first_seen": "2026-12-21T20:05:37.728660Z",
   "kev": false,
   "last_material_change": "2026-12-21T20:05:37.728660Z",
-  "last_seen": "2026-12-21T22:05:25.769889Z",
+  "last_seen": "2026-12-21T23:05:22.672947Z",
   "patched": [],
   "severity": "critical"
  },
@@ -15984,6 +15984,19 @@
   "last_material_change": "2026-11-26T17:05:14.478845Z",
   "last_seen": "2026-11-26T22:05:18.782244Z",
   "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-92543": {
+  "aliases": [
+   "GHSA-7cfq-22r6-qp73"
+  ],
+  "first_seen": "2026-12-21T23:05:22.672947Z",
+  "kev": false,
+  "last_material_change": "2026-12-21T23:05:22.672947Z",
+  "last_seen": "2026-12-21T23:05:22.672947Z",
+  "patched": [
+   "go:github.com/moby/moby/v2@2.0.0-beta.25"
+  ],
   "severity": "high"
  },
  "CVE-2026-92614": {
