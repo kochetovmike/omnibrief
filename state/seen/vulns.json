@@ -13798,6 +13798,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-147203": {
+  "aliases": [],
+  "first_seen": "2026-12-21T20:05:37.728660Z",
+  "kev": false,
+  "last_material_change": "2026-12-21T20:05:37.728660Z",
+  "last_seen": "2026-12-21T20:05:37.728660Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-147309": {
   "aliases": [],
   "first_seen": "2026-12-11T11:05:15.677538Z",
@@ -14029,6 +14038,15 @@
   "kev": false,
   "last_material_change": "2026-12-10T09:05:21.508065Z",
   "last_seen": "2026-12-10T14:05:18.546425Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-149114": {
+  "aliases": [],
+  "first_seen": "2026-12-21T20:05:37.728660Z",
+  "kev": false,
+  "last_material_change": "2026-12-21T20:05:37.728660Z",
+  "last_seen": "2026-12-21T20:05:37.728660Z",
   "patched": [],
   "severity": "high"
  },
@@ -14725,7 +14743,7 @@
   "first_seen": "2026-12-21T17:05:31.398291Z",
   "kev": false,
   "last_material_change": "2026-12-21T17:05:31.398291Z",
-  "last_seen": "2026-12-21T19:05:22.049378Z",
+  "last_seen": "2026-12-21T20:05:37.728660Z",
   "patched": [],
   "severity": "high"
  },
@@ -15527,6 +15545,15 @@
   "patched": [],
   "severity": "critical"
  },
+ "CVE-2026-6436": {
+  "aliases": [],
+  "first_seen": "2026-12-21T20:05:37.728660Z",
+  "kev": false,
+  "last_material_change": "2026-12-21T20:05:37.728660Z",
+  "last_seen": "2026-12-21T20:05:37.728660Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-65817": {
   "aliases": [],
   "first_seen": "2026-11-23T23:05:24.032197Z",
@@ -15815,6 +15842,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-86704": {
+  "aliases": [],
+  "first_seen": "2026-12-21T20:05:37.728660Z",
+  "kev": false,
+  "last_material_change": "2026-12-21T20:05:37.728660Z",
+  "last_seen": "2026-12-21T20:05:37.728660Z",
+  "patched": [],
+  "severity": "critical"
+ },
  "CVE-2026-86934": {
   "aliases": [],
   "first_seen": "2026-12-16T19:05:23.277075Z",
@@ -15832,6 +15868,15 @@
   "last_seen": "2026-12-09T00:05:18.758151Z",
   "patched": [],
   "severity": "high"
+ },
+ "CVE-2026-87751": {
+  "aliases": [],
+  "first_seen": "2026-12-21T20:05:37.728660Z",
+  "kev": false,
+  "last_material_change": "2026-12-21T20:05:37.728660Z",
+  "last_seen": "2026-12-21T20:05:37.728660Z",
+  "patched": [],
+  "severity": "critical"
  },
  "CVE-2026-87887": {
   "aliases": [],
