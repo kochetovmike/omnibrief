@@ -639,6 +639,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-114015": {
+  "aliases": [],
+  "first_seen": "2026-12-21T22:05:25.769889Z",
+  "kev": false,
+  "last_material_change": "2026-12-21T22:05:25.769889Z",
+  "last_seen": "2026-12-21T22:05:25.769889Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-115809": {
   "aliases": [],
   "first_seen": "2026-12-10T08:05:15.049606Z",
@@ -13123,6 +13132,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-145459": {
+  "aliases": [],
+  "first_seen": "2026-12-21T22:05:25.769889Z",
+  "kev": false,
+  "last_material_change": "2026-12-21T22:05:25.769889Z",
+  "last_seen": "2026-12-21T22:05:25.769889Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-145549": {
   "aliases": [],
   "first_seen": "2026-12-16T04:05:18.122553Z",
@@ -13803,7 +13821,7 @@
   "first_seen": "2026-12-21T20:05:37.728660Z",
   "kev": false,
   "last_material_change": "2026-12-21T20:05:37.728660Z",
-  "last_seen": "2026-12-21T21:05:22.086003Z",
+  "last_seen": "2026-12-21T22:05:25.769889Z",
   "patched": [],
   "severity": "high"
  },
@@ -14046,7 +14064,7 @@
   "first_seen": "2026-12-21T20:05:37.728660Z",
   "kev": false,
   "last_material_change": "2026-12-21T20:05:37.728660Z",
-  "last_seen": "2026-12-21T21:05:22.086003Z",
+  "last_seen": "2026-12-21T22:05:25.769889Z",
   "patched": [],
   "severity": "high"
  },
@@ -14743,7 +14761,7 @@
   "first_seen": "2026-12-21T17:05:31.398291Z",
   "kev": false,
   "last_material_change": "2026-12-21T17:05:31.398291Z",
-  "last_seen": "2026-12-21T21:05:22.086003Z",
+  "last_seen": "2026-12-21T22:05:25.769889Z",
   "patched": [],
   "severity": "high"
  },
@@ -15550,7 +15568,7 @@
   "first_seen": "2026-12-21T20:05:37.728660Z",
   "kev": false,
   "last_material_change": "2026-12-21T20:05:37.728660Z",
-  "last_seen": "2026-12-21T21:05:22.086003Z",
+  "last_seen": "2026-12-21T22:05:25.769889Z",
   "patched": [],
   "severity": "high"
  },
@@ -15847,7 +15865,7 @@
   "first_seen": "2026-12-21T20:05:37.728660Z",
   "kev": false,
   "last_material_change": "2026-12-21T20:05:37.728660Z",
-  "last_seen": "2026-12-21T21:05:22.086003Z",
+  "last_seen": "2026-12-21T22:05:25.769889Z",
   "patched": [],
   "severity": "critical"
  },
@@ -15874,7 +15892,7 @@
   "first_seen": "2026-12-21T20:05:37.728660Z",
   "kev": false,
   "last_material_change": "2026-12-21T20:05:37.728660Z",
-  "last_seen": "2026-12-21T21:05:22.086003Z",
+  "last_seen": "2026-12-21T22:05:25.769889Z",
   "patched": [],
   "severity": "critical"
  },
