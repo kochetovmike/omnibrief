@@ -806,7 +806,7 @@
   "first_seen": "2026-12-20T21:05:27.356396Z",
   "kev": false,
   "last_material_change": "2026-12-20T21:05:27.356396Z",
-  "last_seen": "2026-12-20T23:05:21.227067Z",
+  "last_seen": "2026-12-21T00:05:28.450482Z",
   "patched": [],
   "severity": "high"
  },
@@ -14212,7 +14212,7 @@
   "first_seen": "2026-12-20T22:02:18.679073Z",
   "kev": false,
   "last_material_change": "2026-12-20T22:02:18.679073Z",
-  "last_seen": "2026-12-20T23:05:21.227067Z",
+  "last_seen": "2026-12-21T00:05:28.450482Z",
   "patched": [],
   "severity": "critical"
  },
@@ -14431,7 +14431,7 @@
   "first_seen": "2026-12-20T22:02:18.679073Z",
   "kev": false,
   "last_material_change": "2026-12-20T22:02:18.679073Z",
-  "last_seen": "2026-12-20T23:05:21.227067Z",
+  "last_seen": "2026-12-21T00:05:28.450482Z",
   "patched": [],
   "severity": "high"
  },
@@ -14440,7 +14440,7 @@
   "first_seen": "2026-12-20T22:02:18.679073Z",
   "kev": false,
   "last_material_change": "2026-12-20T22:02:18.679073Z",
-  "last_seen": "2026-12-20T23:05:21.227067Z",
+  "last_seen": "2026-12-21T00:05:28.450482Z",
   "patched": [],
   "severity": "high"
  },
@@ -14496,7 +14496,7 @@
   "first_seen": "2026-12-20T22:02:18.679073Z",
   "kev": false,
   "last_material_change": "2026-12-20T22:02:18.679073Z",
-  "last_seen": "2026-12-20T23:05:21.227067Z",
+  "last_seen": "2026-12-21T00:05:28.450482Z",
   "patched": [],
   "severity": "critical"
  },
@@ -14507,7 +14507,7 @@
   "first_seen": "2026-12-20T22:02:18.679073Z",
   "kev": false,
   "last_material_change": "2026-12-20T22:02:18.679073Z",
-  "last_seen": "2026-12-20T23:05:21.227067Z",
+  "last_seen": "2026-12-21T00:05:28.450482Z",
   "patched": [],
   "severity": "critical"
  },
@@ -14518,7 +14518,7 @@
   "first_seen": "2026-12-20T22:02:18.679073Z",
   "kev": false,
   "last_material_change": "2026-12-20T22:02:18.679073Z",
-  "last_seen": "2026-12-20T23:05:21.227067Z",
+  "last_seen": "2026-12-21T00:05:28.450482Z",
   "patched": [],
   "severity": "high"
  },
@@ -14689,7 +14689,7 @@
   "first_seen": "2026-12-20T22:02:18.679073Z",
   "kev": false,
   "last_material_change": "2026-12-20T22:02:18.679073Z",
-  "last_seen": "2026-12-20T23:05:21.227067Z",
+  "last_seen": "2026-12-21T00:05:28.450482Z",
   "patched": [],
   "severity": "high"
  },
