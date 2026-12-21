@@ -14720,6 +14720,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-156671": {
+  "aliases": [],
+  "first_seen": "2026-12-21T17:05:31.398291Z",
+  "kev": false,
+  "last_material_change": "2026-12-21T17:05:31.398291Z",
+  "last_seen": "2026-12-21T17:05:31.398291Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-16795": {
   "aliases": [],
   "first_seen": "2026-12-11T07:05:16.576915Z",
