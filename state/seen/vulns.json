@@ -8739,7 +8739,7 @@
   "first_seen": "2026-12-22T08:05:31.128320Z",
   "kev": false,
   "last_material_change": "2026-12-22T08:05:31.128320Z",
-  "last_seen": "2026-12-22T08:05:31.128320Z",
+  "last_seen": "2026-12-22T09:05:26.556508Z",
   "patched": [],
   "severity": "high"
  },
@@ -13995,7 +13995,7 @@
   "first_seen": "2026-12-22T06:05:22.909989Z",
   "kev": false,
   "last_material_change": "2026-12-22T06:05:22.909989Z",
-  "last_seen": "2026-12-22T08:05:31.128320Z",
+  "last_seen": "2026-12-22T09:05:26.556508Z",
   "patched": [],
   "severity": "critical"
  },
