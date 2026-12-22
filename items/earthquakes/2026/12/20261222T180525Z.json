@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u7x6",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.8 earthquake — 2 km WNW of Agrón, Spain",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
+  "published": "2026-12-22T16:32:35.699000Z",
+  "updated": "2026-12-22T17:53:02.885000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 37.0406,
+   "lon": -3.8537,
+   "depth_km": 7.412
+  },
+  "fields": {
+   "magnitude": 4.8,
+   "mag_type": "mb",
+   "place": "2 km WNW of Agrón, Spain",
+   "country": "Spain",
+   "depth_km": 7.412,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": 8
+  },
+  "material_hash": "4e61579cb5cf8ebc0e78b3f4d73d8c5385a4b3a9998c0712273f0d4c0b128f40",
+  "status": "new"
+ }
+]
