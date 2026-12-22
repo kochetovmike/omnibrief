@@ -8734,6 +8734,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-135115": {
+  "aliases": [],
+  "first_seen": "2026-12-22T08:05:31.128320Z",
+  "kev": false,
+  "last_material_change": "2026-12-22T08:05:31.128320Z",
+  "last_seen": "2026-12-22T08:05:31.128320Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-135133": {
   "aliases": [],
   "first_seen": "2026-11-25T17:44:13.544406Z",
@@ -13986,7 +13995,7 @@
   "first_seen": "2026-12-22T06:05:22.909989Z",
   "kev": false,
   "last_material_change": "2026-12-22T06:05:22.909989Z",
-  "last_seen": "2026-12-22T07:05:21.211230Z",
+  "last_seen": "2026-12-22T08:05:31.128320Z",
   "patched": [],
   "severity": "critical"
  },
