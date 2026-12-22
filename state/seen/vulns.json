@@ -543,7 +543,7 @@
   "first_seen": "2026-12-22T19:05:25.107610Z",
   "kev": false,
   "last_material_change": "2026-12-22T19:05:25.107610Z",
-  "last_seen": "2026-12-22T22:05:24.622917Z",
+  "last_seen": "2026-12-22T23:05:25.828070Z",
   "patched": [],
   "severity": "high"
  },
@@ -687,7 +687,7 @@
   "first_seen": "2026-12-22T19:05:25.107610Z",
   "kev": false,
   "last_material_change": "2026-12-22T19:05:25.107610Z",
-  "last_seen": "2026-12-22T22:05:24.622917Z",
+  "last_seen": "2026-12-22T23:05:25.828070Z",
   "patched": [],
   "severity": "high"
  },
@@ -11119,7 +11119,7 @@
   "first_seen": "2026-12-22T18:05:25.296044Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-22T22:05:24.622917Z",
+  "last_seen": "2026-12-22T23:05:25.828070Z",
   "patched": [],
   "severity": null
  },
@@ -13198,7 +13198,7 @@
   "first_seen": "2026-12-21T22:05:25.769889Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-22T22:05:24.622917Z",
+  "last_seen": "2026-12-22T23:05:25.828070Z",
   "patched": [],
   "severity": "high"
  },
@@ -14537,7 +14537,7 @@
   "first_seen": "2026-12-22T19:05:25.107610Z",
   "kev": false,
   "last_material_change": "2026-12-22T19:05:25.107610Z",
-  "last_seen": "2026-12-22T22:05:24.622917Z",
+  "last_seen": "2026-12-22T23:05:25.828070Z",
   "patched": [],
   "severity": "critical"
  },
@@ -14705,7 +14705,7 @@
   "first_seen": "2026-12-22T19:05:25.107610Z",
   "kev": false,
   "last_material_change": "2026-12-22T19:05:25.107610Z",
-  "last_seen": "2026-12-22T22:05:24.622917Z",
+  "last_seen": "2026-12-22T23:05:25.828070Z",
   "patched": [],
   "severity": "critical"
  },
@@ -15571,12 +15571,17 @@
   "severity": "critical"
  },
  "CVE-2026-59414": {
-  "aliases": [],
+  "aliases": [
+   "GHSA-qrf8-rpgm-gx6r"
+  ],
   "first_seen": "2026-12-02T09:05:20.976103Z",
   "kev": false,
-  "last_material_change": "2026-12-02T09:05:20.976103Z",
-  "last_seen": "2026-12-02T14:05:22.072129Z",
-  "patched": [],
+  "last_material_change": "2026-12-22T23:05:25.828070Z",
+  "last_seen": "2026-12-22T23:05:25.828070Z",
+  "patched": [
+   "maven:org.springframework.boot:spring-boot-security@4.0.10",
+   "maven:org.springframework.boot:spring-boot-security@4.1.3"
+  ],
   "severity": "critical"
  },
  "CVE-2026-59425": {
