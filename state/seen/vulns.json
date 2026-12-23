@@ -664,6 +664,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-115511": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-115809": {
   "aliases": [],
   "first_seen": "2026-12-10T08:05:15.049606Z",
@@ -826,6 +835,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-118069": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-118121": {
   "aliases": [],
   "first_seen": "2026-12-08T19:05:22.993025Z",
@@ -939,7 +957,7 @@
   "first_seen": "2026-12-23T04:05:21.504566Z",
   "kev": false,
   "last_material_change": "2026-12-23T04:05:21.504566Z",
-  "last_seen": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -4823,7 +4841,7 @@
   "first_seen": "2026-12-23T04:05:21.504566Z",
   "kev": false,
   "last_material_change": "2026-12-23T04:05:21.504566Z",
-  "last_seen": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -5170,6 +5188,15 @@
   "kev": false,
   "last_material_change": "2026-12-03T08:05:16.257147Z",
   "last_seen": "2026-12-03T13:05:27.589370Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-128103": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -5811,6 +5838,15 @@
   "patched": [
    "npm:@enclave-vm/core@2.19.0"
   ],
+  "severity": "high"
+ },
+ "CVE-2026-129324": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
   "severity": "high"
  },
  "CVE-2026-129325": {
@@ -7388,6 +7424,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-131839": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-131840": {
   "aliases": [],
   "first_seen": "2026-12-10T06:05:19.372579Z",
@@ -8053,6 +8098,15 @@
   "last_seen": "2026-11-27T23:05:14.815920Z",
   "patched": [],
   "severity": null
+ },
+ "CVE-2026-133328": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
  },
  "CVE-2026-133331": {
   "aliases": [],
@@ -10621,6 +10675,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-136602": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-136603": {
   "aliases": [],
   "first_seen": "2026-12-16T09:05:31.963542Z",
@@ -10752,6 +10815,24 @@
   "kev": false,
   "last_material_change": "2026-12-10T06:05:19.372579Z",
   "last_seen": "2026-12-10T11:05:15.988347Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-136940": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-136948": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -11137,7 +11218,7 @@
   "first_seen": "2026-12-22T18:05:25.296044Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": null
  },
@@ -11485,12 +11566,30 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-141366": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-141368": {
   "aliases": [],
   "first_seen": "2026-12-15T07:05:15.915666Z",
   "kev": false,
   "last_material_change": "2026-12-15T07:05:15.915666Z",
   "last_seen": "2026-12-15T12:05:20.272560Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-141369": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -11518,6 +11617,15 @@
   "kev": false,
   "last_material_change": "2026-12-17T16:05:16.398867Z",
   "last_seen": "2026-12-17T21:05:25.228020Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-141427": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -12679,7 +12787,7 @@
   "first_seen": "2026-12-23T04:05:21.504566Z",
   "kev": false,
   "last_material_change": "2026-12-23T04:05:21.504566Z",
-  "last_seen": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -12850,7 +12958,7 @@
   "first_seen": "2026-12-23T04:05:21.504566Z",
   "kev": false,
   "last_material_change": "2026-12-23T04:05:21.504566Z",
-  "last_seen": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -13234,7 +13342,7 @@
   "first_seen": "2026-12-21T22:05:25.769889Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -14105,6 +14213,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-147790": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-147825": {
   "aliases": [],
   "first_seen": "2026-12-11T10:05:18.255036Z",
@@ -14318,6 +14435,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-149704": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-149763": {
   "aliases": [],
   "first_seen": "2026-12-10T20:05:16.174743Z",
@@ -14346,6 +14472,15 @@
   "last_seen": "2026-12-11T05:05:15.987057Z",
   "patched": [],
   "severity": "critical"
+ },
+ "CVE-2026-149925": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
  },
  "CVE-2026-150035": {
   "aliases": [
@@ -14478,6 +14613,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-151676": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-151679": {
   "aliases": [],
   "first_seen": "2026-12-16T05:05:18.003207Z",
@@ -14519,7 +14663,7 @@
   "first_seen": "2026-12-23T04:05:21.504566Z",
   "kev": false,
   "last_material_change": "2026-12-23T04:05:21.504566Z",
-  "last_seen": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -14547,6 +14691,24 @@
   "kev": false,
   "last_material_change": "2026-12-16T04:05:18.122553Z",
   "last_seen": "2026-12-16T09:05:31.963542Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-151963": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-151991": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
@@ -16213,6 +16375,15 @@
   "patched": [],
   "severity": "critical"
  },
+ "CVE-2026-96569": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-96991": {
   "aliases": [],
   "first_seen": "2026-11-22T01:55:21.077131Z",
@@ -16228,6 +16399,15 @@
   "kev": false,
   "last_material_change": "2026-12-05T11:05:18.268612Z",
   "last_seen": "2026-12-05T16:05:17.566065Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-97021": {
+  "aliases": [],
+  "first_seen": "2026-12-23T05:05:23.042873Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T05:05:23.042873Z",
+  "last_seen": "2026-12-23T05:05:23.042873Z",
   "patched": [],
   "severity": "high"
  },
