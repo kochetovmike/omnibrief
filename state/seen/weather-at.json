@@ -33,5 +33,10 @@
   "first_seen": "2026-11-26T05:05:15.835597+00:00",
   "last_seen": "2026-11-26T17:05:14.478845+00:00",
   "material_hash": "d3a95e8e3e05984cae2bdb06557fb5f658e5ca685633af89181a6061e43f06bb"
+ },
+ "geosphere:w4905c2v1": {
+  "first_seen": "2026-12-23T12:05:24.245020+00:00",
+  "last_seen": "2026-12-23T12:05:24.245020+00:00",
+  "material_hash": "f19d68282b7533f9f7f80e9990eb9a926c6693ac5dcdde2b6afc04e2fe38f622"
  }
 }
