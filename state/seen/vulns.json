@@ -934,6 +934,15 @@
   "patched": [],
   "severity": "critical"
  },
+ "CVE-2026-118520": {
+  "aliases": [],
+  "first_seen": "2026-12-23T04:05:21.504566Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T04:05:21.504566Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-118743": {
   "aliases": [],
   "first_seen": "2026-12-04T01:05:18.314509Z",
@@ -4806,6 +4815,15 @@
   "kev": false,
   "last_material_change": "2026-12-15T14:05:18.906232Z",
   "last_seen": "2026-12-15T18:05:26.508087Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-126702": {
+  "aliases": [],
+  "first_seen": "2026-12-23T04:05:21.504566Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T04:05:21.504566Z",
   "patched": [],
   "severity": "high"
  },
@@ -11119,7 +11137,7 @@
   "first_seen": "2026-12-22T18:05:25.296044Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-23T03:05:20.832869Z",
+  "last_seen": "2026-12-23T04:05:21.504566Z",
   "patched": [],
   "severity": null
  },
@@ -12656,6 +12674,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-144256": {
+  "aliases": [],
+  "first_seen": "2026-12-23T04:05:21.504566Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T04:05:21.504566Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-144258": {
   "aliases": [],
   "first_seen": "2026-12-15T07:05:15.915666Z",
@@ -12815,6 +12842,15 @@
   "kev": false,
   "last_material_change": "2026-12-08T19:05:22.993025Z",
   "last_seen": "2026-12-09T00:05:18.758151Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-144396": {
+  "aliases": [],
+  "first_seen": "2026-12-23T04:05:21.504566Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T04:05:21.504566Z",
   "patched": [],
   "severity": "high"
  },
@@ -13198,7 +13234,7 @@
   "first_seen": "2026-12-21T22:05:25.769889Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-23T03:05:20.832869Z",
+  "last_seen": "2026-12-23T04:05:21.504566Z",
   "patched": [],
   "severity": "high"
  },
@@ -14478,6 +14514,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-151954": {
+  "aliases": [],
+  "first_seen": "2026-12-23T04:05:21.504566Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T04:05:21.504566Z",
+  "last_seen": "2026-12-23T04:05:21.504566Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-151956": {
   "aliases": [],
   "first_seen": "2026-12-17T16:05:16.398867Z",
@@ -15577,7 +15622,7 @@
   "first_seen": "2026-12-02T09:05:20.976103Z",
   "kev": false,
   "last_material_change": "2026-12-22T23:05:25.828070Z",
-  "last_seen": "2026-12-23T03:05:20.832869Z",
+  "last_seen": "2026-12-23T04:05:21.504566Z",
   "patched": [
    "maven:org.springframework.boot:spring-boot-security@4.0.10",
    "maven:org.springframework.boot:spring-boot-security@4.1.3"
