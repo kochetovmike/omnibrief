@@ -1,0 +1,301 @@
+{
+ "topic": "vulns",
+ "run_id": "20261223T060522Z",
+ "created_utc": "2026-12-23T06:05:22.391030Z",
+ "title": "Vulnerability digest — 23 Dec 2026, 07:05 CET",
+ "summarised": true,
+ "markdown": "- **CVE-2026-109451**, levelfourstorefront WP EasyCart: Shopping Cart and eCommerce Store, The plugin is vulnerable to privilege escalation in all versions up to and including 6.0.9 via specific AJAX endpoints due to missing administrative checks.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-109451)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin.php#L265)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin_user_role_table.php#L218)\n\n- **CVE-2026-147763**, stellarwp GiveWP – Donation Plugin and Fundraising Platform, The plugin is vulnerable to privilege escalation via administrator account takeover in all versions up to and including 4.21.1 due to missing authorization checks on a preview email endpoint.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-147763)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/admin/emails/abstract-email-notification.php#L873)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/admin/emails/abstract-email-notification.php#L939)\n\n- **CVE-2026-126718**, essekia Tablesome – Form Entries DB & Table for WPForms, CF7, Elementor & More, The plugin is vulnerable to privilege escalation in all versions up to and including 1.3.0 due to improper role validation and handling during frontend user creation workflows.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-126718)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/tablesome/tags/1.2.16/workflow-library/actions/wp-user-creation.php#L135)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/tablesome/tags/1.2.16/workflow-library/actions/wp-user-creation.php#L47)\n\n- **CVE-2026-147727**, wpchill Modula Image Gallery – Photo Grid & Video Gallery, The plugin is vulnerable to unauthorized file deletion in all versions up to and including 3.0.22 because an import authorization function fails to perform ownership checks on specific orphaned paths.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-147727)\n  - [Plugin Browser](https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/)\n  - [Source Code Reference](https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/tags/3.0.22/includes/admin/helpers/class-modula-folder-import-path.php#L180)\n\n- **CVE-2026-147759**, koen12344 Post to Google My Business (Google Business Profile), The plugin is vulnerable to missing authorization in versions up to and including 3.6.4 because bulk deletion actions do not adequately restrict subposts based on user ownership or parent matching.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-147759)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.5.8/src/PostTypes/AbstractRepository.php#L77)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.5.8/src/Subscriber/SubPostListAjaxSubscriber.php#L37)\n\n- **CVE-2026-149718**, logtivity Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress, The plugin is vulnerable to PHP object injection via deserialization of untrusted input in all versions up to and including 3.3.15, allowing unauthenticated attackers to inject objects that may leverage existing POP chains.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-149718)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/Core/Services/Logtivity_Logger.php#L179)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/Loggers/Core/Logtivity_Comment.php#L151)\n\n- **CVE-2026-149806**, logtivity Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress, The plugin is vulnerable to PHP object injection via deserialization in versions up to and including 3.3.15, allowing authenticated users with subscriber-level access and above to inject objects.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-149806)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/functions/functions.php#L292)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/Base/Logtivity_Abstract_Logger.php#L124)\n\n- **CVE-2026-151988**, wpdevteam Essential Addons for Elementor – Popular Elementor Templates & Widgets, The plugin is vulnerable to time-based SQL injection in all versions up to and including 6.8.12 via an insufficiently escaped parameter in an AJAX endpoint that publicly dispenses valid nonces.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-151988)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L124)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L151)\n\n- **CVE-2026-141541**, properfraction ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content, The plugin is vulnerable to stored cross-site scripting in all versions up to and including 4.18.2 via the billing address parameter, executing when an administrator reviews customer entries.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-141541)\n  - [External Exploit Reference](https://pastebin.com/raw/LtEDNYQL)\n  - [Source Code Reference](https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/assets/js/admin.js#L154)\n\n- **CVE-2026-142460**, e4jvikwp VikRentItems Flexible Rental Management System, The plugin is vulnerable to stored cross-site scripting in all versions up to and including 1.2.9 via an optionals parameter due to insufficient input sanitization and output escaping.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-142460)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.10/site/controller.php#L604)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.9/admin/views/editorder/tmpl/default.php#L599)\n\n- **CVE-2026-144347**, wplingua Translate and boost SEO – Automatic AI translation – wpLingua, The plugin is vulnerable to stored DOM-based cross-site scripting in all versions up to and including 3.3.3 via translation post meta populated from unauthenticated comment submissions.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-144347)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/wplingua/tags/3.3.2/assets/js/admin/edit-translation.js#L17)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/wplingua/tags/3.3.2/inc/admin/translation-meta.php#L109)\n\n- **CVE-2026-146734**, e4jvikwp VikRentCar Car Rental Management System, The plugin is vulnerable to stored cross-site scripting in all versions up to and including 1.4.12 via file upload parameters lacking proper sanitization and output escaping.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-146734)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/vikrentcar/tags/1.4.12/site/controller.php#L1865)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/vikrentcar/tags/1.4.12/site/controller.php#L1932)\n\n- **CVE-2026-147384**, roxnor ElementsKit Elementor Addons – Advanced Widgets & Templates Addons for Elementor, The plugin is vulnerable to stored cross-site scripting in all versions up to and including 4.4.0 due to insufficient input sanitization and output escaping on reflected form fields.\n  - [NVD Record](https://nvd.nist.gov/vuln/detail/CVE-2026-147384)\n  - [Source Code Reference 1](https://plugins.trac.wordpress.org/browser/elementskit-lite/tags/4.3.0/widgets/contact-form7/contact-form7.php#L38)\n  - [Source Code Reference 2](https://plugins.trac.wordpress.org/browser/elementskit-lite/tags/4.3.0/widgets/contact-form7/contact-form7.php#L874)\n\n*Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — [Sources & licences](https://kochetovmike.github.io/omnibrief/about.html). This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.*",
+ "html": "<ul>\n<li><strong>CVE-2026-109451</strong>, levelfourstorefront WP EasyCart: Shopping Cart and eCommerce Store, The plugin is vulnerable to privilege escalation in all versions up to and including 6.0.9 via specific AJAX endpoints due to missing administrative checks.</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-109451\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin.php#L265\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin_user_role_table.php#L218\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-147763</strong>, stellarwp GiveWP – Donation Plugin and Fundraising Platform, The plugin is vulnerable to privilege escalation via administrator account takeover in all versions up to and including 4.21.1 due to missing authorization checks on a preview email endpoint.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147763\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/admin/emails/abstract-email-notification.php#L873\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/admin/emails/abstract-email-notification.php#L939\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-126718</strong>, essekia Tablesome – Form Entries DB &amp; Table for WPForms, CF7, Elementor &amp; More, The plugin is vulnerable to privilege escalation in all versions up to and including 1.3.0 due to improper role validation and handling during frontend user creation workflows.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-126718\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/tablesome/tags/1.2.16/workflow-library/actions/wp-user-creation.php#L135\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/tablesome/tags/1.2.16/workflow-library/actions/wp-user-creation.php#L47\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-147727</strong>, wpchill Modula Image Gallery – Photo Grid &amp; Video Gallery, The plugin is vulnerable to unauthorized file deletion in all versions up to and including 3.0.22 because an import authorization function fails to perform ownership checks on specific orphaned paths.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147727\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/tags/3.0.22/includes/admin/helpers/class-modula-folder-import-path.php#L180\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-147759</strong>, koen12344 Post to Google My Business (Google Business Profile), The plugin is vulnerable to missing authorization in versions up to and including 3.6.4 because bulk deletion actions do not adequately restrict subposts based on user ownership or parent matching.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147759\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.5.8/src/PostTypes/AbstractRepository.php#L77\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.5.8/src/Subscriber/SubPostListAjaxSubscriber.php#L37\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-149718</strong>, logtivity Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress, The plugin is vulnerable to PHP object injection via deserialization of untrusted input in all versions up to and including 3.3.15, allowing unauthenticated attackers to inject objects that may leverage existing POP chains.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149718\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/Core/Services/Logtivity_Logger.php#L179\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/Loggers/Core/Logtivity_Comment.php#L151\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-149806</strong>, logtivity Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress, The plugin is vulnerable to PHP object injection via deserialization in versions up to and including 3.3.15, allowing authenticated users with subscriber-level access and above to inject objects.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149806\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/functions/functions.php#L292\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/Base/Logtivity_Abstract_Logger.php#L124\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-151988</strong>, wpdevteam Essential Addons for Elementor – Popular Elementor Templates &amp; Widgets, The plugin is vulnerable to time-based SQL injection in all versions up to and including 6.8.12 via an insufficiently escaped parameter in an AJAX endpoint that publicly dispenses valid nonces.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-151988\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L124\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L151\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-141541</strong>, properfraction ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration &amp; Login Form, User Profile &amp; Restrict Content, The plugin is vulnerable to stored cross-site scripting in all versions up to and including 4.18.2 via the billing address parameter, executing when an administrator reviews customer entries.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-141541\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://pastebin.com/raw/LtEDNYQL\" rel=\"noopener noreferrer nofollow\">pastebin.com</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/assets/js/admin.js#L154\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-142460</strong>, e4jvikwp VikRentItems Flexible Rental Management System, The plugin is vulnerable to stored cross-site scripting in all versions up to and including 1.2.9 via an optionals parameter due to insufficient input sanitization and output escaping.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-142460\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.10/site/controller.php#L604\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.9/admin/views/editorder/tmpl/default.php#L599\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-144347</strong>, wplingua Translate and boost SEO – Automatic AI translation – wpLingua, The plugin is vulnerable to stored DOM-based cross-site scripting in all versions up to and including 3.3.3 via translation post meta populated from unauthenticated comment submissions.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-144347\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/wplingua/tags/3.3.2/assets/js/admin/edit-translation.js#L17\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/wplingua/tags/3.3.2/inc/admin/translation-meta.php#L109\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-146734</strong>, e4jvikwp VikRentCar Car Rental Management System, The plugin is vulnerable to stored cross-site scripting in all versions up to and including 1.4.12 via file upload parameters lacking proper sanitization and output escaping.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-146734\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/vikrentcar/tags/1.4.12/site/controller.php#L1865\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li>\n<p><a href=\"https://plugins.trac.wordpress.org/browser/vikrentcar/tags/1.4.12/site/controller.php#L1932\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></p>\n</li>\n<li>\n<p><strong>CVE-2026-147384</strong>, roxnor ElementsKit Elementor Addons – Advanced Widgets &amp; Templates Addons for Elementor, The plugin is vulnerable to stored cross-site scripting in all versions up to and including 4.4.0 due to insufficient input sanitization and output escaping on reflected form fields.</p>\n</li>\n<li><a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-147384\" rel=\"noopener noreferrer nofollow\">nvd.nist.gov</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/elementskit-lite/tags/4.3.0/widgets/contact-form7/contact-form7.php#L38\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n<li><a href=\"https://plugins.trac.wordpress.org/browser/elementskit-lite/tags/4.3.0/widgets/contact-form7/contact-form7.php#L874\" rel=\"noopener noreferrer nofollow\">plugins.trac.wordpress.org</a></li>\n</ul>\n<p><em>Data from CISA KEV, NVD, the GitHub Advisory Database and EPSS — <a href=\"https://kochetovmike.github.io/omnibrief/about.html\" rel=\"noopener noreferrer nofollow\">Sources &amp; licences</a>. This product uses the NVD API but is not endorsed or certified by the NVD. Summaries are machine-generated by Omnibrief and may contain errors; always check the linked original.</em></p>",
+ "items": [
+  {
+   "id": "CVE-2026-109451",
+   "aliases": [],
+   "title": "The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulnerable to Privilege Escalation in all ver…",
+   "product": "levelfourstorefront WP EasyCart: Shopping Cart and eCommerce Store",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-109451",
+    "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin.php#L265",
+    "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin_user_role_table.php#L218"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:42.300000Z",
+   "kev_date_added": null,
+   "match_text": "The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 6.0.9 via the `ecv2_role_assign`, `ecv2_role_toggle_access`, and `ecv2_role_save` AJAX endpoints. This is due to the role-editor handlers authorizing solely on the plugin-defined `wpec_users` capability — without replicating the `admin_access` guard that the sibling user editor enforces in `wp_easycart_admin_user_table.php` — making `manage_options` or any equivalent administrative check entirely absent from these mutation paths. This makes it possible for authenticated attackers with WP EasyCart Store Manager-level access (a plugin-defined custom role that holds `wpec_users` but explicitly not `manage_options`) and above to escalate their privileges to EasyCart administrator by using `ecv2_role_assign` to move any user account into the built-in admin role (`role_id=1`, `admin_access=1`), or by using `ecv2_role_toggle_access` / `ecv2_role_save` to flip `admin_access` on any existing role. Exploitation is trivial for any Store Manager: the Users ▸ Roles screen is reachable with the `wpec_users` capability, and the required `wp-easycart-rolev2` nonce is emitted directly in the page HTML, meaning a single crafted POST request to `ecv2_role_assign` is sufficient to complete the escalation.\nlevelfourstorefront WP EasyCart: Shopping Cart and eCommerce Store",
+   "core_text": "levelfourstorefront WP EasyCart: Shopping Cart and eCommerce Store"
+  },
+  {
+   "id": "CVE-2026-147763",
+   "aliases": [],
+   "title": "The GiveWP – Donation Plugin and Fundraising Platform plugin for WordPress is vulnerable to Privilege Escalation via Adm…",
+   "product": "stellarwp GiveWP – Donation Plugin and Fundraising Platform",
+   "severity": "high",
+   "cvss": 8.8,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147763",
+    "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/admin/emails/abstract-email-notification.php#L873",
+    "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/admin/emails/abstract-email-notification.php#L939"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:53.020000Z",
+   "kev_date_added": null,
+   "match_text": "The GiveWP – Donation Plugin and Fundraising Platform plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 4.21.1 This is due to the `give_action=preview_email` endpoint reading the target `user_id` directly from the GET parameter in `Give_Email_Notification::preview_email_template_tags()` and passing it to `give_get_reset_password_url()` — which calls WordPress core's `get_password_reset_key()` for any user the requester names and echoes the resulting `wp-login.php?action=rp&key=...&login=<victim>` URL back in the preview HTML response — without any ownership or authorization check verifying that the requesting user has rights over the targeted account; `absint()` is applied to the parameter but only coerces it to an integer and does not restrict which user ID may be targeted. This makes it possible for authenticated attackers with GiveWP Manager-level access (the `manage_give_settings` capability) and above to supply an arbitrary `user_id` — such as `1` for an administrator — receive a cryptographically valid password reset URL in the response, and use it to set a new password and take over that administrator account. The endpoint is gated by the `manage_give_settings` capability and a `give-preview-email` nonce, but both are freely available to the GiveWP Manager custom role via the Give email settings page; that role intentionally lacks the `edit_users` and `promote_users` capabilities WordPres",
+   "core_text": "stellarwp GiveWP – Donation Plugin and Fundraising Platform"
+  },
+  {
+   "id": "CVE-2026-126718",
+   "aliases": [],
+   "title": "The Tablesome Table – Contact Form DB – WPForms, CF7, Gravity, Forminator, Fluent plugin for WordPress is vulnerable to …",
+   "product": "essekia Tablesome – Form Entries DB & Table for WPForms, CF7, Elementor & More",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-126718",
+    "https://plugins.trac.wordpress.org/browser/tablesome/tags/1.2.16/workflow-library/actions/wp-user-creation.php#L135",
+    "https://plugins.trac.wordpress.org/browser/tablesome/tags/1.2.16/workflow-library/actions/wp-user-creation.php#L47"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:45.470000Z",
+   "kev_date_added": null,
+   "match_text": "The Tablesome Table – Contact Form DB – WPForms, CF7, Gravity, Forminator, Fluent plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 1.3.0 This is due to the WP_User_Creation workflow action retrieving the role value directly from the attacker-controlled `wpforms[fields][<role_field_id>]` POST parameter and validating it only with `get_role()` — which merely confirms the role name exists on the site rather than restricting it to safe self-registration roles — before passing it to `wp_insert_user()`, with no `current_user_can()` check anywhere in the chain because the action is triggered from the public WPForms frontend submission hook `wpforms_process_entry_save`. This makes it possible for unauthenticated attackers to register a new account bearing the Administrator role, granting full site control including the `manage_options`, `edit_users`, `install_plugins`, and `unfiltered_html` capabilities. Exploitation requires a site administrator to have configured a Tablesome workflow with an 'Add New WP User' action where the role property mapping uses `source_type='trigger_source'` pointing to a field on a publicly accessible WPForms form. Successful exploitation causes the attacker's own account to receive the complete Administrator role.\nessekia Tablesome – Form Entries DB & Table for WPForms, CF7, Elementor & More",
+   "core_text": "essekia Tablesome – Form Entries DB & Table for WPForms, CF7, Elementor & More"
+  },
+  {
+   "id": "CVE-2026-147727",
+   "aliases": [],
+   "title": "The Modula Image Gallery – Photo Grid & Video Gallery plugin for WordPress is vulnerable to unauthorized file deletion i…",
+   "product": "wpchill Modula Image Gallery – Photo Grid & Video Gallery",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147727",
+    "https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/",
+    "https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/tags/3.0.22/includes/admin/helpers/class-modula-folder-import-path.php#L180"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:52.587000Z",
+   "kev_date_added": null,
+   "match_text": "The Modula Image Gallery – Photo Grid & Video Gallery plugin for WordPress is vulnerable to unauthorized file deletion in all versions up to, and including, 3.0.22 The vulnerability exists because the `maybe_delete_folder_import_source()` function's authorization gate — `Modula_Folder_Import_Path::authorize_import()` — fails to perform any ownership check on the user-supplied `file` parameter when the path resolves to NULL (an \"orphan\"), returning `true` unconditionally; this occurs because Modula crop derivatives recorded in `image_meta.resized_images` and image-optimizer derivatives such as `.webp` siblings are absent from the attachment catalog built by `resolve_folder_import_attachment()`, causing them to always resolve as orphans. This makes it possible for authenticated attackers with Author-level access and above to delete valid-image files under `wp-content/uploads` that belong to other users — specifically Modula crop derivatives and optimizer derivative files whose URLs are publicly advertised in srcset output — causing cross-user integrity and availability loss of site imagery. Exploitation requires the attacker to own or convert a gallery to Beta status to satisfy the `is_beta_gallery` permission callback on the `/modula/v2/gallery/{id}/upload/import-media-file` REST endpoint; files outside `wp-content/uploads`, including `wp-config.php`, and non-image files cannot be deleted due to the realpath confinement and `media_handle_sideload` image-validation check.\nwpchi",
+   "core_text": "wpchill Modula Image Gallery – Photo Grid & Video Gallery"
+  },
+  {
+   "id": "CVE-2026-147759",
+   "aliases": [],
+   "title": "The Post to Google My Business (Google Business Profile) plugin for WordPress is vulnerable to Missing Authorization in …",
+   "product": "koen12344 Post to Google My Business (Google Business Profile)",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147759",
+    "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.5.8/src/PostTypes/AbstractRepository.php#L77",
+    "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.5.8/src/Subscriber/SubPostListAjaxSubscriber.php#L37"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:52.810000Z",
+   "kev_date_added": null,
+   "match_text": "The Post to Google My Business (Google Business Profile) plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 3.6.4 This is due to the process_bulk_action() function in the SubPostListAjaxSubscriber class not restricting deletions to subposts the user is authorized to delete — the handler's verify_request() gate only confirms the user can edit some attacker-supplied parent_id, but the loop then force-deletes every ID in post_ids[] without checking that each targeted subpost's post_parent matches that parent_id or that the user otherwise owns the subpost. This makes it possible for authenticated attackers, with contributor-level access and above, to delete arbitrary mbp-google-subposts records, including those belonging to administrators and other higher-privileged users.\nkoen12344 Post to Google My Business (Google Business Profile)",
+   "core_text": "koen12344 Post to Google My Business (Google Business Profile)"
+  },
+  {
+   "id": "CVE-2026-149718",
+   "aliases": [],
+   "title": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable t…",
+   "product": "logtivity Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress",
+   "severity": "high",
+   "cvss": 8.1,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149718",
+    "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/Core/Services/Logtivity_Logger.php#L179",
+    "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/Loggers/Core/Logtivity_Comment.php#L151"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:55.737000Z",
+   "kev_date_added": null,
+   "match_text": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 3.3.15 via deserialization of untrusted input . This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present. The comment_post hook fires unconditionally after comment insertion regardless of moderation status, and the core comment logger is active by default, meaning any site with at least one post open to public comments is reachable without authentication.\nlogtivity Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress",
+   "core_text": "logtivity Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress"
+  },
+  {
+   "id": "CVE-2026-149806",
+   "aliases": [],
+   "title": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable t…",
+   "product": "logtivity Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-149806",
+    "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/functions/functions.php#L292",
+    "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/Base/Logtivity_Abstract_Logger.php#L124"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:55.953000Z",
+   "kev_date_added": null,
+   "match_text": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 3.3.15 via deserialization of untrusted input . This makes it possible for authenticated attackers, with subscriber-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present.\nlogtivity Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress",
+   "core_text": "logtivity Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress"
+  },
+  {
+   "id": "CVE-2026-151988",
+   "aliases": [],
+   "title": "The Essential Addons for Elementor – Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to time-ba…",
+   "product": "wpdevteam Essential Addons for Elementor – Popular Elementor Templates & Widgets",
+   "severity": "high",
+   "cvss": 7.5,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-151988",
+    "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L124",
+    "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L151"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:57.290000Z",
+   "kev_date_added": null,
+   "match_text": "The Essential Addons for Elementor – Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to time-based SQL Injection via the 'args' parameter in all versions up to, and including, 6.8.12 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The nonce verification gate is rendered ineffective because the plugin publicly dispenses a valid nonce to unauthenticated visitors via its own wp_ajax_nopriv_eael_get_token endpoint and localizes it on every Elementor-built page, meaning no credentials or prior access are required to satisfy the nonce check.\nwpdevteam Essential Addons for Elementor – Popular Elementor Templates & Widgets",
+   "core_text": "wpdevteam Essential Addons for Elementor – Popular Elementor Templates & Widgets"
+  },
+  {
+   "id": "CVE-2026-141541",
+   "aliases": [],
+   "title": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Rest…",
+   "product": "properfraction ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-141541",
+    "https://pastebin.com/raw/LtEDNYQL",
+    "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/assets/js/admin.js#L154"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:48.353000Z",
+   "kev_date_added": null,
+   "match_text": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ppress_billing_address' parameter in all versions up to, and including, 4.18.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Execution of the stored payload requires an administrator to open the auto-created customer entry under ProfilePress > Customers, which is part of the normal order-review workflow.\nproperfraction ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content",
+   "core_text": "properfraction ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content"
+  },
+  {
+   "id": "CVE-2026-142460",
+   "aliases": [],
+   "title": "The VikRentItems Flexible Rental Management System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via…",
+   "product": "e4jvikwp VikRentItems Flexible Rental Management System",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142460",
+    "https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.10/site/controller.php#L604",
+    "https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.9/admin/views/editorder/tmpl/default.php#L599"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:48.693000Z",
+   "kev_date_added": null,
+   "match_text": "The VikRentItems Flexible Rental Management System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'optionals[]' parameter in all versions up to, and including, 1.2.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit is fully unauthenticated because the required session token and viktoken are freely obtainable by any visitor walking through the public booking flow; no further interaction beyond an administrator viewing the injected order is needed to trigger execution.\ne4jvikwp VikRentItems Flexible Rental Management System",
+   "core_text": "e4jvikwp VikRentItems Flexible Rental Management System"
+  },
+  {
+   "id": "CVE-2026-144347",
+   "aliases": [],
+   "title": "The Translate and boost SEO – Automatic AI translation – wpLingua plugin for WordPress is vulnerable to Stored DOM-Based…",
+   "product": "wplingua Translate and boost SEO – Automatic AI translation – wpLingua",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-144347",
+    "https://plugins.trac.wordpress.org/browser/wplingua/tags/3.3.2/assets/js/admin/edit-translation.js#L17",
+    "https://plugins.trac.wordpress.org/browser/wplingua/tags/3.3.2/inc/admin/translation-meta.php#L109"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:51.367000Z",
+   "kev_date_added": null,
+   "match_text": "The Translate and boost SEO – Automatic AI translation – wpLingua plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'wplng_translation_original (post meta)' parameter in all versions up to, and including, 3.3.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is introduced by an unauthenticated visitor — for example, by submitting a comment on a translated URL — which causes the comment text to be stored verbatim as wplng_translation_original post meta; execution is deferred until an administrator opens the translation editor modal for that entry.\nwplingua Translate and boost SEO – Automatic AI translation – wpLingua",
+   "core_text": "wplingua Translate and boost SEO – Automatic AI translation – wpLingua"
+  },
+  {
+   "id": "CVE-2026-146734",
+   "aliases": [],
+   "title": "The VikRentCar Car Rental Management System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'd…",
+   "product": "e4jvikwp VikRentCar Car Rental Management System",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-146734",
+    "https://plugins.trac.wordpress.org/browser/vikrentcar/tags/1.4.12/site/controller.php#L1865",
+    "https://plugins.trac.wordpress.org/browser/vikrentcar/tags/1.4.12/site/controller.php#L1932"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:52.147000Z",
+   "kev_date_added": null,
+   "match_text": "The VikRentCar Car Rental Management System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'docsupload[files]' parameter in all versions up to, and including, 1.4.12 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The only server-side guard on the submitted value is a strpos() check requiring it to begin with 'http', which an attribute-breakout payload trivially satisfies; exploitation requires only a valid sid+ts booking confirmation pair obtainable through the normal checkout workflow.\ne4jvikwp VikRentCar Car Rental Management System",
+   "core_text": "e4jvikwp VikRentCar Car Rental Management System"
+  },
+  {
+   "id": "CVE-2026-147384",
+   "aliases": [],
+   "title": "The ElementsKit Elementor Addons – Advanced Widgets & Templates Addons for Elementor plugin for WordPress is vulnerable …",
+   "product": "roxnor ElementsKit Elementor Addons – Advanced Widgets & Templates Addons for Elementor",
+   "severity": "high",
+   "cvss": 7.2,
+   "kev": false,
+   "epss_percentile": null,
+   "status": "new",
+   "changes": [],
+   "links": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-147384",
+    "https://plugins.trac.wordpress.org/browser/elementskit-lite/tags/4.3.0/widgets/contact-form7/contact-form7.php#L38",
+    "https://plugins.trac.wordpress.org/browser/elementskit-lite/tags/4.3.0/widgets/contact-form7/contact-form7.php#L874"
+   ],
+   "summarised": true,
+   "published": "2026-12-23T05:19:52.383000Z",
+   "kev_date_added": null,
+   "match_text": "The ElementsKit Elementor Addons – Advanced Widgets & Templates Addons for Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-message (or any CF7 field reflected on validation failure)' parameter in all versions up to, and including, 4.4.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit abuses an mXSS pattern in which shortcodes smuggled through the CF7 textarea field are re-executed by do_shortcode() on cache retrieval; a nested [contact-form-7] shortcode breaks out of the enclosing textarea and a [video] shortcode emits an entity-encoded onerror handler that MediaElement decodes via innerHTML, triggering script execution for every visitor served the poisoned cache entry for up to 24 hours.\nroxnor ElementsKit Elementor Addons – Advanced Widgets & Templates Addons for Elementor",
+   "core_text": "roxnor ElementsKit Elementor Addons – Advanced Widgets & Templates Addons for Elementor"
+  }
+ ],
+ "sources": [
+  "nvd"
+ ],
+ "deliveries": {}
+}
