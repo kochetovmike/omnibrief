@@ -11119,7 +11119,7 @@
   "first_seen": "2026-12-22T18:05:25.296044Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-23T01:05:22.564127Z",
+  "last_seen": "2026-12-23T02:05:21.599840Z",
   "patched": [],
   "severity": null
  },
@@ -13198,7 +13198,7 @@
   "first_seen": "2026-12-21T22:05:25.769889Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-23T01:05:22.564127Z",
+  "last_seen": "2026-12-23T02:05:21.599840Z",
   "patched": [],
   "severity": "high"
  },
@@ -15577,7 +15577,7 @@
   "first_seen": "2026-12-02T09:05:20.976103Z",
   "kev": false,
   "last_material_change": "2026-12-22T23:05:25.828070Z",
-  "last_seen": "2026-12-23T01:05:22.564127Z",
+  "last_seen": "2026-12-23T02:05:21.599840Z",
   "patched": [
    "maven:org.springframework.boot:spring-boot-security@4.0.10",
    "maven:org.springframework.boot:spring-boot-security@4.1.3"
