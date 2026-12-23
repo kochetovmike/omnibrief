@@ -147,7 +147,7 @@
   "first_seen": "2026-12-16T19:05:23.277075Z",
   "kev": true,
   "last_material_change": "2026-12-23T16:05:21.518516Z",
-  "last_seen": "2026-12-23T18:05:46.183926Z",
+  "last_seen": "2026-12-23T19:05:26.153520Z",
   "patched": [
    "go:github.com/grafana/grafana@1.9.2-0.20250521183405-c7a690348df7"
   ],
@@ -4560,6 +4560,15 @@
   "last_seen": "2026-12-09T00:05:18.758151Z",
   "patched": [],
   "severity": "high"
+ },
+ "CVE-2026-125615": {
+  "aliases": [],
+  "first_seen": "2026-12-23T19:05:26.153520Z",
+  "kev": true,
+  "last_material_change": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "patched": [],
+  "severity": null
  },
  "CVE-2026-125628": {
   "aliases": [],
@@ -11240,7 +11249,7 @@
   "first_seen": "2026-12-22T18:05:25.296044Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-23T18:05:46.183926Z",
+  "last_seen": "2026-12-23T19:05:26.153520Z",
   "patched": [],
   "severity": null
  },
@@ -13114,6 +13123,15 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-144980": {
+  "aliases": [],
+  "first_seen": "2026-12-23T19:05:26.153520Z",
+  "kev": true,
+  "last_material_change": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "patched": [],
+  "severity": null
+ },
  "CVE-2026-145051": {
   "aliases": [
    "GHSA-9wm7-g9h5-92xq"
@@ -13445,7 +13463,7 @@
   "first_seen": "2026-12-21T22:05:25.769889Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-23T18:05:46.183926Z",
+  "last_seen": "2026-12-23T19:05:26.153520Z",
   "patched": [],
   "severity": "high"
  },
@@ -15243,6 +15261,24 @@
   "last_seen": "2026-12-19T03:05:22.947766Z",
   "patched": [],
   "severity": "high"
+ },
+ "CVE-2026-156441": {
+  "aliases": [],
+  "first_seen": "2026-12-23T19:05:26.153520Z",
+  "kev": true,
+  "last_material_change": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "patched": [],
+  "severity": null
+ },
+ "CVE-2026-156442": {
+  "aliases": [],
+  "first_seen": "2026-12-23T19:05:26.153520Z",
+  "kev": true,
+  "last_material_change": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "patched": [],
+  "severity": null
  },
  "CVE-2026-156671": {
   "aliases": [],
