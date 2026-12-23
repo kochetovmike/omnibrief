@@ -147,7 +147,7 @@
   "first_seen": "2026-12-16T19:05:23.277075Z",
   "kev": true,
   "last_material_change": "2026-12-23T16:05:21.518516Z",
-  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T20:05:21.676477Z",
   "patched": [
    "go:github.com/grafana/grafana@1.9.2-0.20250521183405-c7a690348df7"
   ],
@@ -4566,7 +4566,7 @@
   "first_seen": "2026-12-23T19:05:26.153520Z",
   "kev": true,
   "last_material_change": "2026-12-23T19:05:26.153520Z",
-  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T20:05:21.676477Z",
   "patched": [],
   "severity": null
  },
@@ -11249,7 +11249,7 @@
   "first_seen": "2026-12-22T18:05:25.296044Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T20:05:21.676477Z",
   "patched": [],
   "severity": null
  },
@@ -13128,7 +13128,7 @@
   "first_seen": "2026-12-23T19:05:26.153520Z",
   "kev": true,
   "last_material_change": "2026-12-23T19:05:26.153520Z",
-  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T20:05:21.676477Z",
   "patched": [],
   "severity": null
  },
@@ -13463,7 +13463,7 @@
   "first_seen": "2026-12-21T22:05:25.769889Z",
   "kev": true,
   "last_material_change": "2026-12-22T18:05:25.296044Z",
-  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T20:05:21.676477Z",
   "patched": [],
   "severity": "high"
  },
@@ -15267,7 +15267,7 @@
   "first_seen": "2026-12-23T19:05:26.153520Z",
   "kev": true,
   "last_material_change": "2026-12-23T19:05:26.153520Z",
-  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T20:05:21.676477Z",
   "patched": [],
   "severity": null
  },
@@ -15276,7 +15276,7 @@
   "first_seen": "2026-12-23T19:05:26.153520Z",
   "kev": true,
   "last_material_change": "2026-12-23T19:05:26.153520Z",
-  "last_seen": "2026-12-23T19:05:26.153520Z",
+  "last_seen": "2026-12-23T20:05:21.676477Z",
   "patched": [],
   "severity": null
  },
@@ -15286,6 +15286,15 @@
   "kev": false,
   "last_material_change": "2026-12-21T17:05:31.398291Z",
   "last_seen": "2026-12-21T22:05:25.769889Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-158119": {
+  "aliases": [],
+  "first_seen": "2026-12-23T20:05:21.676477Z",
+  "kev": false,
+  "last_material_change": "2026-12-23T20:05:21.676477Z",
+  "last_seen": "2026-12-23T20:05:21.676477Z",
   "patched": [],
   "severity": "high"
  },
