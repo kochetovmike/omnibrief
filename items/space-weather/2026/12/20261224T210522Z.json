@@ -1,0 +1,25 @@
+[
+ {
+  "topic": "space-weather",
+  "key": "swpc:ALTK06:731",
+  "source_ids": [
+   "noaa_swpc"
+  ],
+  "title": "Alert: Geomagnetic K-index of 6 (G2 Moderate)",
+  "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+  "published": "2026-12-24T20:46:40.557000Z",
+  "updated": null,
+  "summary": "Space Weather Message Code: ALTK06\nSerial Number: 731\nIssue Time: 2026 Dec 24 2046 UTC\n\nALERT: Geomagnetic K-index of 6 \nThreshold Reached: 2026 Dec 24 2040 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G2 - Moderate\nComment: \n\nNOAA Scale: G2 - Moderate\n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 55 degrees Geomagnetic Latitude.\nInduced Currents - Power grid fluctuations can occur. High-latitude power systems may experience voltage alarms.\nSpacecraft - Satellite orientation irregularities may occur; increased drag on low Earth-orbit satellites is possible.\nRadio - HF (high frequency) radio propagation can fade at higher latitudes.\nAurora - Aurora may be seen as low as New York to Wisconsin to Washington state.",
+  "severity": "medium",
+  "geo": null,
+  "fields": {
+   "code": "ALTK06",
+   "serial": "731",
+   "kp": 6,
+   "g_scale": 2,
+   "kind": "Alert"
+  },
+  "material_hash": "044464aa328467ef967d10fb7be6495195262468321f5b9274df5e23449cbbbc",
+  "status": "new"
+ }
+]
