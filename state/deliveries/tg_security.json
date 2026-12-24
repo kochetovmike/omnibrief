@@ -1,8 +1,8 @@
 {
  "held": 0,
- "last_attempt_utc": "2026-12-24T18:06:23.288583+00:00",
+ "last_attempt_utc": "2026-12-24T19:06:35.760292+00:00",
  "migrated_from": "telegram.json",
- "posted_last_run": 0,
+ "posted_last_run": 1,
  "reason": null,
  "sent": {
   "vulns:alert:20261124T200513Z:CVE-2026-135506": {
@@ -381,10 +381,6 @@
    "message_id": 153,
    "sent_utc": "2026-12-23T23:06:20.583338+00:00"
   },
-  "vulns:brief:2026-11-24T07:00:00+00:00": {
-   "message_id": 22,
-   "sent_utc": "2026-11-24T19:05:57.293487+00:00"
-  },
   "vulns:brief:2026-11-24T19:00:00+00:00": {
    "at_utc": "2026-11-25T07:05:41.181167+00:00",
    "skipped": "empty"
@@ -620,6 +616,10 @@
   "vulns:brief:2026-12-23T19:00:00+00:00": {
    "message_id": 154,
    "sent_utc": "2026-12-24T07:06:21.083343+00:00"
+  },
+  "vulns:brief:2026-12-24T07:00:00+00:00": {
+   "message_id": 155,
+   "sent_utc": "2026-12-24T19:06:35.760292+00:00"
   }
  },
  "status": "ok"
