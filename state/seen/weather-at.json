@@ -46,7 +46,7 @@
  },
  "geosphere:w4905c4v1": {
   "first_seen": "2026-12-24T07:05:36.984461+00:00",
-  "last_seen": "2026-12-24T08:05:23.920763+00:00",
+  "last_seen": "2026-12-24T09:05:23.138341+00:00",
   "material_hash": "0f1e806995a50692a866b9cfbc20505c19bf0c0364a2d0eefc4a9f527dd60327"
  },
  "geosphere:w4906c4v1": {
@@ -58,5 +58,10 @@
   "first_seen": "2026-12-24T08:05:23.920763+00:00",
   "last_seen": "2026-12-24T08:05:23.920763+00:00",
   "material_hash": "f76d22e03c07a57cc27c88631ec2a2b86cfe5c1e8dc362a846712059c8e53042"
+ },
+ "geosphere:w4906c6v1": {
+  "first_seen": "2026-12-24T09:05:23.138341+00:00",
+  "last_seen": "2026-12-24T09:05:23.138341+00:00",
+  "material_hash": "6bac3f8bafc4055fff46012de00b4d189243cec1038df6e2d701ddfaef18537c"
  }
 }
