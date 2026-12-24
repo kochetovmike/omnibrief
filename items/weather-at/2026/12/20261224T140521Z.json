@@ -1,0 +1,58 @@
+[
+ {
+  "topic": "weather-at",
+  "key": "geosphere:w4906c8v1",
+  "source_ids": [
+   "geosphere_warnings"
+  ],
+  "title": "Orange snow warning — Kärnten, Salzburg, Tirol",
+  "url": "https://warnungen.geosphere.at/",
+  "published": "2026-12-24T11:00:00Z",
+  "updated": null,
+  "summary": null,
+  "severity": "medium",
+  "geo": null,
+  "fields": {
+   "warn_type": "snow",
+   "level": 2,
+   "level_name": "orange",
+   "start": "2026-12-24T11:00:00Z",
+   "end": "2026-12-25T23:00:00Z",
+   "laender": [
+    "Kärnten",
+    "Salzburg",
+    "Tirol"
+   ],
+   "municipalities": 31
+  },
+  "material_hash": "5e4c3d8f3f384f51a0dd67830b2ac7cf5499c373b1479c9317aaa48eb05b7f53",
+  "status": "new"
+ },
+ {
+  "topic": "weather-at",
+  "key": "geosphere:w4906c8v3",
+  "source_ids": [
+   "geosphere_warnings"
+  ],
+  "title": "Orange snow warning — Salzburg",
+  "url": "https://warnungen.geosphere.at/",
+  "published": "2026-12-24T11:00:00Z",
+  "updated": null,
+  "summary": null,
+  "severity": "medium",
+  "geo": null,
+  "fields": {
+   "warn_type": "snow",
+   "level": 2,
+   "level_name": "orange",
+   "start": "2026-12-24T11:00:00Z",
+   "end": "2026-12-25T23:00:00Z",
+   "laender": [
+    "Salzburg"
+   ],
+   "municipalities": 2
+  },
+  "material_hash": "9e3e4d06c598d4c07fcd222be98d85ca452ef92d716df66323e1826db5548186",
+  "status": "new"
+ }
+]
