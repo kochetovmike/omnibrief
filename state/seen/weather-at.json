@@ -43,5 +43,15 @@
   "first_seen": "2026-12-23T13:05:26.409605+00:00",
   "last_seen": "2026-12-24T06:05:26.266520+00:00",
   "material_hash": "f19d68282b7533f9f7f80e9990eb9a926c6693ac5dcdde2b6afc04e2fe38f622"
+ },
+ "geosphere:w4905c4v1": {
+  "first_seen": "2026-12-24T07:05:36.984461+00:00",
+  "last_seen": "2026-12-24T07:05:36.984461+00:00",
+  "material_hash": "0f1e806995a50692a866b9cfbc20505c19bf0c0364a2d0eefc4a9f527dd60327"
+ },
+ "geosphere:w4906c4v1": {
+  "first_seen": "2026-12-24T07:05:36.984461+00:00",
+  "last_seen": "2026-12-24T07:05:36.984461+00:00",
+  "material_hash": "f76d22e03c07a57cc27c88631ec2a2b86cfe5c1e8dc362a846712059c8e53042"
  }
 }
