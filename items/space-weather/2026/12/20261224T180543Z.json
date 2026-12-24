@@ -1,0 +1,25 @@
+[
+ {
+  "topic": "space-weather",
+  "key": "swpc:WARK06:675",
+  "source_ids": [
+   "noaa_swpc"
+  ],
+  "title": "Warning: Geomagnetic K-index of 6 expected (G2 Moderate)",
+  "url": "https://www.swpc.noaa.gov/products/alerts-watches-and-warnings",
+  "published": "2026-12-24T17:47:41.247000Z",
+  "updated": null,
+  "summary": "Space Weather Message Code: WARK06\nSerial Number: 675\nIssue Time: 2026 Dec 24 1747 UTC\n\nWARNING: Geomagnetic K-index of 6 expected \nValid From: 2026 Dec 24 1746 UTC\nValid To: 2026 Dec 24 2359 UTC\nWarning Conditions: Onset\nNoaa Scale: G2 - Moderate\nComment: \n\nNOAA Scale: G2 - Moderate\n\nNOAA Space Weather Scale descriptions can be found at\nwww.swpc.noaa.gov/noaa-scales-explanation\n\nPotential Impacts: Area of impact primarily poleward of 55 degrees Geomagnetic Latitude.\nInduced Currents - Power grid fluctuations can occur. High-latitude power systems may experience voltage alarms.\nSpacecraft - Satellite orientation irregularities may occur; increased drag on low Earth-orbit satellites is possible.\nRadio - HF (high frequency) radio propagation can fade at higher latitudes.\nAurora - Aurora may be seen as low as New York to Wisconsin to Washington state.",
+  "severity": "medium",
+  "geo": null,
+  "fields": {
+   "code": "WARK06",
+   "serial": "675",
+   "kp": 6,
+   "g_scale": 2,
+   "kind": "Warning"
+  },
+  "material_hash": "cee85a0a2d1f5e0827f0bc63ea512913ae6badd6c1418d04bac3d28a43b383ef",
+  "status": "new"
+ }
+]
