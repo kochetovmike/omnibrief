@@ -1,0 +1,29 @@
+[
+ {
+  "topic": "weather-at",
+  "key": "geosphere:w4906c5v1",
+  "source_ids": [
+   "geosphere_warnings"
+  ],
+  "title": "Orange snow warning — Tirol",
+  "url": "https://warnungen.geosphere.at/",
+  "published": "2026-12-24T11:00:00Z",
+  "updated": null,
+  "summary": null,
+  "severity": "medium",
+  "geo": null,
+  "fields": {
+   "warn_type": "snow",
+   "level": 2,
+   "level_name": "orange",
+   "start": "2026-12-24T11:00:00Z",
+   "end": "2026-12-25T23:00:00Z",
+   "laender": [
+    "Tirol"
+   ],
+   "municipalities": 16
+  },
+  "material_hash": "f76d22e03c07a57cc27c88631ec2a2b86cfe5c1e8dc362a846712059c8e53042",
+  "status": "new"
+ }
+]
