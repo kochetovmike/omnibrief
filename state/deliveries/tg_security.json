@@ -1,8 +1,8 @@
 {
  "held": 0,
- "last_attempt_utc": "2026-12-23T23:06:20.583338+00:00",
+ "last_attempt_utc": "2026-12-24T00:06:20.568449+00:00",
  "migrated_from": "telegram.json",
- "posted_last_run": 1,
+ "posted_last_run": 0,
  "reason": null,
  "sent": {
   "vulns:alert:20261124T030515Z:CVE-2026-134401": {
