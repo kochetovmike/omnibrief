@@ -16340,6 +16340,15 @@
   "patched": [],
   "severity": null
  },
+ "CVE-2026-78120": {
+  "aliases": [],
+  "first_seen": "2026-12-26T06:05:22.477282Z",
+  "kev": false,
+  "last_material_change": "2026-12-26T06:05:22.477282Z",
+  "last_seen": "2026-12-26T06:05:22.477282Z",
+  "patched": [],
+  "severity": "high"
+ },
  "CVE-2026-80188": {
   "aliases": [],
   "first_seen": "2026-11-20T17:12:14.656810Z",
