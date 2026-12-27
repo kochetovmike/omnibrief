@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u8s7",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.4 earthquake — 175 km WSW of Sagres, Portugal",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8s7",
+  "published": "2026-12-27T06:27:55.469000Z",
+  "updated": "2026-12-27T08:25:59.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 36.2266,
+   "lon": -10.6515,
+   "depth_km": 10.0
+  },
+  "fields": {
+   "magnitude": 4.4,
+   "mag_type": "mb",
+   "place": "175 km WSW of Sagres, Portugal",
+   "country": "Portugal",
+   "depth_km": 10,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "302adca06bded1867653e81fe8c51625cb1c625a13e27c1b0f121a35e583fe3f",
+  "status": "new"
+ }
+]
