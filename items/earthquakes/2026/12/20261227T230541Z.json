@@ -1,0 +1,62 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u8wr",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M5.3 earthquake — 39 km NW of Fry, Greece",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr",
+  "published": "2026-12-27T22:04:06.753000Z",
+  "updated": "2026-12-27T22:17:09.040000Z",
+  "summary": null,
+  "severity": "medium",
+  "geo": {
+   "lat": 35.6289,
+   "lon": 26.5764,
+   "depth_km": 10.0
+  },
+  "fields": {
+   "magnitude": 5.3,
+   "mag_type": "mww",
+   "place": "39 km NW of Fry, Greece",
+   "country": "Greece",
+   "depth_km": 10,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "c8dd633e2c35685ab29c4148857c8c597778761cf37762f6e1775a5d648d9f8c",
+  "status": "new"
+ },
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u8wi",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.9 earthquake — 36 km WNW of Fry, Greece",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wi",
+  "published": "2026-12-27T21:06:45.110000Z",
+  "updated": "2026-12-27T22:08:18.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 35.5881,
+   "lon": 26.5743,
+   "depth_km": 10.0
+  },
+  "fields": {
+   "magnitude": 4.9,
+   "mag_type": "mww",
+   "place": "36 km WNW of Fry, Greece",
+   "country": "Greece",
+   "depth_km": 10,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": 2
+  },
+  "material_hash": "97f58dbe35ae6a1ccac764f2ec40f7d72d53a35b52ba2bf8bc70f2f1532f000b",
+  "status": "updated"
+ }
+]

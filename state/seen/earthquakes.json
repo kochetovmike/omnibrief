@@ -86,7 +86,12 @@
  },
  "usgs:us7000u8wi": {
   "first_seen": "2026-12-27T22:05:23.486895+00:00",
-  "last_seen": "2026-12-27T22:05:23.486895+00:00",
-  "material_hash": "177119e7c26c06ec617d16606ee1ad1356a9d06afbc192f529102cf0ff3e241e"
+  "last_seen": "2026-12-27T23:05:41.708366+00:00",
+  "material_hash": "97f58dbe35ae6a1ccac764f2ec40f7d72d53a35b52ba2bf8bc70f2f1532f000b"
+ },
+ "usgs:us7000u8wr": {
+  "first_seen": "2026-12-27T23:05:41.708366+00:00",
+  "last_seen": "2026-12-27T23:05:41.708366+00:00",
+  "material_hash": "c8dd633e2c35685ab29c4148857c8c597778761cf37762f6e1775a5d648d9f8c"
  }
 }
