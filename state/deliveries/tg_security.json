@@ -1,6 +1,6 @@
 {
  "held": 0,
- "last_attempt_utc": "2026-12-28T18:06:08.059029+00:00",
+ "last_attempt_utc": "2026-12-28T19:06:12.944859+00:00",
  "migrated_from": "telegram.json",
  "posted_last_run": 0,
  "reason": null,
@@ -341,10 +341,6 @@
    "message_id": 156,
    "sent_utc": "2026-12-25T01:06:04.598544+00:00"
   },
-  "vulns:brief:2026-11-28T07:00:00+00:00": {
-   "at_utc": "2026-11-28T19:05:44.365573+00:00",
-   "skipped": "empty"
-  },
   "vulns:brief:2026-11-28T19:00:00+00:00": {
    "at_utc": "2026-11-29T07:05:54.222087+00:00",
    "skipped": "empty"
@@ -580,6 +576,10 @@
   "vulns:brief:2026-12-27T19:00:00+00:00": {
    "message_id": 159,
    "sent_utc": "2026-12-28T07:06:06.985121+00:00"
+  },
+  "vulns:brief:2026-12-28T07:00:00+00:00": {
+   "at_utc": "2026-12-28T19:06:12.944859+00:00",
+   "skipped": "empty"
   }
  },
  "status": "ok"
