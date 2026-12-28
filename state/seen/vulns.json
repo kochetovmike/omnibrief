@@ -11463,7 +11463,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-28T20:05:24.843349Z",
+  "last_seen": "2026-12-28T21:05:19.904215Z",
   "patched": [],
   "severity": null
  },
@@ -15018,7 +15018,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-28T20:05:24.843349Z",
+  "last_seen": "2026-12-28T21:05:19.904215Z",
   "patched": [],
   "severity": null
  },
@@ -15285,7 +15285,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-28T20:05:24.843349Z",
+  "last_seen": "2026-12-28T21:05:19.904215Z",
   "patched": [],
   "severity": null
  },
@@ -15484,7 +15484,7 @@
   "first_seen": "2026-12-28T19:05:23.996179Z",
   "kev": false,
   "last_material_change": "2026-12-28T19:05:23.996179Z",
-  "last_seen": "2026-12-28T20:05:24.843349Z",
+  "last_seen": "2026-12-28T21:05:19.904215Z",
   "patched": [],
   "severity": "high"
  },
