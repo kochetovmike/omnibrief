@@ -11471,7 +11471,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T16:05:24.166278Z",
+  "last_seen": "2026-12-29T17:05:24.867793Z",
   "patched": [],
   "severity": null
  },
@@ -15026,7 +15026,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T16:05:24.166278Z",
+  "last_seen": "2026-12-29T17:05:24.867793Z",
   "patched": [],
   "severity": null
  },
@@ -15293,7 +15293,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T16:05:24.166278Z",
+  "last_seen": "2026-12-29T17:05:24.867793Z",
   "patched": [],
   "severity": null
  },
@@ -15493,6 +15493,17 @@
   "kev": false,
   "last_material_change": "2026-12-28T19:05:23.996179Z",
   "last_seen": "2026-12-29T00:05:48.349837Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-161938": {
+  "aliases": [
+   "GHSA-2ppm-pccx-jw3x"
+  ],
+  "first_seen": "2026-12-29T17:05:24.867793Z",
+  "kev": false,
+  "last_material_change": "2026-12-29T17:05:24.867793Z",
+  "last_seen": "2026-12-29T17:05:24.867793Z",
   "patched": [],
   "severity": "high"
  },
