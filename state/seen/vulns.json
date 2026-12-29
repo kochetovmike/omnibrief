@@ -11471,7 +11471,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T17:05:24.867793Z",
+  "last_seen": "2026-12-29T18:05:26.123588Z",
   "patched": [],
   "severity": null
  },
@@ -15026,7 +15026,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T17:05:24.867793Z",
+  "last_seen": "2026-12-29T18:05:26.123588Z",
   "patched": [],
   "severity": null
  },
@@ -15293,7 +15293,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T17:05:24.867793Z",
+  "last_seen": "2026-12-29T18:05:26.123588Z",
   "patched": [],
   "severity": null
  },
@@ -15496,6 +15496,19 @@
   "patched": [],
   "severity": "high"
  },
+ "CVE-2026-161188": {
+  "aliases": [
+   "GHSA-r7jh-phfh-fm3q"
+  ],
+  "first_seen": "2026-12-29T18:05:26.123588Z",
+  "kev": false,
+  "last_material_change": "2026-12-29T18:05:26.123588Z",
+  "last_seen": "2026-12-29T18:05:26.123588Z",
+  "patched": [
+   "go:github.com/0xJacky/Nginx-UI@1.9.10-0.20261105023258-e9c97f2e470c"
+  ],
+  "severity": "high"
+ },
  "CVE-2026-161938": {
   "aliases": [
    "GHSA-2ppm-pccx-jw3x"
@@ -15503,7 +15516,7 @@
   "first_seen": "2026-12-29T17:05:24.867793Z",
   "kev": false,
   "last_material_change": "2026-12-29T17:05:24.867793Z",
-  "last_seen": "2026-12-29T17:05:24.867793Z",
+  "last_seen": "2026-12-29T18:05:26.123588Z",
   "patched": [],
   "severity": "high"
  },
