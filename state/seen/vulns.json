@@ -4,7 +4,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T19:05:21.723312Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
   "patched": [],
   "severity": null
  },
@@ -11480,7 +11480,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T19:05:21.723312Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
   "patched": [],
   "severity": null
  },
@@ -14596,7 +14596,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T19:05:21.723312Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
   "patched": [],
   "severity": null
  },
@@ -15044,7 +15044,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T19:05:21.723312Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
   "patched": [],
   "severity": null
  },
@@ -15311,7 +15311,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T19:05:21.723312Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
   "patched": [],
   "severity": null
  },
@@ -15521,7 +15521,7 @@
   "first_seen": "2026-12-29T18:05:26.123588Z",
   "kev": false,
   "last_material_change": "2026-12-29T18:05:26.123588Z",
-  "last_seen": "2026-12-29T19:05:21.723312Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
   "patched": [
    "go:github.com/0xJacky/Nginx-UI@1.9.10-0.20261105023258-e9c97f2e470c"
   ],
@@ -15532,7 +15532,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T19:05:21.723312Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
   "patched": [],
   "severity": null
  },
@@ -15543,8 +15543,39 @@
   "first_seen": "2026-12-29T17:05:24.867793Z",
   "kev": false,
   "last_material_change": "2026-12-29T17:05:24.867793Z",
-  "last_seen": "2026-12-29T19:05:21.723312Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
   "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-162078": {
+  "aliases": [],
+  "first_seen": "2026-12-29T20:05:22.046790Z",
+  "kev": false,
+  "last_material_change": "2026-12-29T20:05:22.046790Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
+  "patched": [],
+  "severity": "critical"
+ },
+ "CVE-2026-162079": {
+  "aliases": [],
+  "first_seen": "2026-12-29T20:05:22.046790Z",
+  "kev": false,
+  "last_material_change": "2026-12-29T20:05:22.046790Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
+  "patched": [],
+  "severity": "high"
+ },
+ "CVE-2026-162092": {
+  "aliases": [
+   "GHSA-q6pp-gp3x-fc7h"
+  ],
+  "first_seen": "2026-12-29T20:05:22.046790Z",
+  "kev": false,
+  "last_material_change": "2026-12-29T20:05:22.046790Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
+  "patched": [
+   "npm:tar@8.1.4"
+  ],
   "severity": "high"
  },
  "CVE-2026-16795": {
@@ -15783,7 +15814,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T19:05:21.723312Z",
+  "last_seen": "2026-12-29T20:05:22.046790Z",
   "patched": [],
   "severity": null
  },
