@@ -4,7 +4,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [],
   "severity": null
  },
@@ -11480,7 +11480,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [],
   "severity": null
  },
@@ -14596,7 +14596,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [],
   "severity": null
  },
@@ -15044,7 +15044,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [],
   "severity": null
  },
@@ -15311,7 +15311,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [],
   "severity": null
  },
@@ -15510,7 +15510,7 @@
   "first_seen": "2026-12-29T21:05:18.028813Z",
   "kev": false,
   "last_material_change": "2026-12-29T21:05:18.028813Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [],
   "severity": "high"
  },
@@ -15530,7 +15530,7 @@
   "first_seen": "2026-12-29T18:05:26.123588Z",
   "kev": false,
   "last_material_change": "2026-12-29T18:05:26.123588Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [
    "go:github.com/0xJacky/Nginx-UI@1.9.10-0.20261105023258-e9c97f2e470c"
   ],
@@ -15541,7 +15541,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [],
   "severity": null
  },
@@ -15561,7 +15561,7 @@
   "first_seen": "2026-12-29T20:05:22.046790Z",
   "kev": false,
   "last_material_change": "2026-12-29T20:05:22.046790Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [],
   "severity": "critical"
  },
@@ -15570,7 +15570,7 @@
   "first_seen": "2026-12-29T20:05:22.046790Z",
   "kev": false,
   "last_material_change": "2026-12-29T20:05:22.046790Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [],
   "severity": "high"
  },
@@ -15581,7 +15581,7 @@
   "first_seen": "2026-12-29T20:05:22.046790Z",
   "kev": false,
   "last_material_change": "2026-12-29T20:05:22.046790Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [
    "npm:tar@8.1.4"
   ],
@@ -15823,7 +15823,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T22:05:42.083526Z",
+  "last_seen": "2026-12-29T23:05:23.659988Z",
   "patched": [],
   "severity": null
  },
