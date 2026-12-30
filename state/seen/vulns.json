@@ -4,7 +4,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-30T04:05:22.862625Z",
+  "last_seen": "2026-12-30T05:05:24.355390Z",
   "patched": [],
   "severity": null
  },
@@ -11480,7 +11480,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-30T04:05:22.862625Z",
+  "last_seen": "2026-12-30T05:05:24.355390Z",
   "patched": [],
   "severity": null
  },
@@ -14596,7 +14596,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-30T04:05:22.862625Z",
+  "last_seen": "2026-12-30T05:05:24.355390Z",
   "patched": [],
   "severity": null
  },
@@ -15044,7 +15044,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-30T04:05:22.862625Z",
+  "last_seen": "2026-12-30T05:05:24.355390Z",
   "patched": [],
   "severity": null
  },
@@ -15311,7 +15311,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-30T04:05:22.862625Z",
+  "last_seen": "2026-12-30T05:05:24.355390Z",
   "patched": [],
   "severity": null
  },
@@ -15541,7 +15541,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-30T04:05:22.862625Z",
+  "last_seen": "2026-12-30T05:05:24.355390Z",
   "patched": [],
   "severity": null
  },
@@ -15823,7 +15823,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-30T04:05:22.862625Z",
+  "last_seen": "2026-12-30T05:05:24.355390Z",
   "patched": [],
   "severity": null
  },
@@ -16988,7 +16988,7 @@
   "first_seen": "2026-12-30T00:05:20.956524Z",
   "kev": false,
   "last_material_change": "2026-12-30T00:05:20.956524Z",
-  "last_seen": "2026-12-30T04:05:22.862625Z",
+  "last_seen": "2026-12-30T05:05:24.355390Z",
   "patched": [
    "npm:blink-server@0.1.6"
   ],
@@ -17015,7 +17015,7 @@
   "first_seen": "2026-12-30T00:05:20.956524Z",
   "kev": false,
   "last_material_change": "2026-12-30T00:05:20.956524Z",
-  "last_seen": "2026-12-30T04:05:22.862625Z",
+  "last_seen": "2026-12-30T05:05:24.355390Z",
   "patched": [
    "npm:code-server@4.141.1"
   ],
@@ -17026,7 +17026,7 @@
   "first_seen": "2026-12-30T00:05:20.956524Z",
   "kev": false,
   "last_material_change": "2026-12-30T00:05:20.956524Z",
-  "last_seen": "2026-12-30T04:05:22.862625Z",
+  "last_seen": "2026-12-30T05:05:24.355390Z",
   "patched": [
    "npm:@coder/xum@0.31.1",
    "npm:mux@0.31.1"
