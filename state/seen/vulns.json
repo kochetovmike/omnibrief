@@ -4,7 +4,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [],
   "severity": null
  },
@@ -11480,7 +11480,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [],
   "severity": null
  },
@@ -14596,7 +14596,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [],
   "severity": null
  },
@@ -15044,7 +15044,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [],
   "severity": null
  },
@@ -15311,7 +15311,7 @@
   "first_seen": "2026-12-28T20:05:24.843349Z",
   "kev": true,
   "last_material_change": "2026-12-28T20:05:24.843349Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [],
   "severity": null
  },
@@ -15510,7 +15510,7 @@
   "first_seen": "2026-12-29T21:05:18.028813Z",
   "kev": false,
   "last_material_change": "2026-12-29T21:05:18.028813Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [],
   "severity": "high"
  },
@@ -15541,7 +15541,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [],
   "severity": null
  },
@@ -15561,7 +15561,7 @@
   "first_seen": "2026-12-29T20:05:22.046790Z",
   "kev": false,
   "last_material_change": "2026-12-29T20:05:22.046790Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [],
   "severity": "critical"
  },
@@ -15570,7 +15570,7 @@
   "first_seen": "2026-12-29T20:05:22.046790Z",
   "kev": false,
   "last_material_change": "2026-12-29T20:05:22.046790Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [],
   "severity": "high"
  },
@@ -15581,7 +15581,7 @@
   "first_seen": "2026-12-29T20:05:22.046790Z",
   "kev": false,
   "last_material_change": "2026-12-29T20:05:22.046790Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [
    "npm:tar@8.1.4"
   ],
@@ -15823,7 +15823,7 @@
   "first_seen": "2026-12-29T19:05:21.723312Z",
   "kev": true,
   "last_material_change": "2026-12-29T19:05:21.723312Z",
-  "last_seen": "2026-12-29T23:05:23.659988Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
   "patched": [],
   "severity": null
  },
@@ -16983,6 +16983,17 @@
   "patched": [],
   "severity": "high"
  },
+ "GHSA-fqv4-87wh-p5jg": {
+  "aliases": [],
+  "first_seen": "2026-12-30T00:05:20.956524Z",
+  "kev": false,
+  "last_material_change": "2026-12-30T00:05:20.956524Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
+  "patched": [
+   "npm:blink-server@0.1.6"
+  ],
+  "severity": "high"
+ },
  "GHSA-g8h8-gjm6-rcx9": {
   "aliases": [],
   "first_seen": "2026-12-12T01:05:15.178279Z",
@@ -16996,6 +17007,29 @@
    "nuget:Microsoft.NETCore.App.Runtime.win-x64@11.0.1",
    "nuget:Microsoft.NETCore.App.Runtime.win-x86@10.0.16",
    "nuget:Microsoft.NETCore.App.Runtime.win-x86@11.0.1"
+  ],
+  "severity": "high"
+ },
+ "GHSA-gcvg-jpfh-4xm8": {
+  "aliases": [],
+  "first_seen": "2026-12-30T00:05:20.956524Z",
+  "kev": false,
+  "last_material_change": "2026-12-30T00:05:20.956524Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
+  "patched": [
+   "npm:code-server@4.141.1"
+  ],
+  "severity": "high"
+ },
+ "GHSA-jc59-wq3q-r794": {
+  "aliases": [],
+  "first_seen": "2026-12-30T00:05:20.956524Z",
+  "kev": false,
+  "last_material_change": "2026-12-30T00:05:20.956524Z",
+  "last_seen": "2026-12-30T00:05:20.956524Z",
+  "patched": [
+   "npm:@coder/xum@0.31.1",
+   "npm:mux@0.31.1"
   ],
   "severity": "high"
  },
