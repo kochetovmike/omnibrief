@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u9cf",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.2 earthquake — 3 km ENE of Shëngjin, Albania",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9cf",
+  "published": "2026-12-30T10:22:08.174000Z",
+  "updated": "2026-12-30T11:14:12.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 41.8311,
+   "lon": 19.6341,
+   "depth_km": 10.0
+  },
+  "fields": {
+   "magnitude": 4.2,
+   "mag_type": "mb",
+   "place": "3 km ENE of Shëngjin, Albania",
+   "country": "Albania",
+   "depth_km": 10,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "12a5e18705eaf4c5fcbb66a5c6040083c67792495b2f2dd50609ccf7fcad33de",
+  "status": "new"
+ }
+]

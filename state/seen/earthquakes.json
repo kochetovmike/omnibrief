@@ -118,5 +118,10 @@
   "first_seen": "2026-12-30T09:05:25.154255+00:00",
   "last_seen": "2026-12-30T09:05:25.154255+00:00",
   "material_hash": "a8a8bc1fbfa8dc9087c6e71172236b018f0cf13ee8ac829dbcee8926307ea4d2"
+ },
+ "usgs:us7000u9cf": {
+  "first_seen": "2026-12-30T12:05:20.549913+00:00",
+  "last_seen": "2026-12-30T12:05:20.549913+00:00",
+  "material_hash": "12a5e18705eaf4c5fcbb66a5c6040083c67792495b2f2dd50609ccf7fcad33de"
  }
 }
