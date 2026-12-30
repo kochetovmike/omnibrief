@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u9df",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.6 earthquake — 28 km S of Palaióchora, Greece",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df",
+  "published": "2026-12-30T15:26:58.186000Z",
+  "updated": "2026-12-30T15:53:04.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 34.9781,
+   "lon": 23.6644,
+   "depth_km": 52.553
+  },
+  "fields": {
+   "magnitude": 4.6,
+   "mag_type": "mb",
+   "place": "28 km S of Palaióchora, Greece",
+   "country": "Greece",
+   "depth_km": 52.553,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "ea30c8a1992c9a0278b0c60293990a3120e89361219e0e447354144b75417856",
+  "status": "new"
+ }
+]
