@@ -93,5 +93,15 @@
   "first_seen": "2026-12-24T14:05:21.424111+00:00",
   "last_seen": "2026-12-25T22:05:25.359241+00:00",
   "material_hash": "9e3e4d06c598d4c07fcd222be98d85ca452ef92d716df66323e1826db5548186"
+ },
+ "geosphere:w4910c1v2": {
+  "first_seen": "2026-12-31T07:05:44.160913+00:00",
+  "last_seen": "2026-12-31T07:05:44.160913+00:00",
+  "material_hash": "452f1bdd59fc7f0b8585889d0cca554f82ab4887fd327e6d2c619163a0e92a5f"
+ },
+ "geosphere:w4910c1v3": {
+  "first_seen": "2026-12-31T07:05:44.160913+00:00",
+  "last_seen": "2026-12-31T07:05:44.160913+00:00",
+  "material_hash": "978db452247a7bd5dda3f75ed96d4f0dfac98c8bcf5668dcd3f779c7db145752"
  }
 }

@@ -1,0 +1,62 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u9jm",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.3 earthquake — 7 km ENE of Palaiá Epídavros, Greece",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jm",
+  "published": "2026-12-31T06:05:34.897000Z",
+  "updated": "2026-12-31T06:41:43.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 37.6731,
+   "lon": 23.2284,
+   "depth_km": 121.73
+  },
+  "fields": {
+   "magnitude": 4.3,
+   "mag_type": "mb",
+   "place": "7 km ENE of Palaiá Epídavros, Greece",
+   "country": "Greece",
+   "depth_km": 121.73,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "77d8714347f58a58bb6ffa4090eb56e8932d4c06ce922158ce1dfe0eceac2917",
+  "status": "new"
+ },
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u9jb",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.6 earthquake — 15 km SSW of Methóni, Greece",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb",
+  "published": "2026-12-31T04:49:38.826000Z",
+  "updated": "2026-12-31T06:53:19.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 36.693,
+   "lon": 21.6329,
+   "depth_km": 10.0
+  },
+  "fields": {
+   "magnitude": 4.6,
+   "mag_type": "mb",
+   "place": "15 km SSW of Methóni, Greece",
+   "country": "Greece",
+   "depth_km": 10,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "6ff7b800451b5325fea702eafc5aa719814e25d619cd5d2b12771ac16f52a7f3",
+  "status": "new"
+ }
+]
