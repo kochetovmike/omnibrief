@@ -138,5 +138,10 @@
   "first_seen": "2026-12-31T07:05:44.160913+00:00",
   "last_seen": "2026-12-31T09:05:24.025470+00:00",
   "material_hash": "77d8714347f58a58bb6ffa4090eb56e8932d4c06ce922158ce1dfe0eceac2917"
+ },
+ "usgs:us7000u9l8": {
+  "first_seen": "2026-12-31T14:05:18.841892+00:00",
+  "last_seen": "2026-12-31T14:05:18.841892+00:00",
+  "material_hash": "1c8affa95f49eec7912b0c7de7b2127ddd6d91ff67535e9ef33f06d027029d07"
  }
 }

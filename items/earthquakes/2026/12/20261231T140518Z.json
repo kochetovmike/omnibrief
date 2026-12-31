@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "earthquakes",
+  "key": "usgs:us7000u9l8",
+  "source_ids": [
+   "usgs_fdsn"
+  ],
+  "title": "M4.7 earthquake — 73 km SW of Lixoúri, Greece",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8",
+  "published": "2026-12-31T13:02:45.928000Z",
+  "updated": "2026-12-31T13:20:31.040000Z",
+  "summary": null,
+  "severity": "low",
+  "geo": {
+   "lat": 37.7929,
+   "lon": 19.781,
+   "depth_km": 10.0
+  },
+  "fields": {
+   "magnitude": 4.7,
+   "mag_type": "mb",
+   "place": "73 km SW of Lixoúri, Greece",
+   "country": "Greece",
+   "depth_km": 10,
+   "tsunami_flag": false,
+   "alert": null,
+   "felt": null
+  },
+  "material_hash": "1c8affa95f49eec7912b0c7de7b2127ddd6d91ff67535e9ef33f06d027029d07",
+  "status": "new"
+ }
+]
