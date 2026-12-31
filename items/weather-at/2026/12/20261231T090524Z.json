@@ -1,0 +1,59 @@
+[
+ {
+  "topic": "weather-at",
+  "key": "geosphere:w4910c2v2",
+  "source_ids": [
+   "geosphere_warnings"
+  ],
+  "title": "Orange storm warning — Tirol, Vorarlberg",
+  "url": "https://warnungen.geosphere.at/",
+  "published": "2027-01-01T14:00:00Z",
+  "updated": null,
+  "summary": null,
+  "severity": "medium",
+  "geo": null,
+  "fields": {
+   "warn_type": "storm",
+   "level": 2,
+   "level_name": "orange",
+   "start": "2027-01-01T14:00:00Z",
+   "end": "2027-01-01T21:00:00Z",
+   "laender": [
+    "Tirol",
+    "Vorarlberg"
+   ],
+   "municipalities": 189
+  },
+  "material_hash": "452f1bdd59fc7f0b8585889d0cca554f82ab4887fd327e6d2c619163a0e92a5f",
+  "status": "new"
+ },
+ {
+  "topic": "weather-at",
+  "key": "geosphere:w4910c2v3",
+  "source_ids": [
+   "geosphere_warnings"
+  ],
+  "title": "Orange storm warning — Kärnten, Salzburg, Tirol",
+  "url": "https://warnungen.geosphere.at/",
+  "published": "2027-01-01T14:00:00Z",
+  "updated": null,
+  "summary": null,
+  "severity": "medium",
+  "geo": null,
+  "fields": {
+   "warn_type": "storm",
+   "level": 2,
+   "level_name": "orange",
+   "start": "2027-01-01T14:00:00Z",
+   "end": "2027-01-02T02:00:00Z",
+   "laender": [
+    "Kärnten",
+    "Salzburg",
+    "Tirol"
+   ],
+   "municipalities": 130
+  },
+  "material_hash": "f7e5b661d896917644d2d10309c4a212b63abcf8336ca9d183518dc1140fc7f5",
+  "status": "new"
+ }
+]
